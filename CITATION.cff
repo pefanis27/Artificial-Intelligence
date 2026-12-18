@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "For scholarly citation of the open educational portal, bilingual monographs, interactive simulators, Models Manager MLOps laboratory, or Python laboratories in teaching or research, please use the metadata below."
+type: software
+title: "Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum"
+date-released: "2026-12-17"
+version: "14.0"
+doi: "10.5281/zenodo.25328616"
+url: "https://artificial-intelligence-uop.pages.dev/"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25328616"
+    description: "Permanent Archival Zenodo (CERN) Courseware Record DOI (Version 14.0)"
+  - type: doi
+    value: "10.5281/zenodo.24597079"
+    description: "Zenodo (CERN) Concept DOI Resolving Always to the Latest Version"
+  - type: doi
+    value: "10.5281/zenodo.25224330"
+    description: "Scientific Preprint Paper on Zenodo (CERN)"
+  - type: doi
+    value: "10.24433/CO.5177558.v2"
+    description: "Published IEEE Code Ocean Companion Compute Capsule (Version 2.0)"
+  - type: url
+    value: "https://artificial-intelligence-uop.pages.dev/"
+    description: "Live Bilingual Open Educational Portal (English & Greek)"
+license: "CC-BY-NC-SA-4.0"
+license-url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+authors:
+  - family-names: "Pefanis"
+    given-names: "Evangelos V."
+    orcid: "https://orcid.org/0009-0001-9983-0156"
+    email: "pefanis27@gmail.com"
+    city: "Patras"
+    country: "GR"
+abstract: "Independent open educational initiative (CC BY-NC-SA 4.0). Combines a feature-length multilingual 4K60 educational documentary, the zero-prerequisite AI First-Steps Academy ('From Zero to Light': interactive neuron trainer, visual math bridges, interactive Python Pre-Labs, everyday analogies glossary, and certified open sources), bilingual illustrated PDF monographs (English and Greek), bilingual illustrated overview presentations, executive brochures, bilingual lecture presentations, an interactive Knowledge Constellation, real-time mathematical visualizations and interactive simulators with live 1.42 GHz Radio Astronomy listening and Fast Radio Burst playback, the self-contained Models Manager Computer Vision MLOps laboratory (complete vision MLOps lifecycle, live IoU/NMS/mAP explorer, and executable laboratories), an interactive Python 3.12+ studio covering Core AI, PyTorch 2, Quantum Computing, and Models Manager MLOps with H5Web HDF5 inspection, the 'Starlight 1980' poetic sanctuary with Concert Grand Piano and Analog Poly-Synthesizer score, and a verified primary literature reading studio."
+keywords:
+  - "Artificial Intelligence"
+  - "Machine Learning"
+  - "Deep Learning"
+  - "Transformers"
+  - "Large Language Models"
+  - "Computer Vision"
+  - "MLOps"
+  - "Radio Astronomy"
+  - "Quantum Computing"
+  - "Open Educational Resource"
+  - "Interactive Python Laboratories"
+  - "Reproducible Research"
