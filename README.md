@@ -26,6 +26,35 @@
 
 It bridges mathematical foundations, live visual experimentation, executable Python 3.12+ & PyTorch laboratories, Computer Vision MLOps, Radio Astronomy signal processing, and Quantum Computing for university teaching, self-paced learners, and scientific outreach.
 
+## 4K @ 60fps Video Presentations
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://www.youtube.com/watch?v=eQKDgg7daPw">
+        <img src="./assets/ai-documentary-cover.jpg" alt="Full 4K60 Educational Documentary" width="100%" />
+      </a>
+      <br /><strong><a href="https://www.youtube.com/watch?v=eQKDgg7daPw">Full 4K @ 60fps Educational Documentary</a></strong>
+      <br /><sub>Multilingual subtitles (EL, EN, DE, ES, FR, IT, TR, RU, HI, ZH) • Indexed scientific chapters</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://www.youtube.com/watch?v=KknlPFrJkDM">
+        <img src="./assets/ai-presentation-video-cover.jpg" alt="4K60 Full Guided Portal Presentation" width="100%" />
+      </a>
+      <br /><strong><a href="https://www.youtube.com/watch?v=KknlPFrJkDM">4K @ 60fps Full Guided Portal Presentation</a></strong>
+      <br /><sub>Complete live walkthrough across all modules, simulators, Python labs &amp; Models Manager</sub>
+    </td>
+  </tr>
+</table>
+
+## Open Illustrated PDF Library (EL & EN)
+
+| Publication | English PDF | Greek PDF |
+| :--- | :--- | :--- |
+| **Illustrated Academic Monograph** | [Artificial_Intelligence_EN.pdf](https://artificial-intelligence-uop.pages.dev/docs/Artificial_Intelligence_EN.pdf) | [Artificial_Intelligence_EL.pdf](https://artificial-intelligence-uop.pages.dev/docs/Artificial_Intelligence_EL.pdf) |
+| **Illustrated Portal Presentation** | [Presentation_Portal_AI_EN.pdf](https://artificial-intelligence-uop.pages.dev/docs/Presentation_Portal_AI_EN.pdf) | [Presentation_Portal_AI_EL.pdf](https://artificial-intelligence-uop.pages.dev/docs/Presentation_Portal_AI_EL.pdf) |
+| **Academic Lecture Slide Deck** | [Presentation_AI_ML_DL_EN.pdf](https://artificial-intelligence-uop.pages.dev/docs/Presentation_AI_ML_DL_EN.pdf) | [Presentation_AI_ML_DL_EL.pdf](https://artificial-intelligence-uop.pages.dev/docs/Presentation_AI_ML_DL_EL.pdf) |
+
 ## Core Pillars
 
 * **AI First-Steps Academy ("From Zero to Light"):** Zero-prerequisite onboarding with a live Mini-Neuron trainer, interactive visual mathematical bridges, Python Pre-Labs, everyday analogies glossary, and guided missions.
@@ -41,7 +70,8 @@ It bridges mathematical foundations, live visual experimentation, executable Pyt
 | :--- | :--- |
 | **Live Open Portal (English)** | https://artificial-intelligence-uop.pages.dev/ |
 | **Live Open Portal (Greek)** | https://artificial-intelligence-uop.pages.dev/?lang=el |
-| **4K Guided Video Presentation (YouTube)** | https://www.youtube.com/watch?v=KknlPFrJkDM |
+| **4K Full Educational Documentary** | https://www.youtube.com/watch?v=eQKDgg7daPw |
+| **4K Guided Video Presentation** | https://www.youtube.com/watch?v=KknlPFrJkDM |
 | **Zenodo Archival Package (CERN)** | https://doi.org/10.5281/zenodo.25328616 |
 | **Scientific Preprint (Zenodo)** | https://doi.org/10.5281/zenodo.25224330 |
 | **IEEE Code Ocean Compute Capsule (v2)** | https://doi.org/10.24433/CO.5177558.v2 |
@@ -54,16 +84,16 @@ It bridges mathematical foundations, live visual experimentation, executable Pyt
 
 Machine-readable citation metadata is provided in [CITATION.cff](./CITATION.cff) (use GitHub's **Cite this repository** button in the sidebar), or cite directly via BibTeX:
 
-` ibtex
+```bibtex
 @misc{pefanis2026_open_portal_ai,
   author       = {Pefanis, Evangelos V.},
-  title        = {Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum (Version 14.0)},
+  title        = {Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs \& Quantum (Version 14.0)},
   year         = {2026},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25328616},
   url          = {https://artificial-intelligence-uop.pages.dev/}
 }
-`
+```
 
 ## License
 
