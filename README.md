@@ -4,6 +4,7 @@
   <p>
     <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Live_Portal_(EN)-Open_Now-0284C7?style=for-the-badge" alt="Live Portal EN" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Live_Portal_(EL)-Ελληνικά-0F766E?style=for-the-badge" alt="Live Portal EL" /></a>
+    <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Live_Space-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face Space" /></a>
     <a href="https://www.youtube.com/watch?v=KknlPFrJkDM"><img src="https://img.shields.io/badge/4K_Video_Tour-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="4K Video Presentation" /></a>
   </p>
   <p>
@@ -77,6 +78,7 @@ It bridges mathematical foundations, live visual experimentation, executable Pyt
 | **IEEE Code Ocean Compute Capsule (v2)** | https://doi.org/10.24433/CO.5177558.v2 |
 | **MERLOT Catalog Entry (CSU)** | https://www.merlot.org/merlot/viewMaterial.htm?id=824241702 |
 | **Creator ORCID** | https://orcid.org/0009-0001-9983-0156 |
+| **Hugging Face Space** | https://huggingface.co/spaces/pefanis27/Open-Portal-AI |
 | **IEEE Collabratec Profile** | https://ieee-collabratec.ieee.org/app/p/EvangelosPefanis |
 | **University Faculty Profile** | https://www.ece.uop.gr/en/staff/evangelos-pefanis/ |
 
