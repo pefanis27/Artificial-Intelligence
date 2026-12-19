@@ -48,13 +48,13 @@ It bridges mathematical foundations, live visual experimentation, executable Pyt
   </tr>
 </table>
 
-## Open Illustrated PDF Library (EL & EN)
+## Open Illustrated Publications (Read Online in Portal: EL & EN)
 
-| Publication | English PDF | Greek PDF |
+| Publication | English Edition (Online) | Greek Edition (Online) |
 | :--- | :--- | :--- |
-| **Illustrated Academic Monograph** | [Artificial_Intelligence_EN.pdf](https://artificial-intelligence-uop.pages.dev/docs/Artificial_Intelligence_EN.pdf) | [Artificial_Intelligence_EL.pdf](https://artificial-intelligence-uop.pages.dev/docs/Artificial_Intelligence_EL.pdf) |
-| **Illustrated Portal Presentation** | [Presentation_Portal_AI_EN.pdf](https://artificial-intelligence-uop.pages.dev/docs/Presentation_Portal_AI_EN.pdf) | [Presentation_Portal_AI_EL.pdf](https://artificial-intelligence-uop.pages.dev/docs/Presentation_Portal_AI_EL.pdf) |
-| **Academic Lecture Slide Deck** | [Presentation_AI_ML_DL_EN.pdf](https://artificial-intelligence-uop.pages.dev/docs/Presentation_AI_ML_DL_EN.pdf) | [Presentation_AI_ML_DL_EL.pdf](https://artificial-intelligence-uop.pages.dev/docs/Presentation_AI_ML_DL_EL.pdf) |
+| **Illustrated Academic Monograph** | [Read Monograph Online (EN)](https://artificial-intelligence-uop.pages.dev/) | [Ανάγνωση Μονογραφίας Online (EL)](https://artificial-intelligence-uop.pages.dev/?lang=el) |
+| **Illustrated Portal Presentation** | [Read Presentation Online (EN)](https://artificial-intelligence-uop.pages.dev/) | [Ανάγνωση Παρουσίασης Online (EL)](https://artificial-intelligence-uop.pages.dev/?lang=el) |
+| **Academic Lecture Slide Deck** | [View Lecture Slides Online (EN)](https://artificial-intelligence-uop.pages.dev/) | [Προβολή Διαφανειών Online (EL)](https://artificial-intelligence-uop.pages.dev/?lang=el) |
 
 ## Core Pillars
 
@@ -63,7 +63,7 @@ It bridges mathematical foundations, live visual experimentation, executable Pyt
 * **Interactive Mathematical Visualizations & Scientific Simulators:** Artificial Neuron, Backpropagation & Adam Optimizer Race, XOR Space Folding, 2D CNN Convolution, LSTM Memory & Forget Gate, Transformer Self-Attention, Regularization & Bias-Variance, ROC/PR-AUC, GPU Roofline, LLM Tokenization & RoPE, 4-Bit Quantization VRAM, LoRA / QLoRA Fine-Tuning & Alignment, Semantic RAG & MCP Agents, Reinforcement Learning, 1.42 GHz SETI Radio Astronomy De-Dispersion with live acoustic synthesis & Fast Radio Burst triggering, Diffusion, and 3D Quantum Bloch Sphere / Surface Code QEC / Grover & Bell CHSH simulators, unified by an interactive Knowledge Constellation.
 * **Models Manager (Computer Vision MLOps Studio):** Self-contained lifecycle environment featuring a live 2D CNN trainer, Grad-CAM explainability, error anatomy & Confusion Matrix, IoU/NMS/mAP explorer, SHA-256 Hashing Data Leakage auditing, INT8 Quantization, tamper testing, and executable Python MLOps labs (M1 to M4).
 * **Executable Python 3.12+ & PyTorch Laboratories:** Hands-on computational laboratories spanning Core Machine Learning & Deep Learning, PyTorch, Quantum Computing, and Models Manager MLOps, complemented by H5Web .h5 model inspection and verified in the published [IEEE Code Ocean Compute Capsule v2](https://doi.org/10.24433/CO.5177558.v2).
-* **Open Academic Library & Primary Literature Studio:** Illustrated bilingual PDF monographs (EL & EN), illustrated presentations, academic lecture decks, concise overview brochures, a structured university study roadmap, a curated Primary Literature & Verification Reading Studio (BibTeX / IEEE / APA 7), and the "Starlight 1980" poetic sanctuary with original 76 BPM symphonic music.
+* **Open Academic Library & Primary Literature Studio:** Illustrated bilingual monographs (EL & EN), illustrated presentations, academic lecture decks, concise overview brochures, a structured university study roadmap, a curated Primary Literature & Verification Reading Studio (BibTeX / IEEE / APA 7), and the "Starlight 1980" poetic sanctuary with original 76 BPM symphonic music.
 
 ## Direct Access & Archival Identifiers
 
@@ -89,7 +89,7 @@ Machine-readable citation metadata is provided in [CITATION.cff](./CITATION.cff)
 ```bibtex
 @misc{pefanis2026_open_portal_ai,
   author       = {Pefanis, Evangelos V.},
-  title        = {Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs \& Quantum (Version 14.0)},
+  title        = {Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum (Version 14.0)},
   year         = {2026},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25328616},
