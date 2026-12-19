@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum</h1>
-  <p><strong>Bilingual (English &amp; Greek) Open Educational Ecosystem • Version 14.0 • CC BY-NC-SA 4.0</strong></p>
+  <p><strong>Bilingual (English &amp; Greek) Open Educational Ecosystem • Version 14.0 • All Rights Reserved</strong></p>
   <p>
     <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Live_Portal_(EN)-Open_Now-0284C7?style=for-the-badge" alt="Live Portal EN" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Live_Portal_(EL)-Ελληνικά-0F766E?style=for-the-badge" alt="Live Portal EL" /></a>
@@ -13,7 +13,7 @@
     <a href="https://doi.org/10.24433/CO.5177558.v2"><img src="https://img.shields.io/badge/IEEE_Code_Ocean_v2-10.24433%2FCO.5177558.v2-1D4ED8?style=flat-square" alt="IEEE Code Ocean Capsule v2" /></a>
     <a href="https://www.merlot.org/merlot/viewMaterial.htm?id=824241702"><img src="https://img.shields.io/badge/MERLOT_CSU-ID_824241702-92400E?style=flat-square" alt="MERLOT" /></a>
     <a href="https://orcid.org/0009-0001-9983-0156"><img src="https://img.shields.io/badge/ORCID-0009%E2%80%900001%E2%80%909983%E2%80%900156-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
-    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/License-CC_BY_NC_SA_4.0-475569?style=flat-square" alt="CC BY-NC-SA 4.0" /></a>
+    <a href="./LICENSE"><img src="https://img.shields.io/badge/License-All_Rights_Reserved-475569?style=flat-square" alt="All Rights Reserved" /></a>
   </p>
   <br />
   <a href="https://artificial-intelligence-uop.pages.dev/">
@@ -23,7 +23,7 @@
 
 ## Overview
 
-**Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum** is an independent, bilingual (EL & EN) open educational ecosystem created by **Evangelos V. Pefanis** (Laboratory Teaching Staff, E.T.E.P., Department of Electrical & Computer Engineering, University of the Peloponnese, Patras, Greece) and released freely under **Creative Commons CC BY-NC-SA 4.0** with zero registration or installation barriers.
+**Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum** is an independent, bilingual (EL & EN) open educational ecosystem created by **Evangelos V. Pefanis** (Laboratory Teaching Staff, E.T.E.P., Department of Electrical & Computer Engineering, University of the Peloponnese, Patras, Greece) and provided freely for **online personal study and university classroom viewing** (**© 2026 Evangelos V. Pefanis • All Rights Reserved**) with zero registration or installation barriers.
 
 It bridges mathematical foundations, live visual experimentation, executable Python 3.12+ & PyTorch laboratories, Computer Vision MLOps, Radio Astronomy signal processing, and Quantum Computing for university teaching, self-paced learners, and scientific outreach.
 
@@ -99,4 +99,4 @@ Machine-readable citation metadata is provided in [CITATION.cff](./CITATION.cff)
 
 ## License
 
-Released freely under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**. See [LICENSE](./LICENSE) and https://creativecommons.org/licenses/by-nc-sa/4.0/.
+© 2026 Evangelos V. Pefanis • **All Rights Reserved** • **Free Online Educational Viewing Only**. See [LICENSE](./LICENSE) and the [Live Portal](https://artificial-intelligence-uop.pages.dev/).
