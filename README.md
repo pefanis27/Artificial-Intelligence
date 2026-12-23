@@ -1,20 +1,20 @@
 <div align="center">
-  <h2>Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum (v14.0)</h2>
-  <p>
-    <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_(EN)-Launch_Now-0284C7?style=for-the-badge" alt="Open Portal EN" /></a>
-    <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Open_Portal_(EL)-Ελληνικά-0F766E?style=for-the-badge" alt="Open Portal EL" /></a>
-    <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0"><img src="https://img.shields.io/badge/Windows_Desktop-v14.0_Setup-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 and 11 Desktop Edition v14.0" /></a>
-    <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-20_Pages_(EN)-8B5CF6?style=for-the-badge" alt="Illustrated Presentation PDF" /></a>
-    <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Space-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face Space" /></a>
-  </p>
   <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f">
     <img src="./assets/microsoft-verification-panel.png" alt="Microsoft Security Intelligence Verified: No Malware Detected for Open Portal: Artificial Intelligence v14.0" width="100%" />
   </a>
+  <p>
+    <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_(EN)-Launch_Now-0284C7?style=flat-square" alt="Open Portal EN" /></a>
+    <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Open_Portal_(EL)-Ελληνικά-0F766E?style=flat-square" alt="Open Portal EL" /></a>
+    <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0"><img src="https://img.shields.io/badge/Windows_Desktop-v14.0_Setup-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 and 11 Desktop Edition v14.0" /></a>
+    <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-20_Pages_(EN)-8B5CF6?style=flat-square" alt="Illustrated Presentation PDF" /></a>
+    <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Space-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face Space" /></a>
+  </p>
 </div>
 
 https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 
 <div align="center">
+  <h2>Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum (v14.0)</h2>
   <p>
     <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f"><img src="https://img.shields.io/badge/Microsoft_WDSI-Defender_Antivirus_(Clean)-10B981?style=flat-square" alt="Microsoft Defender Antivirus Verification Report" /></a>
     <a href="https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5"><img src="https://img.shields.io/badge/Microsoft_WDSI-SmartScreen_(Clean)-0EA5E9?style=flat-square" alt="Microsoft Defender SmartScreen Verification Report" /></a>
