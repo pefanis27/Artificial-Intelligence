@@ -791,6 +791,52 @@
       word-break: break-all;
     }
 
+    .sha-dl-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 8px;
+      background: rgba(0, 229, 255, 0.14);
+      border: 1px solid rgba(92, 230, 255, 0.52);
+      color: #dcfaff;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: background 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+    }
+
+    .sha-dl-link:hover {
+      background: rgba(0, 229, 255, 0.26);
+      border-color: var(--gold);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .win-first-run-note {
+      flex: 1 0 100%;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.12), rgba(0, 180, 216, 0.10));
+      border: 1px solid rgba(84, 240, 184, 0.42);
+      font-size: 12.8px;
+      line-height: 1.5;
+      color: #d9f6ff;
+    }
+
+    .win-first-run-note svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--emerald);
+    }
+
+    .win-first-run-note strong {
+      color: #ffffff;
+    }
+
     .dl-actions {
       display: flex;
       flex-direction: column;
@@ -1779,7 +1825,7 @@
             <p class="ms-sub" data-i18n="ms_sub">Επαληθευμένο από το Microsoft Defender Antivirus (Windows 11) και το Microsoft Defender SmartScreen, ελεύθερη δίγλωσση έκδοση (EL &amp; EN).</p>
             <div class="ms-links-row">
               <a class="wdsi-chip em" href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f" target="_blank" rel="noopener noreferrer" data-i18n="wdsi_av">Αναφορά Defender Antivirus (Windows 11)</a>
-              <a class="wdsi-chip cy" href="https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5" target="_blank" rel="noopener noreferrer" data-i18n="wdsi_ss">Αναφορά Defender SmartScreen</a>
+              <a class="wdsi-chip cy" href="https://www.microsoft.com/en-us/wdsi/submission/2d5c8c2e-a63d-4191-9425-3febf206d534" target="_blank" rel="noopener noreferrer" data-i18n="wdsi_ss">Αναφορά Defender SmartScreen</a>
               <span class="wdsi-chip gd" data-i18n="wdsi_ver">Έκδοση 14.0, Windows 10 &amp; 11</span>
             </div>
           </div>
@@ -1805,6 +1851,7 @@
           <p class="dl-sub" data-i18n="dl_sub">Ελεύθερη δίγλωσση έκδοση (EL &amp; EN) για Windows 10 &amp; 11, εγκατάσταση στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή και πρωτότυπη μουσική.</p>
           <div class="sha-bar">
             <span class="sha-pill"><strong>SHA-256</strong><code>0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</code></span>
+            <a class="sha-dl-link" href="./assets/SHA256SUMS.txt" download="SHA256SUMS.txt" data-i18n="btn_dl_sha">Λήψη αρχείου SHA-256</a>
           </div>
         </div>
       </div>
@@ -1829,6 +1876,11 @@
           <a class="ghost-btn" href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="btn_release">Σελίδα Έκδοσης v14.0</a>
           <a class="ghost-btn" href="https://artificial-intelligence-uop.pages.dev/" target="_blank" rel="noopener noreferrer" id="btnWebPortal" data-i18n="btn_portal">Διαδικτυακό Portal</a>
         </div>
+      </div>
+
+      <div class="win-first-run-note" role="note">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="M12 2L4 5v6c0 5.2 3.4 9.8 8 11 4.6-1.2 8-5.8 8-11V5l-8-3z"/><path d="M9 12.2l2 2 4.2-4.2"/></svg>
+        <span data-i18n="win_first_run">Σημείωση πρώτης εκτέλεσης στα Windows 11 &amp; 10: Επειδή η εφαρμογή διατίθεται ελεύθερα απευθείας από το GitHub, τα Windows ενδέχεται στην πρώτη εκτέλεση να εμφανίσουν τυπική ειδοποίηση προστασίας. Επιλέξτε «Περισσότερες πληροφορίες» και έπειτα «Εκτέλεση ούτως ή άλλως» (ή «Εγκατάσταση ούτως ή άλλως»). Το αρχείο είναι επίσημα επαληθευμένο ως ασφαλές από το Microsoft Security Intelligence.</span>
       </div>
     </section>
 
@@ -2079,7 +2131,8 @@
         <ol class="steps-list">
           <li><span class="step-num">1</span><span data-i18n="ins_1">Κατεβάστε το αρχείο εγκατάστασης OpenPortalAI_14.0.0.0_x64_Setup.exe για υπολογιστές Windows 10 &amp; 11.</span></li>
           <li><span class="step-num">2</span><span data-i18n="ins_2">Εκτελέστε τον οδηγό εγκατάστασης, ο οποίος ολοκληρώνεται στον φάκελο χρήστη χωρίς ανάγκη δικαιωμάτων διαχειριστή.</span></li>
-          <li><span class="step-num">3</span><span data-i18n="ins_3">Ανοίξτε το Open Portal: Artificial Intelligence από την επιφάνεια εργασίας ή το μενού Έναρξη, με πλήρη υποστήριξη απεγκατάστασης από τις Ρυθμίσεις των Windows.</span></li>
+          <li><span class="step-num">3</span><span data-i18n="ins_3">Αν στην πρώτη εκτέλεση εμφανιστεί η τυπική προειδοποίηση των Windows για εφαρμογές που κατεβαίνουν απευθείας από το GitHub, επιλέξτε «Περισσότερες πληροφορίες» και έπειτα «Εκτέλεση ούτως ή άλλως» (ή «Εγκατάσταση ούτως ή άλλως»).</span></li>
+          <li><span class="step-num">4</span><span data-i18n="ins_4">Ανοίξτε το Open Portal: Artificial Intelligence από την επιφάνεια εργασίας ή το μενού Έναρξη, με πλήρη υποστήριξη απεγκατάστασης από τις Ρυθμίσεις των Windows.</span></li>
         </ol>
       </article>
 
@@ -2211,6 +2264,8 @@
           wdsi_ver: "Έκδοση 14.0, Windows 10 & 11",
           dl_kicker: "ΑΠΕΥΘΕΙΑΣ ΟΔΗΓΟΣ ΕΓΚΑΤΑΣΤΑΣΗΣ WINDOWS 10 & 11 (ΕΚΔΟΣΗ 14.0)",
           dl_sub: "Ελεύθερη δίγλωσση έκδοση (EL & EN) για Windows 10 & 11, εγκατάσταση στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή και πρωτότυπη μουσική.",
+          btn_dl_sha: "Λήψη αρχείου SHA-256",
+          win_first_run: "Σημείωση πρώτης εκτέλεσης στα Windows 11 & 10: Επειδή η εφαρμογή διατίθεται ελεύθερα απευθείας από το GitHub, τα Windows ενδέχεται στην πρώτη εκτέλεση να εμφανίσουν τυπική ειδοποίηση προστασίας. Επιλέξτε «Περισσότερες πληροφορίες» και έπειτα «Εκτέλεση ούτως ή άλλως» (ή «Εγκατάσταση ούτως ή άλλως»). Το αρχείο είναι επίσημα επαληθευμένο ως ασφαλές από το Microsoft Security Intelligence.",
           cta_main: "ΛΗΨΗ SETUP",
           cta_sub: "Windows 10 & 11, Ελεύθερη Έκδοση",
           btn_release: "Σελίδα Έκδοσης v14.0",
@@ -2262,7 +2317,8 @@
           ins_h: "Βήματα Εγκατάστασης στα Windows 10 & 11",
           ins_1: "Κατεβάστε το αρχείο εγκατάστασης OpenPortalAI_14.0.0.0_x64_Setup.exe για υπολογιστές Windows 10 & 11.",
           ins_2: "Εκτελέστε τον οδηγό εγκατάστασης, ο οποίος ολοκληρώνεται στον φάκελο χρήστη χωρίς ανάγκη δικαιωμάτων διαχειριστή.",
-          ins_3: "Ανοίξτε το Open Portal: Artificial Intelligence από την επιφάνεια εργασίας ή το μενού Έναρξη, με πλήρη υποστήριξη απεγκατάστασης από τις Ρυθμίσεις των Windows.",
+          ins_3: "Αν στην πρώτη εκτέλεση εμφανιστεί η τυπική προειδοποίηση των Windows για εφαρμογές που κατεβαίνουν απευθείας από το GitHub, επιλέξτε «Περισσότερες πληροφορίες» και έπειτα «Εκτέλεση ούτως ή άλλως» (ή «Εγκατάσταση ούτως ή άλλως»).",
+          ins_4: "Ανοίξτε το Open Portal: Artificial Intelligence από την επιφάνεια εργασίας ή το μενού Έναρξη, με πλήρη υποστήριξη απεγκατάστασης από τις Ρυθμίσεις των Windows.",
           ref_fac: "Πανεπιστημιακό Προφίλ",
           ref_priv: "Πολιτική Απορρήτου (EL & EN)",
           ft_pre: "Δημιουργία & Επιμέλεια:",
@@ -2290,6 +2346,8 @@
           wdsi_ver: "Version 14.0, Windows 10 & 11",
           dl_kicker: "DIRECT WINDOWS 10 & 11 DESKTOP INSTALLER (VERSION 14.0)",
           dl_sub: "Free bilingual desktop edition (EL & EN) for Windows 10 & 11, clean user-folder installation without administrator privileges and original music.",
+          btn_dl_sha: "Download SHA-256 File",
+          win_first_run: "First-launch note on Windows 11 & 10: Because the installer is freely distributed directly via GitHub, Windows may display a standard protection notice on first launch. Select More info and then Run anyway (or Install anyway). The installer is officially verified clean by Microsoft Security Intelligence.",
           cta_main: "DOWNLOAD SETUP",
           cta_sub: "Windows 10 & 11, Free Edition",
           btn_release: "Release v14.0 Page",
@@ -2341,7 +2399,8 @@
           ins_h: "Installation Steps on Windows 10 & 11",
           ins_1: "Download the OpenPortalAI_14.0.0.0_x64_Setup.exe installer for Windows 10 & 11.",
           ins_2: "Run the installation wizard, which installs cleanly inside your user folder without administrator privileges.",
-          ins_3: "Launch Open Portal: Artificial Intelligence from the desktop or Start menu, with clean removal anytime through Windows Settings.",
+          ins_3: "If Windows displays its standard protection notice on first launch for apps downloaded directly from GitHub, select More info and then Run anyway (or Install anyway).",
+          ins_4: "Launch Open Portal: Artificial Intelligence from the desktop or Start menu, with clean removal anytime through Windows Settings.",
           ref_fac: "University Faculty Profile",
           ref_priv: "Privacy Policy (EL & EN)",
           ft_pre: "Creation & Curation:",
