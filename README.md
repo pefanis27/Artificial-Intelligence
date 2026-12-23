@@ -5,6 +5,7 @@
     <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_(EN)-Launch_Now-0284C7?style=for-the-badge" alt="Open Portal EN" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Open_Portal_(EL)-Ελληνικά-0F766E?style=for-the-badge" alt="Open Portal EL" /></a>
     <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0"><img src="https://img.shields.io/badge/Windows_Desktop-v14.0_Setup-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 and 11 Desktop Edition v14.0" /></a>
+    <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-20_Pages_(EN)-8B5CF6?style=for-the-badge" alt="Illustrated Presentation PDF" /></a>
     <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Space-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face Space" /></a>
     <a href="https://www.youtube.com/watch?v=KknlPFrJkDM"><img src="https://img.shields.io/badge/4K_Video_Tour-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="4K Video Presentation" /></a>
   </p>
@@ -23,11 +24,11 @@
   </a>
 </div>
 
-## Windows 10 & 11 Desktop Edition & Microsoft Verification
+## Windows 10 & 11 Desktop Edition & Microsoft Security Verification
 
 <div align="center">
   <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0">
-    <img src="./assets/microsoft-verification-panel.png" alt="Microsoft Security and Store Verification Panel for Open Portal: Artificial Intelligence v14.0" width="100%" />
+    <img src="./assets/microsoft-verification-panel.png" alt="Microsoft Security Verification Panel for Open Portal: Artificial Intelligence v14.0" width="100%" />
   </a>
   <p>
     <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0"><img src="https://img.shields.io/badge/Download_Windows_Setup-v14.0_(x64)-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Setup v14.0" /></a>
@@ -38,8 +39,73 @@
 
 * **Microsoft Defender Antivirus (Windows 11):** Verified **`No malware detected`** (`Cloud` and `Client 1.467.121.0`, Status `Completed`, Submission [`7ea9b5b7-0a75-4391-9166-179dd14b170f`](https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f)).
 * **Microsoft Defender SmartScreen:** Verified **`No malware detected`** (`Cloud` and `Client 1.467.121.0`, Status `Completed`, Submission [`1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5`](https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5)).
-* **Microsoft Store Partner Center (`Store ID 9N9HP8H36KK4`):** Official MSIX package (`v14.0.0.0`, `x64`, `Validated`, Submission `1152921505702772409`, Publisher `Evangelos V. Pefanis`) currently in Microsoft Certification.
-* **Direct Windows Installer (`v14.0`):** Download [`OpenPortalAI_14.0.0.0_x64_Setup.exe`](https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0) with cryptographic verification `SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68`.
+* **Direct Windows Installer (`v14.0`):** Download [`OpenPortalAI_14.0.0.0_x64_Setup.exe`](https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0) with verified integrity `SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68`.
+
+## Official Showcase Trailer (Original Symphonic Score)
+
+https://github.com/user-attachments/assets/587550f9-8f7f-4cd7-bbdc-c749ebd58467
+
+## Featured Illustrated Presentation (PDF, 20 Pages, English Edition)
+
+<table>
+  <tr>
+    <td width="34%" align="center" valign="middle">
+      <a href="./assets/Presentation_Portal_AI_EN.pdf">
+        <img src="./assets/presentation-portal-ai-en-cover.jpg" alt="From Patras to the Global Constellation of AI Knowledge, Illustrated Presentation Cover" width="100%" />
+      </a>
+    </td>
+    <td width="66%" align="left" valign="middle">
+      <h3>From Patras to the Global Constellation of AI Knowledge</h3>
+      <p>Read the complete <strong>20-page illustrated English presentation</strong> of <strong>Open Portal: Artificial Intelligence (Version 14.0)</strong> directly on GitHub or download it for offline academic review. The edition presents the 4K documentary chapters, Knowledge Constellation, Active Mathematical Visualizations, Interactive Simulators, Models Manager Computer Vision MLOps Studio, Python 3.12+ laboratories, 1.42 GHz Radio Astronomy, Quantum Computing, and the Starlight 1980 symphonic sanctuary.</p>
+      <p>
+        <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Read_Illustrated_PDF-20_Pages_(EN)-0EA5E9?style=for-the-badge" alt="Read Illustrated Presentation PDF" /></a>
+        <a href="https://raw.githubusercontent.com/pefanis27/Artificial-Intelligence/main/assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Download_PDF-Direct_File-10B981?style=for-the-badge" alt="Download Presentation PDF" /></a>
+        <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Greek_Edition-Open_in_Portal-0F766E?style=for-the-badge" alt="Read Greek Edition in Portal" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+## Visual Showcase Gallery (Active Symphonic Music, 1920x1080)
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/gallery-hero-el.jpg" alt="Greek Edition Hero with Active Symphonic Music" width="100%" />
+      <br /><strong>Greek Edition Hero (EL &amp; EN)</strong>
+      <br /><sub>Bilingual desktop and web experience with full active symphonic music and archival identifiers</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/gallery-live-math.jpg" alt="Active Mathematical Visualizations" width="100%" />
+      <br /><strong>Active Mathematical Visualizations (4K60)</strong>
+      <br /><sub>Artificial Neuron, 3D Loss Landscapes, 3D XOR Folding, CNNs, LSTMs, and Self-Attention</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/gallery-simulators.jpg" alt="Interactive Mathematical Simulators" width="100%" />
+      <br /><strong>Interactive 3D Scientific Simulators</strong>
+      <br /><sub>Hands-on exploration of Optimizers, Decision Planes, 3D XOR Space Folding, Diffusion, and Bloch Sphere</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/gallery-models-manager.jpg" alt="Models Manager Computer Vision MLOps Studio" width="100%" />
+      <br /><strong>Models Manager: Computer Vision MLOps</strong>
+      <br /><sub>Grad-CAM Explainability, Confusion Matrix, IoU, NMS, SHA-256 Hashing, and INT8 Quantization</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/gallery-document-reader-el.jpg" alt="Illustrated Bilingual Publications Reader" width="100%" />
+      <br /><strong>Illustrated Bilingual Publications (EL &amp; EN)</strong>
+      <br /><sub>Academic monographs, presentations, and lecture slide decks in dedicated reading view</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/gallery-python-labs.jpg" alt="Interactive Python 3.12+ and PyTorch Laboratories" width="100%" />
+      <br /><strong>Python 3.12+ &amp; PyTorch Laboratories</strong>
+      <br /><sub>Structured bilingual scientific experiments spanning Deep Learning, MLOps, Radio Astronomy, and Quantum</sub>
+    </td>
+  </tr>
+</table>
 
 ## Overview
 
@@ -74,8 +140,8 @@ It bridges mathematical foundations, active visual experimentation, executable P
   <thead>
     <tr>
       <th align="left">Publication</th>
-      <th align="left">English Edition (Online)</th>
-      <th align="left">Greek Edition (Online)</th>
+      <th align="left">English Edition</th>
+      <th align="left">Greek Edition</th>
     </tr>
   </thead>
   <tbody>
@@ -86,7 +152,7 @@ It bridges mathematical foundations, active visual experimentation, executable P
     </tr>
     <tr>
       <td><strong>Illustrated Portal Presentation</strong></td>
-      <td><a href="https://artificial-intelligence-uop.pages.dev/">Read Presentation Online (EN)</a></td>
+      <td><a href="./assets/Presentation_Portal_AI_EN.pdf">Read Full PDF on GitHub (EN)</a></td>
       <td><a href="https://artificial-intelligence-uop.pages.dev/?lang=el">Ανάγνωση Παρουσίασης Online (EL)</a></td>
     </tr>
     <tr>
@@ -111,6 +177,7 @@ It bridges mathematical foundations, active visual experimentation, executable P
 * **Official Open Portal (English):** https://artificial-intelligence-uop.pages.dev/
 * **Official Open Portal (Greek):** https://artificial-intelligence-uop.pages.dev/?lang=el
 * **Windows 10 & 11 Desktop Installer (Release v14.0):** https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0
+* **Illustrated Presentation PDF (20 Pages, EN):** https://github.com/pefanis27/Artificial-Intelligence/blob/main/assets/Presentation_Portal_AI_EN.pdf
 * **Microsoft Defender Antivirus Verification (WDSI):** https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f
 * **Microsoft Defender SmartScreen Verification (WDSI):** https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5
 * **4K Full Educational Documentary:** https://www.youtube.com/watch?v=eQKDgg7daPw
