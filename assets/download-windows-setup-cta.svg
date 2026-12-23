@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 112" width="880" height="112" role="img" aria-label="Direct Windows Installer v14.0: Download OpenPortalAI_14.0.0.0_x64_Setup.exe with verified SHA-256">
+  <defs>
+    <!-- Outer luminous gold-cyan-emerald gradient border -->
+    <linearGradient id="outerBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd666" />
+      <stop offset="35%" stop-color="#00e5ff" />
+      <stop offset="70%" stop-color="#34f5b5" />
+      <stop offset="100%" stop-color="#ffd666" />
+    </linearGradient>
+
+    <!-- Deep cosmic sapphire canvas -->
+    <linearGradient id="bgBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07193d" />
+      <stop offset="50%" stop-color="#030b1e" />
+      <stop offset="100%" stop-color="#061738" />
+    </linearGradient>
+
+    <!-- Aurora glow flares -->
+    <radialGradient id="glowLeft" cx="10%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRight" cx="88%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#34f5b5" stop-opacity="0.38" />
+      <stop offset="55%" stop-color="#ffd666" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#34f5b5" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowCenter" cx="46%" cy="0%" r="52%">
+      <stop offset="0%" stop-color="#ffd666" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ffd666" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Top laser rim highlight -->
+    <linearGradient id="rimBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="22%" stop-color="#00e5ff" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#ffe184" stop-opacity="1" />
+      <stop offset="78%" stop-color="#34f5b5" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#34f5b5" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Radiant CTA Download Button fill -->
+    <linearGradient id="ctaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00d8ff" />
+      <stop offset="52%" stop-color="#19e6b2" />
+      <stop offset="100%" stop-color="#ffd25a" />
+    </linearGradient>
+    <linearGradient id="ctaInner" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b2c5c" />
+      <stop offset="100%" stop-color="#051734" />
+    </linearGradient>
+
+    <!-- Left Windows box gradient -->
+    <linearGradient id="winBox" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d326e" />
+      <stop offset="100%" stop-color="#051533" />
+    </linearGradient>
+
+    <!-- Moving highlight sheen across CTA button -->
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="panelClip">
+      <rect x="2" y="2" width="876" height="108" rx="17" />
+    </clipPath>
+    <clipPath id="ctaClip">
+      <rect x="652" y="16" width="210" height="58" rx="14" />
+    </clipPath>
+
+    <filter id="arrowGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Gradient Border -->
+  <rect x="0" y="0" width="880" height="112" rx="19" fill="url(#outerBorder)" />
+
+  <!-- Clipped Inner Cosmic Canvas -->
+  <g clip-path="url(#panelClip)">
+    <rect x="2" y="2" width="876" height="108" rx="17" fill="url(#bgBase)" />
+    <rect x="2" y="2" width="876" height="108" fill="url(#glowLeft)" />
+    <rect x="2" y="2" width="876" height="108" fill="url(#glowCenter)" />
+    <rect x="2" y="2" width="876" height="108" fill="url(#glowRight)" />
+
+    <!-- Subtle orbital arcs and starfield -->
+    <ellipse cx="440" cy="82" rx="410" ry="52" fill="none" stroke="#00e5ff" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6" />
+    <circle cx="94" cy="18" r="1.2" fill="#ffd666" opacity="0.75" />
+    <circle cx="290" cy="14" r="1.1" fill="#00e5ff" opacity="0.7" />
+    <circle cx="520" cy="16" r="1.3" fill="#34f5b5" opacity="0.75" />
+    <circle cx="635" cy="70" r="1.1" fill="#ffd666" opacity="0.65" />
+
+    <!-- Top Rim Highlight Beam -->
+    <rect x="44" y="2" width="792" height="2" fill="url(#rimBeam)" />
+
+    <!-- Left Windows Icon Badge -->
+    <g transform="translate(18, 17)">
+      <rect x="0" y="0" width="54" height="54" rx="14" fill="url(#winBox)" stroke="#00e5ff" stroke-opacity="0.7" stroke-width="1.5" />
+      <g transform="translate(13, 13)">
+        <rect x="0" y="0" width="12.5" height="12.5" rx="2" fill="#38d9ff" />
+        <rect x="15.5" y="0" width="12.5" height="12.5" rx="2" fill="#00b4ff" />
+        <rect x="0" y="15.5" width="12.5" height="12.5" rx="2" fill="#00a4ef" />
+        <rect x="15.5" y="15.5" width="12.5" height="12.5" rx="2" fill="#0086d6" />
+      </g>
+    </g>
+
+    <!-- Center Typography Block -->
+    <g transform="translate(86, 0)">
+      <!-- Kicker row with pulsing green dot -->
+      <circle cx="5" cy="25" r="3.6" fill="#34f5b5">
+        <animate attributeName="opacity" values="1;0.45;1" dur="1.8s" repeatCount="indefinite" />
+      </circle>
+      <text x="15" y="29" fill="#ffd970" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="10.8" font-weight="700" letter-spacing="1.45">DIRECT WINDOWS 10 &amp; 11 INSTALLER (VERSION 14.0)</text>
+
+      <!-- Main Filename Headline -->
+      <text x="0" y="54" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="20.5" font-weight="700" letter-spacing="-0.2">OpenPortalAI_14.0.0.0_x64_Setup.exe</text>
+
+      <!-- Subtitle info chips -->
+      <text x="0" y="72" fill="#9ef0ff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="11.4" font-weight="600">Free Bilingual Desktop Edition (EL &amp; EN), Microsoft Defender Verified Clean, 159.58 MB</text>
+    </g>
+
+    <!-- Right Eye-Catching Animated Download Button -->
+    <g>
+      <!-- Outer pulsing aura behind CTA button -->
+      <rect x="649" y="13" width="216" height="64" rx="16" fill="#34f5b5" fill-opacity="0.16">
+        <animate attributeName="fill-opacity" values="0.10;0.28;0.10" dur="1.7s" repeatCount="indefinite" />
+      </rect>
+      <!-- Button luminous gradient frame -->
+      <rect x="652" y="16" width="210" height="58" rx="14" fill="url(#ctaGrad)" />
+      <!-- Inner deep sapphire glass surface -->
+      <rect x="654" y="18" width="206" height="54" rx="12" fill="url(#ctaInner)" />
+
+      <!-- Animated diagonal sheen sweep -->
+      <g clip-path="url(#ctaClip)">
+        <rect x="570" y="12" width="76" height="68" fill="url(#sheenGrad)" transform="skewX(-22)">
+          <animateTransform attributeName="transform" type="translate" values="-40 0; 340 0; 340 0" keyTimes="0;0.45;1" dur="3.4s" repeatCount="indefinite" additive="sum" />
+        </rect>
+      </g>
+
+      <!-- Animated Bouncing Download Arrow Circle -->
+      <g transform="translate(684, 45)">
+        <!-- Pulsing emerald ring -->
+        <circle cx="0" cy="0" r="19" fill="#34f5b5" fill-opacity="0.18" stroke="#34f5b5" stroke-width="1.4" stroke-opacity="0.85">
+          <animate attributeName="r" values="18;21;18" dur="1.4s" repeatCount="indefinite" />
+          <animate attributeName="stroke-opacity" values="0.95;0.35;0.95" dur="1.4s" repeatCount="indefinite" />
+        </circle>
+        <!-- Static Download Tray Base -->
+        <path d="M-9 7.5 L-9 10.5 L9 10.5 L9 7.5" fill="none" stroke="#ffd666" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+        <!-- Animated Bouncing Downward Arrow -->
+        <g filter="url(#arrowGlow)">
+          <path d="M0 -11 L0 4.5 M-6.5 -1.5 L0 5.2 L6.5 -1.5" fill="none" stroke="#6affd0" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+          <animateTransform attributeName="transform" type="translate" values="0 -5.4; 0 3.8; 0 -5.4" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" calcMode="spline" dur="1.05s" repeatCount="indefinite" />
+        </g>
+      </g>
+
+      <!-- CTA Button Text -->
+      <text x="714" y="42" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="0.4">DOWNLOAD</text>
+      <text x="714" y="59" fill="#ffd970" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="10.8" font-weight="700" letter-spacing="0.5">WINDOWS SETUP</text>
+    </g>
+
+    <!-- Bottom Verified SHA-256 Bar -->
+    <rect x="2" y="84" width="876" height="26" fill="#020816" fill-opacity="0.88" />
+    <line x1="2" y1="84" x2="878" y2="84" stroke="#00e5ff" stroke-opacity="0.28" stroke-width="1" />
+
+    <!-- SHA-256 Badge & Full Verified Checksum -->
+    <rect x="18" y="89" width="114" height="16" rx="4" fill="#34f5b5" fill-opacity="0.16" stroke="#34f5b5" stroke-opacity="0.55" stroke-width="0.9" />
+    <text x="25" y="100.5" fill="#7dffcf" font-family="Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.4" font-weight="700">VERIFIED SHA-256</text>
+    <text x="142" y="100.5" fill="#cbe5ff" font-family="Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="500">0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</text>
+    <text x="862" y="100.5" text-anchor="end" fill="#ffd970" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="9.8" font-weight="700">Click Here to Download Setup (v14.0)</text>
+  </g>
+</svg>
