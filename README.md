@@ -1,16 +1,16 @@
 <div align="center">
   <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f">
-    <img src="./assets/microsoft-verification-panel.png" alt="Microsoft Security Intelligence Verified: No Malware Detected for Open Portal: Artificial Intelligence v14.0" width="100%" />
+    <img src="./assets/microsoft-verification-panel.png" alt="Microsoft Security Intelligence Verified (EL & EN): No Malware Detected, Επαληθευμένο από τη Microsoft" width="100%" />
   </a>
   <br />
   <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0">
-    <img src="./assets/download-windows-setup-cta.svg" alt="Direct Windows Installer (v14.0): Download OpenPortalAI_14.0.0.0_x64_Setup.exe with verified integrity SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68" width="100%" />
+    <img src="./assets/download-windows-setup-cta.svg" alt="Direct Windows 10 and 11 Installer (v14.0), Οδηγός Εγκατάστασης Windows: OpenPortalAI_14.0.0.0_x64_Setup.exe, SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68" width="100%" />
   </a>
   <p>
     <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_(EN)-Launch_Now-00b4d8?style=flat-square&labelColor=061534" alt="Open Portal EN" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Open_Portal_(EL)-Ελληνικά-10b981?style=flat-square&labelColor=061534" alt="Open Portal EL" /></a>
-    <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/download/v14.0/OpenPortalAI_14.0.0.0_x64_Setup.exe"><img src="https://img.shields.io/badge/Windows_Setup-Direct_.exe_Download-0078d4?style=flat-square&labelColor=061534&logo=windows&logoColor=38d9ff" alt="Direct Windows Setup Download" /></a>
-    <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-English_Edition-8b5cf6?style=flat-square&labelColor=061534" alt="Illustrated Presentation PDF" /></a>
+    <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/download/v14.0/OpenPortalAI_14.0.0.0_x64_Setup.exe"><img src="https://img.shields.io/badge/Windows_Setup-Λήψη_.exe_(159.58_MB)-0078d4?style=flat-square&labelColor=061534&logo=windows&logoColor=38d9ff" alt="Direct Windows Setup Download" /></a>
+    <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-Παρουσίαση_(EN)-8b5cf6?style=flat-square&labelColor=061534" alt="Illustrated Presentation PDF" /></a>
     <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Space-f59e0b?style=flat-square&labelColor=061534" alt="Hugging Face Space" /></a>
   </p>
 </div>
@@ -30,7 +30,7 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 </div>
 
 <p align="center">
-  <img src="./assets/sec-presentation-pdf.svg" alt="Featured Illustrated Presentation (English Edition)" width="100%" />
+  <img src="./assets/sec-presentation-pdf.svg" alt="Featured Illustrated Presentation, Εικονογραφημένη Παρουσίαση (EL & EN)" width="100%" />
 </p>
 
 <table>
@@ -42,69 +42,76 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
     </td>
     <td width="66%" align="left" valign="middle">
       <h3>From Patras to the Global Constellation of AI Knowledge</h3>
-      <p>Read the complete <strong>illustrated English presentation</strong> of <strong>Open Portal: Artificial Intelligence (Version 14.0)</strong> directly on GitHub or download it for offline academic review. The edition presents the 4K documentary chapters, Knowledge Constellation, Active Mathematical Visualizations, Interactive Simulators, Models Manager Computer Vision MLOps Studio, Python 3.12+ laboratories, 1.42 GHz Radio Astronomy, Quantum Computing, and the Starlight 1980 symphonic sanctuary.</p>
+      <p><strong>English (EN):</strong> Read the illustrated English overview presentation of <strong>Open Portal: Artificial Intelligence (Version 14.0)</strong> directly on GitHub or download it for academic review. It unites the 4K documentary chapters, Knowledge Constellation, Active Mathematical Visualizations, Interactive Simulators, Models Manager Computer Vision MLOps Studio, Python 3.12+ laboratories, 1.42 GHz Radio Astronomy, Quantum Computing, and the Starlight 1980 symphonic sanctuary.</p>
+      <p><strong>Ελληνικά (EL):</strong> Διαβάστε την πλήρη εικονογραφημένη αγγλική παρουσίαση του <strong>Open Portal: Artificial Intelligence (Έκδοση 14.0)</strong> απευθείας στο GitHub ή ανοίξτε την αντίστοιχη ελληνική έκδοση στο Portal. Παρουσιάζει το εκπαιδευτικό ντοκιμαντέρ 4K @ 60fps, τον Αστερισμό Γνώσης, τις ενεργές μαθηματικές οπτικοποιήσεις, τους προσομοιωτές, το Models Manager Computer Vision MLOps, τα εργαστήρια Python 3.12+, τη Ραδιοαστρονομία 1.42 GHz, την Κβαντική Υπολογιστική και το Αστρόφως 1980.</p>
       <p>
-        <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Read_Illustrated_PDF-Open_on_GitHub-00b4d8?style=for-the-badge&labelColor=061534" alt="Read Illustrated Presentation PDF" /></a>
-        <a href="https://raw.githubusercontent.com/pefanis27/Artificial-Intelligence/main/assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Download_PDF-Direct_File-10b981?style=for-the-badge&labelColor=061534" alt="Download Presentation PDF" /></a>
-        <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Greek_Edition-Open_in_Portal-f59e0b?style=for-the-badge&labelColor=061534" alt="Read Greek Edition in Portal" /></a>
+        <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Read_PDF_(EN)-Ανάγνωση_στο_GitHub-00b4d8?style=for-the-badge&labelColor=061534" alt="Read Illustrated Presentation PDF" /></a>
+        <a href="https://raw.githubusercontent.com/pefanis27/Artificial-Intelligence/main/assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Download_PDF-Άμεση_Λήψη-10b981?style=for-the-badge&labelColor=061534" alt="Download Presentation PDF" /></a>
+        <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Greek_Edition_(EL)-Ελληνική_Έκδοση_στο_Portal-f59e0b?style=for-the-badge&labelColor=061534" alt="Read Greek Edition in Portal" /></a>
       </p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="./assets/sec-visual-gallery.svg" alt="Visual Showcase Gallery Across Modules and Laboratories" width="100%" />
+  <img src="./assets/sec-visual-gallery.svg" alt="Visual Showcase Gallery, Οπτική Παρουσίαση Ενοτήτων (EL & EN)" width="100%" />
 </p>
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-hero-el.jpg" alt="Greek Edition Hero with Active Symphonic Music" width="100%" />
-      <br /><strong>Greek Edition Hero (EL &amp; EN)</strong>
+      <br /><strong>Greek Edition Hero (EL &amp; EN), Ελληνική Αρχική Οθόνη</strong>
       <br /><sub>Bilingual desktop and web experience with active symphonic music and archival identifiers</sub>
+      <br /><sub>Δίγλωσσο περιβάλλον με ενεργή συμφωνική μουσική 100% και ακαδημαϊκούς δείκτες</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-live-math.jpg" alt="Active Mathematical Visualizations" width="100%" />
-      <br /><strong>Active Mathematical Visualizations (4K @ 60fps)</strong>
+      <br /><strong>Active Mathematical Visualizations, Ενεργά Μαθηματικά (4K @ 60fps)</strong>
       <br /><sub>Artificial Neuron, 3D Loss Landscapes, 3D XOR Space Folding, CNNs, LSTMs, and Self-Attention</sub>
+      <br /><sub>Ενεργές οπτικοποιήσεις Backpropagation, Loss Landscapes, 3D XOR και Self-Attention</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-simulators.jpg" alt="Interactive Mathematical Simulators" width="100%" />
-      <br /><strong>Interactive 3D Scientific Simulators</strong>
+      <br /><strong>Interactive 3D Simulators, Διαδραστικοί 3D Προσομοιωτές</strong>
       <br /><sub>Hands-on exploration of Optimizers, Decision Planes, 3D XOR Space Folding, Diffusion, and Bloch Sphere</sub>
+      <br /><sub>Πειραματισμός σε Optimizers, Decision Boundaries, Diffusion και 3D Bloch Sphere</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-models-manager.jpg" alt="Models Manager Computer Vision MLOps Studio" width="100%" />
-      <br /><strong>Models Manager: Computer Vision MLOps</strong>
+      <br /><strong>Models Manager: Computer Vision MLOps, Υπολογιστική Όραση</strong>
       <br /><sub>Grad-CAM Explainability, Confusion Matrix, IoU, NMS, SHA-256 Hashing, and INT8 Quantization</sub>
+      <br /><sub>Εργαστήριο MLOps με Grad-CAM, Confusion Matrix, IoU, NMS, SHA-256 Hashing και INT8</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-document-reader-el.jpg" alt="Illustrated Bilingual Publications Reader" width="100%" />
-      <br /><strong>Illustrated Bilingual Publications (EL &amp; EN)</strong>
+      <br /><strong>Illustrated Publications (EL &amp; EN), Εικονογραφημένες Εκδόσεις</strong>
       <br /><sub>Academic monographs, presentations, and lecture slide decks in dedicated reading view</sub>
+      <br /><sub>Δίγλωσσες ακαδημαϊκές μονογραφίες, παρουσιάσεις και πανεπιστημιακές διαφάνειες</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-python-labs.jpg" alt="Interactive Python 3.12+ and PyTorch Laboratories" width="100%" />
-      <br /><strong>Python 3.12+ &amp; PyTorch Laboratories</strong>
+      <br /><strong>Python 3.12+ &amp; PyTorch Labs, Εργαστήρια Python &amp; PyTorch</strong>
       <br /><sub>Structured bilingual scientific experiments spanning Deep Learning, MLOps, Radio Astronomy, and Quantum</sub>
+      <br /><sub>Δίγλωσσα πειράματα Βαθιάς Μάθησης, MLOps, Ραδιοαστρονομίας και Κβαντικής Υπολογιστικής</sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="./assets/sec-scientific-pillars.svg" alt="Scientific and Educational Architecture (Version 14.0)" width="100%" />
+  <img src="./assets/sec-scientific-pillars.svg" alt="Scientific and Educational Architecture, Επιστημονική Αρχιτεκτονική (EL & EN)" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/scientific-pillars-panel.png" alt="Six Core Pillars of Open Portal: Artificial Intelligence (Version 14.0)" width="100%" />
+  <img src="./assets/scientific-pillars-panel.png" alt="Bilingual Scientific Architecture of Open Portal: Artificial Intelligence (Version 14.0)" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/sec-video-publications.svg" alt="Full 4K 60fps Documentary, Guided Presentation and Open Library" width="100%" />
+  <img src="./assets/sec-video-publications.svg" alt="Full 4K 60fps Documentary, Guided Presentation and Open Library (EL & EN)" width="100%" />
 </p>
 
 <table>
@@ -113,15 +120,17 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
       <a href="https://www.youtube.com/watch?v=eQKDgg7daPw">
         <img src="./assets/ai-documentary-cover.jpg" alt="Full 4K60 Educational Documentary" width="100%" />
       </a>
-      <br /><strong><a href="https://www.youtube.com/watch?v=eQKDgg7daPw">Full 4K @ 60fps Educational Documentary</a></strong>
-      <br /><sub>Multilingual subtitles (EL, EN, DE, ES, FR, IT, TR, RU, HI, ZH), indexed scientific chapters</sub>
+      <br /><strong><a href="https://www.youtube.com/watch?v=eQKDgg7daPw">Full 4K @ 60fps Educational Documentary, Ντοκιμαντέρ 4K @ 60fps</a></strong>
+      <br /><sub>Multilingual subtitles (EL, EN, DE, ES, FR, IT, TR, RU, HI, ZH), indexed chapters</sub>
+      <br /><sub>Πολυγλωσσικοί υπότιτλοι και ευρετηριασμένα επιστημονικά κεφάλαια</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=KknlPFrJkDM">
         <img src="./assets/ai-presentation-video-cover.jpg" alt="4K60 Full Guided Portal Presentation" width="100%" />
       </a>
-      <br /><strong><a href="https://www.youtube.com/watch?v=KknlPFrJkDM">4K @ 60fps Full Guided Portal Presentation</a></strong>
+      <br /><strong><a href="https://www.youtube.com/watch?v=KknlPFrJkDM">4K @ 60fps Guided Portal Presentation, Καθοδηγούμενη Παρουσίαση</a></strong>
       <br /><sub>Complete walkthrough across modules, simulators, Python labs &amp; Models Manager</sub>
+      <br /><sub>Πλήρης περιήγηση σε ενότητες, προσομοιωτές, εργαστήρια Python και Models Manager</sub>
     </td>
   </tr>
 </table>
@@ -129,24 +138,24 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 <table>
   <thead>
     <tr>
-      <th align="left">Open Illustrated Publication</th>
-      <th align="left">English Edition</th>
-      <th align="left">Greek Edition</th>
+      <th align="left">Open Publication / Ανοικτή Έκδοση</th>
+      <th align="left">English Edition (EN)</th>
+      <th align="left">Ελληνική Έκδοση (EL)</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Illustrated Academic Monograph</strong></td>
+      <td><strong>Illustrated Academic Monograph, Εικονογραφημένη Μονογραφία</strong></td>
       <td><a href="https://artificial-intelligence-uop.pages.dev/">Read Monograph Online (EN)</a></td>
       <td><a href="https://artificial-intelligence-uop.pages.dev/?lang=el">Ανάγνωση Μονογραφίας Online (EL)</a></td>
     </tr>
     <tr>
-      <td><strong>Illustrated Portal Presentation</strong></td>
+      <td><strong>Illustrated Portal Presentation, Εικονογραφημένη Παρουσίαση</strong></td>
       <td><a href="./assets/Presentation_Portal_AI_EN.pdf">Read Full PDF on GitHub (EN)</a></td>
       <td><a href="https://artificial-intelligence-uop.pages.dev/?lang=el">Ανάγνωση Παρουσίασης Online (EL)</a></td>
     </tr>
     <tr>
-      <td><strong>Academic Lecture Slide Deck</strong></td>
+      <td><strong>Academic Lecture Slide Deck, Πανεπιστημιακές Διαφάνειες</strong></td>
       <td><a href="https://artificial-intelligence-uop.pages.dev/">View Lecture Slides Online (EN)</a></td>
       <td><a href="https://artificial-intelligence-uop.pages.dev/?lang=el">Προβολή Διαφανειών Online (EL)</a></td>
     </tr>
@@ -154,20 +163,40 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 </table>
 
 <p align="center">
-  <img src="./assets/sec-access-citation.svg" alt="Official Access, Microsoft Security Reports and Archival DOIs" width="100%" />
+  <img src="./assets/sec-access-citation.svg" alt="Installation, Microsoft Security Reports and Official Identifiers (EL & EN)" width="100%" />
 </p>
 
-* **Direct Windows Installer (`v14.0`):** Download [`OpenPortalAI_14.0.0.0_x64_Setup.exe`](https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0) with verified integrity `SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68`.
-* **Microsoft Defender Antivirus Verification (WDSI, `No malware detected`):** https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f
-* **Microsoft Defender SmartScreen Verification (WDSI, `No malware detected`):** https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5
-* **Official Open Portal (`EL & EN`):** https://artificial-intelligence-uop.pages.dev/ and https://artificial-intelligence-uop.pages.dev/?lang=el
-* **Zenodo Archival Record (CERN):** https://doi.org/10.5281/zenodo.25328616
-* **Scientific Preprint (Zenodo):** https://doi.org/10.5281/zenodo.25224330
-* **IEEE Code Ocean Compute Capsule (v2):** https://doi.org/10.24433/CO.5177558.v2
-* **MERLOT Catalog Entry (CSU):** https://www.merlot.org/merlot/viewMaterial.htm?id=824241702
-* **Hugging Face Space:** https://huggingface.co/spaces/pefanis27/Open-Portal-AI
-* **Creator ORCID & University Profile:** https://orcid.org/0009-0001-9983-0156 and https://www.ece.uop.gr/en/staff/evangelos-pefanis/
-* **Privacy Policy (`EL & EN`) & License:** [PRIVACY_POLICY.md](./PRIVACY_POLICY.md) and [LICENSE](./LICENSE)
+<table>
+  <thead>
+    <tr>
+      <th width="50%" align="left">Windows 10 &amp; 11 Installation &amp; Security (English)</th>
+      <th width="50%" align="left">Εγκατάσταση στα Windows 10 &amp; 11 και Ασφάλεια (Ελληνικά)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        <p><strong>1. Download:</strong> Get <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> (<code>159.58 MB</code>) from Release <code>v14.0</code>.</p>
+        <p><strong>2. Verify SHA-256:</strong> Confirm <code>0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</code> against <code>SHA256SUMS.txt</code> in PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
+        <p><strong>3. Microsoft Security Verified:</strong> Officially scanned as <strong><code>No malware detected</code></strong> by <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f">Microsoft Defender Antivirus (Win 11)</a> and <a href="https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5">Microsoft Defender SmartScreen</a> (<code>Cloud</code> and <code>Client 1.467.121.0</code>).</p>
+        <p><strong>4. Clean User-Profile Install:</strong> No administrator privileges required, clean removal from Windows Settings. If SmartScreen shows a first-launch prompt while URL reputation updates, verify the <code>SHA-256</code> and choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+      </td>
+      <td valign="top">
+        <p><strong>1. Λήψη:</strong> Κατεβάστε το <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> (<code>159,58 MB</code>) από το Release <code>v14.0</code>.</p>
+        <p><strong>2. Επαλήθευση SHA-256:</strong> Επιβεβαιώστε το <code>0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</code> μέσω <code>SHA256SUMS.txt</code> στο PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
+        <p><strong>3. Επαλήθευση Microsoft:</strong> Επίσημα επαληθευμένο ως <strong><code>No malware detected</code></strong> από το <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f">Microsoft Defender Antivirus (Win 11)</a> και το <a href="https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5">Microsoft Defender SmartScreen</a> (<code>Cloud</code> και <code>Client 1.467.121.0</code>).</p>
+        <p><strong>4. Καθαρή Εγκατάσταση:</strong> Εγκαθίσταται στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με καθαρή απεγκατάσταση από τις Ρυθμίσεις Windows. Αν εμφανιστεί ειδοποίηση SmartScreen μέχρι την ενημέρωση φήμης URL, επιβεβαιώστε το <code>SHA-256</code> και επιλέξτε <strong>Περισσότερες πληροφορίες</strong> και <strong>Εκτέλεση ούτως ή άλλως</strong>.</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+* **Official Open Portal (`EL & EN`), Επίσημη Διαδικτυακή Πύλη:** https://artificial-intelligence-uop.pages.dev/ and https://artificial-intelligence-uop.pages.dev/?lang=el
+* **Windows 10 & 11 Desktop Installer (`v14.0`), Οδηγός Εγκατάστασης Windows:** https://github.com/pefanis27/Artificial-Intelligence/releases/latest
+* **Microsoft Defender Antivirus & SmartScreen Reports (WDSI, `No malware detected`):** https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f and https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5
+* **Zenodo Archive & Scientific Preprint (CERN):** https://doi.org/10.5281/zenodo.25328616 and https://doi.org/10.5281/zenodo.25224330
+* **IEEE Code Ocean Capsule (v2), MERLOT & Hugging Face:** https://doi.org/10.24433/CO.5177558.v2, https://www.merlot.org/merlot/viewMaterial.htm?id=824241702, https://huggingface.co/spaces/pefanis27/Open-Portal-AI
+* **Creator ORCID, University Profile, Privacy Policy & License:** https://orcid.org/0009-0001-9983-0156, https://www.ece.uop.gr/en/staff/evangelos-pefanis/, [PRIVACY_POLICY.md](./PRIVACY_POLICY.md), [LICENSE](./LICENSE)
 
 ```bibtex
 @misc{pefanis2026_open_portal_ai,
@@ -182,6 +211,6 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 
 <p align="center">
   <a href="https://artificial-intelligence-uop.pages.dev/">
-    <img src="./assets/creator-copyright-footer.png" alt="Evangelos V. Pefanis, All Rights Reserved, Free Educational Viewing Only" width="100%" />
+    <img src="./assets/creator-copyright-footer.png" alt="Evangelos V. Pefanis, Ευάγγελος Β. Πεφάνης, All Rights Reserved, Όλα τα δικαιώματα εξασφαλισμένα" width="100%" />
   </a>
 </p>
