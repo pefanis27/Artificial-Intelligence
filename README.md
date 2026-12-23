@@ -1,11 +1,15 @@
 <div align="center">
+  <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0">
+    <img src="./assets/download-windows-setup-cta.svg" alt="Direct Windows Installer (v14.0): Download OpenPortalAI_14.0.0.0_x64_Setup.exe with verified integrity SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68" width="100%" />
+  </a>
+  <br />
   <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f">
     <img src="./assets/microsoft-verification-panel.png" alt="Microsoft Security Intelligence Verified: No Malware Detected for Open Portal: Artificial Intelligence v14.0" width="100%" />
   </a>
   <p>
     <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_(EN)-Launch_Now-0284C7?style=flat-square" alt="Open Portal EN" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Open_Portal_(EL)-Ελληνικά-0F766E?style=flat-square" alt="Open Portal EL" /></a>
-    <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0"><img src="https://img.shields.io/badge/Windows_Desktop-v14.0_Setup-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 and 11 Desktop Edition v14.0" /></a>
+    <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/download/v14.0/OpenPortalAI_14.0.0.0_x64_Setup.exe"><img src="https://img.shields.io/badge/Direct_.exe_Download-159.58_MB-10B981?style=flat-square&logo=windows&logoColor=white" alt="Direct Windows Setup Download" /></a>
     <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-20_Pages_(EN)-8B5CF6?style=flat-square" alt="Illustrated Presentation PDF" /></a>
     <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Space-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face Space" /></a>
   </p>
@@ -29,9 +33,9 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 
 ## Windows 10 & 11 Desktop Edition & Microsoft Security Verification
 
+* **Direct Windows Installer (`v14.0`):** Download [`OpenPortalAI_14.0.0.0_x64_Setup.exe`](https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0) with verified integrity `SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68`.
 * **Microsoft Defender Antivirus (Windows 11):** Verified **`No malware detected`** (`Cloud` and `Client 1.467.121.0`, Status `Completed`, Submission [`7ea9b5b7-0a75-4391-9166-179dd14b170f`](https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f)).
 * **Microsoft Defender SmartScreen:** Verified **`No malware detected`** (`Cloud` and `Client 1.467.121.0`, Status `Completed`, Submission [`1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5`](https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5)).
-* **Direct Windows Installer (`v14.0`):** Download [`OpenPortalAI_14.0.0.0_x64_Setup.exe`](https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0) with verified integrity `SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68`.
 
 ## Featured Illustrated Presentation (PDF, 20 Pages, English Edition)
 
