@@ -10,7 +10,8 @@
     <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_(EN)-Launch_Now-00b4d8?style=flat-square&labelColor=061534" alt="Open Portal EN" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Open_Portal_(EL)-Ελληνικά-10b981?style=flat-square&labelColor=061534" alt="Open Portal EL" /></a>
     <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/download/v14.0/OpenPortalAI_14.0.0.0_x64_Setup.exe"><img src="https://img.shields.io/badge/Windows_Setup-Λήψη_.exe_(159.58_MB)-0078d4?style=flat-square&labelColor=061534&logo=windows&logoColor=38d9ff" alt="Direct Windows Setup Download" /></a>
-    <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-Παρουσίαση_(EN)-8b5cf6?style=flat-square&labelColor=061534" alt="Illustrated Presentation PDF" /></a>
+    <a href="./assets/Presentation_Portal_AI_EL.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-Παρουσίαση_(EL)-f59e0b?style=flat-square&labelColor=061534" alt="Greek Illustrated Presentation PDF" /></a>
+    <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-Presentation_(EN)-8b5cf6?style=flat-square&labelColor=061534" alt="English Illustrated Presentation PDF" /></a>
     <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Space-f59e0b?style=flat-square&labelColor=061534" alt="Hugging Face Space" /></a>
   </p>
 </div>
@@ -35,19 +36,29 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 
 <table>
   <tr>
-    <td width="34%" align="center" valign="middle">
-      <a href="./assets/Presentation_Portal_AI_EN.pdf">
-        <img src="./assets/presentation-portal-ai-en-cover.jpg" alt="From Patras to the Global Constellation of AI Knowledge, Illustrated Presentation Cover" width="100%" />
+    <td width="25%" align="center" valign="middle">
+      <a href="./assets/Presentation_Portal_AI_EL.pdf">
+        <img src="./assets/presentation-portal-ai-el-cover.jpg" alt="Από την Πάτρα στον Παγκόσμιο Αστερισμό της AI Γνώσης, Ελληνική Έκδοση PDF" width="100%" />
       </a>
+      <br /><sub><strong>Ελληνική Έκδοση (EL PDF)</strong></sub>
     </td>
-    <td width="66%" align="left" valign="middle">
-      <h3>From Patras to the Global Constellation of AI Knowledge</h3>
-      <p><strong>English (EN):</strong> Read the illustrated English overview presentation of <strong>Open Portal: Artificial Intelligence (Version 14.0)</strong> directly on GitHub or download it for academic review. It unites the 4K documentary chapters, Knowledge Constellation, Active Mathematical Visualizations, Interactive Simulators, Models Manager Computer Vision MLOps Studio, Python 3.12+ laboratories, 1.42 GHz Radio Astronomy, Quantum Computing, and the Starlight 1980 symphonic sanctuary.</p>
-      <p><strong>Ελληνικά (EL):</strong> Διαβάστε την πλήρη εικονογραφημένη αγγλική παρουσίαση του <strong>Open Portal: Artificial Intelligence (Έκδοση 14.0)</strong> απευθείας στο GitHub ή ανοίξτε την αντίστοιχη ελληνική έκδοση στο Portal. Παρουσιάζει το εκπαιδευτικό ντοκιμαντέρ 4K @ 60fps, τον Αστερισμό Γνώσης, τις ενεργές μαθηματικές οπτικοποιήσεις, τους προσομοιωτές, το Models Manager Computer Vision MLOps, τα εργαστήρια Python 3.12+, τη Ραδιοαστρονομία 1.42 GHz, την Κβαντική Υπολογιστική και το Αστρόφως 1980.</p>
+    <td width="25%" align="center" valign="middle">
+      <a href="./assets/Presentation_Portal_AI_EN.pdf">
+        <img src="./assets/presentation-portal-ai-en-cover.jpg" alt="From Patras to the Global Constellation of AI Knowledge, English Edition PDF" width="100%" />
+      </a>
+      <br /><sub><strong>English Edition (EN PDF)</strong></sub>
+    </td>
+    <td width="50%" align="left" valign="middle">
+      <h3>Από την Πάτρα στον Παγκόσμιο Αστερισμό της AI Γνώσης (EL &amp; EN)</h3>
+      <p><strong>Ελληνικά (EL):</strong> Διαβάστε την πλήρη εικονογραφημένη ελληνική και αγγλική παρουσίαση του <strong>Open Portal: Artificial Intelligence (Έκδοση 14.0)</strong> απευθείας στο GitHub. Παρουσιάζει το εκπαιδευτικό ντοκιμαντέρ 4K @ 60fps, τον Αστερισμό Γνώσης, τις ενεργές μαθηματικές οπτικοποιήσεις, τους προσομοιωτές, το Models Manager Computer Vision MLOps, τα εργαστήρια Python 3.12+, τη Ραδιοαστρονομία 1.42 GHz, την Κβαντική Υπολογιστική και το Αστρόφως 1980.</p>
+      <p><strong>English (EN):</strong> Read the illustrated Greek and English overview presentations of <strong>Open Portal: Artificial Intelligence (Version 14.0)</strong> directly on GitHub or download them for academic review.</p>
       <p>
-        <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Read_PDF_(EN)-Ανάγνωση_στο_GitHub-00b4d8?style=for-the-badge&labelColor=061534" alt="Read Illustrated Presentation PDF" /></a>
-        <a href="https://raw.githubusercontent.com/pefanis27/Artificial-Intelligence/main/assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Download_PDF-Άμεση_Λήψη-10b981?style=for-the-badge&labelColor=061534" alt="Download Presentation PDF" /></a>
-        <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Greek_Edition_(EL)-Ελληνική_Έκδοση_στο_Portal-f59e0b?style=for-the-badge&labelColor=061534" alt="Read Greek Edition in Portal" /></a>
+        <a href="./assets/Presentation_Portal_AI_EL.pdf"><img src="https://img.shields.io/badge/Ελληνική_Παρουσίαση_(EL)-Ανάγνωση_PDF-f59e0b?style=for-the-badge&labelColor=061534" alt="Read Greek Presentation PDF" /></a>
+        <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/English_Presentation_(EN)-Read_PDF-00b4d8?style=for-the-badge&labelColor=061534" alt="Read English Presentation PDF" /></a>
+      </p>
+      <p>
+        <a href="https://raw.githubusercontent.com/pefanis27/Artificial-Intelligence/main/assets/Presentation_Portal_AI_EL.pdf"><img src="https://img.shields.io/badge/Λήψη_PDF_(EL)-Direct_Download-10b981?style=flat-square&labelColor=061534" alt="Download Greek Presentation PDF" /></a>
+        <a href="https://raw.githubusercontent.com/pefanis27/Artificial-Intelligence/main/assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Download_PDF_(EN)-Direct_Download-0ea5e9?style=flat-square&labelColor=061534" alt="Download English Presentation PDF" /></a>
       </p>
     </td>
   </tr>
@@ -152,7 +163,7 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
     <tr>
       <td><strong>Illustrated Portal Presentation, Εικονογραφημένη Παρουσίαση</strong></td>
       <td><a href="./assets/Presentation_Portal_AI_EN.pdf">Read Full PDF on GitHub (EN)</a></td>
-      <td><a href="https://artificial-intelligence-uop.pages.dev/?lang=el">Ανάγνωση Παρουσίασης Online (EL)</a></td>
+      <td><a href="./assets/Presentation_Portal_AI_EL.pdf">Ανάγνωση Παρουσίασης PDF στο GitHub (EL)</a></td>
     </tr>
     <tr>
       <td><strong>Academic Lecture Slide Deck, Πανεπιστημιακές Διαφάνειες</strong></td>
