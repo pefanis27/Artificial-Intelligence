@@ -51,10 +51,10 @@
 
     a { color: var(--cyan-soft); text-decoration: none; }
     a:hover { color: #ffffff; }
-    img, video { max-width: 100%; display: block; }
+    img, video { max-width: 100%; height: auto; display: block; }
     .mono { font-family: var(--mono); }
 
-    /* Multi-layer Open Portal AI Cosmic Atmosphere */
+    /* Open Portal AI Cosmic Atmosphere */
     .cosmos-bg {
       position: fixed;
       inset: 0;
@@ -100,7 +100,7 @@
       pointer-events: none;
     }
 
-    /* Sticky Luminous Top Navigation Bar */
+    /* Top Navigation Bar */
     .topbar {
       position: sticky;
       top: 0;
@@ -234,7 +234,7 @@
       box-shadow: inset 0 0 0 1px rgba(0, 229, 255, 0.55);
     }
 
-    /* Official Luminous Symphonic Soundbar */
+    /* Symphonic Soundbar */
     .soundbar {
       display: inline-flex;
       align-items: center;
@@ -337,7 +337,7 @@
       gap: 24px;
     }
 
-    /* Shared Luminous Glass Shell */
+    /* Shared Card Shell */
     .cosmic-card {
       position: relative;
       border-radius: 20px;
@@ -363,7 +363,7 @@
       background: linear-gradient(90deg, transparent, rgba(0, 229, 255, 0.88) 26%, rgba(255, 218, 122, 0.95) 50%, rgba(70, 244, 184, 0.88) 74%, transparent);
     }
 
-    /* 1. Radiant Above-the-Fold Microsoft Security Verification Banner */
+    /* 1. Microsoft Security Verification Banner */
     .ms-hero-frame {
       padding: 2px;
       border-radius: 22px;
@@ -518,7 +518,7 @@
     .wdsi-chip.gd { border: 1px solid rgba(255, 204, 82, 0.52); color: #ffe59e; }
     .wdsi-chip:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0, 229, 255, 0.24); color: #ffffff; }
 
-    /* 2. Eye-Catching Animated-Arrow Windows Setup Download Panel */
+    /* 2. Windows Setup Download Panel */
     .dl-panel {
       padding: 18px 24px 16px;
       display: flex;
@@ -605,21 +605,6 @@
       font-size: 11px;
       word-break: break-all;
     }
-
-    .copy-btn {
-      border: 1px solid rgba(0, 229, 255, 0.5);
-      background: rgba(0, 229, 255, 0.14);
-      color: #e6fbff;
-      font-family: var(--sans);
-      font-size: 11.2px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 7px;
-      cursor: pointer;
-      transition: background 0.2s ease, transform 0.15s ease;
-    }
-
-    .copy-btn:hover { background: rgba(0, 229, 255, 0.28); transform: translateY(-1px); }
 
     .dl-actions {
       display: flex;
@@ -812,7 +797,7 @@
       flex-shrink: 0;
     }
 
-    /* 3. Video Cinema Theater */
+    /* 3. Video Overview */
     .theater-card {
       padding: 16px;
     }
@@ -934,7 +919,7 @@
       color: #ffffff;
     }
 
-    /* 5. 6-Shot Visual Showcase Gallery */
+    /* 5. Visual Gallery */
     .gallery-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -957,19 +942,22 @@
     .shot-btn {
       border: 0;
       padding: 0;
-      background: transparent;
+      background: #040916;
       cursor: zoom-in;
       border-radius: 12px;
       overflow: hidden;
       border: 1px solid rgba(90, 218, 255, 0.32);
       display: block;
       width: 100%;
+      aspect-ratio: 16 / 9;
     }
 
     .shot-btn img {
       width: 100%;
+      height: auto;
       aspect-ratio: 16 / 9;
       object-fit: cover;
+      display: block;
       transition: transform 0.3s ease;
     }
 
@@ -986,7 +974,7 @@
       color: var(--muted);
     }
 
-    /* 6. Scientific Pillars 3x2 Cosmic Bento */
+    /* 6. Scientific Pillars */
     .pillars-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1056,13 +1044,21 @@
       overflow: hidden;
       border: 1px solid rgba(90, 218, 255, 0.36);
       display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #040916;
     }
 
     .media-card a.thumb img {
       width: 100%;
+      height: auto;
       aspect-ratio: 16 / 9;
       object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
     }
+
+    .media-card a.thumb:hover img { transform: scale(1.015); }
 
     .install-card {
       padding: 20px 22px;
@@ -1103,17 +1099,6 @@
       margin-top: 1px;
     }
 
-    .code-box {
-      padding: 10px 14px;
-      border-radius: 10px;
-      background: rgba(2, 8, 20, 0.9);
-      border: 1px solid rgba(90, 218, 255, 0.34);
-      font-family: var(--mono);
-      font-size: 11.8px;
-      color: #a6f2ff;
-      overflow-x: auto;
-    }
-
     .ref-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1150,7 +1135,7 @@
       color: #eef7ff;
     }
 
-    /* 8. Full-Bleed Live Rio-Antirrio Bridge Horizon Footer (Exact Open Portal AI Signature) */
+    /* 8. Rio-Antirrio Bridge Horizon Footer */
     .uop-bridge-footer {
       position: relative;
       z-index: 5;
@@ -1384,7 +1369,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
+      gap: 0;
       flex-wrap: wrap;
       font-size: 14px;
       font-weight: 700;
@@ -1393,7 +1378,7 @@
 
     .footer-links-row a { color: var(--cyan); }
     .footer-links-row a:hover { color: #ffffff; }
-    .ft-sep { color: rgba(210, 232, 255, 0.58); }
+    .ft-sep { color: rgba(210, 232, 255, 0.72); margin-right: 10px; }
 
     .ft-priv-line {
       font-size: 12.6px;
@@ -1423,7 +1408,7 @@
       .footer-dept-crest { height: 48px; width: 144px; }
     }
 
-    /* Transparent Un-Dimmed Lightbox Modal (Strict Rule Compliance) */
+    /* Image Viewer Dialog */
     .lightbox {
       position: fixed;
       inset: 0;
@@ -1482,6 +1467,7 @@
 
     .lightbox-img {
       width: 100%;
+      height: auto;
       max-height: 78vh;
       object-fit: contain;
       border-radius: 12px;
@@ -1518,7 +1504,7 @@
   <div class="aurora-veil" aria-hidden="true"></div>
   <canvas id="cosmosCanvas" aria-hidden="true"></canvas>
 
-  <!-- Sticky Luminous Topbar -->
+  <!-- Top Navigation Bar -->
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand-cluster" href="#top" aria-label="Open Portal: Artificial Intelligence">
@@ -1539,7 +1525,7 @@
           <li><a href="#presentation" data-i18n="nav_pdf">Παρουσίαση PDF</a></li>
           <li><a href="#gallery" data-i18n="nav_gallery">Εικόνες</a></li>
           <li><a href="#pillars" data-i18n="nav_pillars">Ενότητες</a></li>
-          <li><a href="#access" data-i18n="nav_access">Εγκατάσταση &amp; Πηγές</a></li>
+          <li><a href="#access" data-i18n="nav_access">Οδηγίες &amp; Πηγές</a></li>
         </ul>
       </nav>
 
@@ -1549,14 +1535,14 @@
           <button type="button" class="lang-btn" id="btnEN" data-lang="en">EN</button>
         </div>
 
-        <div class="soundbar" role="region" aria-label="Symphonic Background Music">
+        <div class="soundbar" role="region" aria-label="Symphonic Music">
           <button type="button" class="sb-toggle" id="sbToggle" aria-label="Play or Pause Symphonic Music">
             <svg id="icoPlay" viewBox="0 0 24 24" width="15" height="15"><polygon points="7,5 19,12 7,19" fill="currentColor" /></svg>
             <svg id="icoPause" viewBox="0 0 24 24" width="15" height="15" style="display:none"><rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor" /><rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor" /></svg>
           </button>
           <div class="eq-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
           <div class="sb-meta">
-            <span class="sb-label" id="sbTrackLabel" data-i18n="music_label">Συμφωνική Μουσική (76 BPM)</span>
+            <span class="sb-label" id="sbTrackLabel" data-i18n="music_label">Συμφωνική Μουσική</span>
             <input class="sb-vol" id="sbVol" type="range" min="0" max="100" value="100" aria-label="Symphonic Music Volume" />
           </div>
         </div>
@@ -1565,7 +1551,7 @@
   </header>
 
   <main class="page-wrap" id="top">
-    <!-- 1. RADIANT ABOVE-THE-FOLD MICROSOFT SECURITY VERIFICATION PANEL -->
+    <!-- 1. MICROSOFT SECURITY VERIFICATION PANEL -->
     <section class="ms-hero-frame" aria-label="Microsoft Security Verification">
       <div class="ms-hero-inner">
         <div class="ms-left">
@@ -1591,16 +1577,16 @@
             </div>
             <p class="ms-sub" data-i18n="ms_sub">Επαληθευμένο από το Microsoft Defender Antivirus (Windows 11) και το Microsoft Defender SmartScreen, ελεύθερη δίγλωσση έκδοση (EL &amp; EN).</p>
             <div class="ms-links-row">
-              <a class="wdsi-chip em" href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f" target="_blank" rel="noopener noreferrer" data-i18n="wdsi_av">Αναφορά Defender Antivirus (Win 11)</a>
+              <a class="wdsi-chip em" href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f" target="_blank" rel="noopener noreferrer" data-i18n="wdsi_av">Αναφορά Defender Antivirus (Windows 11)</a>
               <a class="wdsi-chip cy" href="https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5" target="_blank" rel="noopener noreferrer" data-i18n="wdsi_ss">Αναφορά Defender SmartScreen</a>
-              <span class="wdsi-chip gd mono">Cloud &amp; Client 1.467.121.0</span>
+              <span class="wdsi-chip gd" data-i18n="wdsi_ver">Έκδοση 14.0, Windows 10 &amp; 11</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. EYE-CATCHING ANIMATED-ARROW WINDOWS SETUP DOWNLOAD PANEL -->
+    <!-- 2. WINDOWS SETUP DOWNLOAD PANEL -->
     <section class="cosmic-card dl-panel" id="setup" aria-label="Windows 10 and 11 Desktop Installer">
       <div class="dl-info">
         <div class="win-badge" aria-hidden="true">
@@ -1615,10 +1601,9 @@
         <div class="dl-meta">
           <span class="dl-kicker" data-i18n="dl_kicker">ΑΠΕΥΘΕΙΑΣ ΟΔΗΓΟΣ ΕΓΚΑΤΑΣΤΑΣΗΣ WINDOWS 10 &amp; 11 (ΕΚΔΟΣΗ 14.0)</span>
           <div class="dl-filename">OpenPortalAI_14.0.0.0_x64_Setup.exe</div>
-          <p class="dl-sub" data-i18n="dl_sub">Ελεύθερη δίγλωσση έκδοση (EL &amp; EN), 159,58 MB, εγκατάσταση στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με πρωτότυπη συμφωνική μουσική 76 BPM.</p>
+          <p class="dl-sub" data-i18n="dl_sub">Ελεύθερη δίγλωσση έκδοση (EL &amp; EN) για Windows 10 &amp; 11, εγκατάσταση στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή και πρωτότυπη συμφωνική μουσική.</p>
           <div class="sha-bar">
             <span class="sha-pill"><strong>SHA-256</strong><code>0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</code></span>
-            <button type="button" class="copy-btn" id="btnCopySha" data-i18n="btn_copy_sha">Αντιγραφή SHA-256</button>
           </div>
         </div>
       </div>
@@ -1635,27 +1620,26 @@
           </span>
           <span class="cta-text">
             <span class="cta-main" data-i18n="cta_main">ΛΗΨΗ SETUP</span>
-            <span class="cta-sub" data-i18n="cta_sub">Windows 10 &amp; 11 (159,58 MB)</span>
+            <span class="cta-sub" data-i18n="cta_sub">Windows 10 &amp; 11, Ελεύθερη Έκδοση</span>
           </span>
         </a>
 
         <div class="dl-secondary-row">
-          <a class="ghost-btn" href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="btn_release">Σελίδα Release v14.0</a>
+          <a class="ghost-btn" href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="btn_release">Σελίδα Έκδοσης v14.0</a>
           <a class="ghost-btn" href="https://artificial-intelligence-uop.pages.dev/" target="_blank" rel="noopener noreferrer" id="btnWebPortal" data-i18n="btn_portal">Διαδικτυακό Portal</a>
-          <a class="ghost-btn" href="https://github.com/pefanis27/Artificial-Intelligence/releases/download/v14.0/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt</a>
         </div>
       </div>
     </section>
 
-    <!-- 3. PLAYABLE SHOWCASE TRAILER (VIBRANT FULL-MUSIC HERO FRAME 0, ZERO BLACK SCREEN) -->
-    <section id="trailer" aria-label="Official Showcase Trailer">
+    <!-- 3. OFFICIAL VIDEO OVERVIEW -->
+    <section id="trailer" aria-label="Official Video Overview">
       <div class="sec-head">
         <div class="sec-head-left">
           <div class="sec-ico" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6,4 20,12 6,20" /></svg>
           </div>
           <div>
-            <div class="sec-kicker" data-i18n="tr_kicker">ΕΠΙΣΗΜΟ SHOWCASE TRAILER, ΠΡΩΤΟΤΥΠΗ ΣΥΜΦΩΝΙΚΗ ΜΟΥΣΙΚΗ</div>
+            <div class="sec-kicker" data-i18n="tr_kicker">ΕΠΙΣΗΜΗ ΠΑΡΟΥΣΙΑΣΗ ΒΙΝΤΕΟ, ΠΡΩΤΟΤΥΠΗ ΣΥΜΦΩΝΙΚΗ ΜΟΥΣΙΚΗ</div>
             <h2 class="sec-title" data-i18n="tr_title">Επίσημη Παρουσίαση Βίντεο του Open Portal: Artificial Intelligence (Έκδοση 14.0)</h2>
           </div>
         </div>
@@ -1669,7 +1653,7 @@
           </video>
         </div>
         <div class="theater-foot">
-          <span data-i18n="tr_note">Η συμφωνική μουσική υποβάθρου παύει αυτόματα όσο παρακολουθείτε το βίντεο και επανέρχεται ομαλά μόλις ολοκληρωθεί.</span>
+          <span data-i18n="tr_note">Επισκόπηση του οικοσυστήματος Τεχνητής Νοημοσύνης, Βαθιάς Μάθησης, LLMs, Υπολογιστικής Όρασης MLOps, Ραδιοαστρονομίας και Κβαντικής Υπολογιστικής.</span>
           <a class="ghost-btn" href="https://github.com/pefanis27/Artificial-Intelligence#readme" target="_blank" rel="noopener noreferrer" data-i18n="btn_repo">Αποθετήριο GitHub</a>
         </div>
       </div>
@@ -1700,35 +1684,34 @@
           <p data-i18n="pdf_p">Εξερευνήστε την πλήρη εικονογραφημένη αγγλική παρουσίαση του Open Portal: Artificial Intelligence (Έκδοση 14.0), η οποία παρουσιάζει συνολικά το εκπαιδευτικό ντοκιμαντέρ 4K @ 60fps, τον Αστερισμό Γνώσης, τις ενεργές μαθηματικές οπτικοποιήσεις, τους διαδραστικούς 3D προσομοιωτές, το Models Manager Computer Vision MLOps, τα εργαστήρια Python 3.12+ και PyTorch, τη Ραδιοαστρονομία 1.42 GHz, την Κβαντική Υπολογιστική και το Αστρόφως 1980.</p>
           <div class="btn-row">
             <a class="prim-btn" href="./assets/Presentation_Portal_AI_EN.pdf" target="_blank" rel="noopener noreferrer" data-i18n="pdf_btn_read">Άνοιγμα Παρουσίασης PDF (EN)</a>
-            <a class="prim-btn em" href="https://github.com/pefanis27/Artificial-Intelligence/blob/main/assets/Presentation_Portal_AI_EN.pdf" target="_blank" rel="noopener noreferrer" data-i18n="pdf_btn_gh">Προβολή στο GitHub</a>
             <a class="prim-btn gd" href="https://artificial-intelligence-uop.pages.dev/?lang=el" target="_blank" rel="noopener noreferrer" data-i18n="pdf_btn_el">Ελληνική Έκδοση στο Portal (EL)</a>
           </div>
         </div>
       </article>
     </section>
 
-    <!-- 5. 6-SHOT FULL-MUSIC VISUAL SHOWCASE GALLERY -->
-    <section id="gallery" aria-label="Visual Showcase Gallery">
+    <!-- 5. VISUAL GALLERY -->
+    <section id="gallery" aria-label="Visual Gallery">
       <div class="sec-head">
         <div class="sec-head-left">
           <div class="sec-ico violet" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5L7 19"/></svg>
           </div>
           <div>
-            <div class="sec-kicker" data-i18n="gal_kicker">ΣΤΙΓΜΙΟΤΥΠΑ ΥΨΗΛΗΣ ΑΝΑΛΥΣΗΣ ΜΕ ΕΝΕΡΓΗ ΣΥΜΦΩΝΙΚΗ ΜΟΥΣΙΚΗ (100%)</div>
+            <div class="sec-kicker" data-i18n="gal_kicker">ΕΙΚΟΝΟΓΡΑΦΗΜΕΝΗ ΠΕΡΙΗΓΗΣΗ ΣΤΙΣ ΕΝΟΤΗΤΕΣ</div>
             <h2 class="sec-title" data-i18n="gal_title">Οπτική Παρουσίαση Ενοτήτων, Προσομοιωτών και Εργαστηρίων</h2>
           </div>
         </div>
-        <span class="sec-pill">1920x1080</span>
+        <span class="sec-pill">EL &amp; EN</span>
       </div>
 
       <div class="gallery-grid">
         <article class="cosmic-card shot-card">
-          <button type="button" class="shot-btn" data-shot="./assets/gallery-hero-el.jpg" data-title-el="Ελληνική Αρχική Οθόνη (EL &amp; EN)" data-title-en="Greek Edition Hero (EL &amp; EN)">
-            <img src="./assets/gallery-hero-el.jpg" alt="Greek Edition Hero with Active Symphonic Music" width="1600" height="900" loading="lazy" />
+          <button type="button" class="shot-btn" data-shot="./assets/gallery-hero-el.jpg" data-title-el="Ελληνική Αρχική Οθόνη (EL &amp; EN)" data-title-en="Greek Edition Opening View (EL &amp; EN)">
+            <img src="./assets/gallery-hero-el.jpg" alt="Open Portal: Artificial Intelligence Greek Opening View" width="1600" height="900" loading="lazy" />
           </button>
           <div class="shot-title" data-i18n="g1_t">Ελληνική Αρχική Οθόνη (EL &amp; EN)</div>
-          <div class="shot-desc" data-i18n="g1_d">Πλήρες δίγλωσσο περιβάλλον με ενεργή συμφωνική μουσική 100%, ακαδημαϊκά εμβλήματα και δείκτες Zenodo και ORCID.</div>
+          <div class="shot-desc" data-i18n="g1_d">Κεντρική σελίδα εκκίνησης με άμεση πρόσβαση στις ενότητες μελέτης, το εκπαιδευτικό ντοκιμαντέρ 4K @ 60fps και τις ακαδημαϊκές εκδόσεις.</div>
         </article>
 
         <article class="cosmic-card shot-card">
@@ -1760,7 +1743,7 @@
             <img src="./assets/gallery-document-reader-el.jpg" alt="Illustrated Bilingual Publications Reader" width="1600" height="900" loading="lazy" />
           </button>
           <div class="shot-title" data-i18n="g5_t">Δίγλωσσες Εικονογραφημένες Εκδόσεις (EL &amp; EN)</div>
-          <div class="shot-desc" data-i18n="g5_d">Εικονογραφημένες ακαδημαϊκές μονογραφίες, παρουσιάσεις και πανεπιστημιακές διαφάνειες σε ήρεμο αναγνώστη μελέτης.</div>
+          <div class="shot-desc" data-i18n="g5_d">Εικονογραφημένες ακαδημαϊκές μονογραφίες, επιστημονικές παρουσιάσεις και πανεπιστημιακές διαφάνειες.</div>
         </article>
 
         <article class="cosmic-card shot-card">
@@ -1773,7 +1756,7 @@
       </div>
     </section>
 
-    <!-- 6. SCIENTIFIC & EDUCATIONAL ARCHITECTURE (3x2 BENTO) -->
+    <!-- 6. SCIENTIFIC AND EDUCATIONAL ARCHITECTURE -->
     <section id="pillars" aria-label="Scientific and Educational Architecture">
       <div class="sec-head">
         <div class="sec-head-left">
@@ -1839,7 +1822,7 @@
               <div class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="7 8 3 12 7 16"/><polyline points="17 8 21 12 17 16"/><line x1="14" y1="5" x2="10" y2="19"/></svg></div>
               <h3 data-i18n="p5_t">Python 3.12+, PyTorch, Αστρονομία &amp; Κβαντική Υπολογιστική</h3>
             </div>
-            <p data-i18n="p5_d">Εκτελέσιμα εργαστήρια Βαθιάς Μάθησης, Ραδιοαστρονομίας 1.42 GHz (De-Dispersion, ABACAD Cadence), Surface Code QEC, H5Web και IEEE Code Ocean v2.</p>
+            <p data-i18n="p5_d">Εκτελέσιμα εργαστήρια Βαθιάς Μάθησης, Ραδιοαστρονομίας 1.42 GHz (De-Dispersion, ABACAD Cadence), Surface Code QEC και IEEE Code Ocean v2.</p>
           </div>
           <span class="pillar-tag">Python 3.12+, 1.42 GHz, Surface Code QEC</span>
         </article>
@@ -1850,9 +1833,9 @@
               <div class="sec-ico gold" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></div>
               <h3 data-i18n="p6_t">Μονογραφίες &amp; Αστρόφως 1980</h3>
             </div>
-            <p data-i18n="p6_d">Εικονογραφημένες δίγλωσσες μονογραφίες (EL &amp; EN), πανεπιστημιακές διαφάνειες, στούντιο πρωτογενούς βιβλιογραφίας και το Αστρόφως 1980 με μουσική 76 BPM.</p>
+            <p data-i18n="p6_d">Εικονογραφημένες δίγλωσσες μονογραφίες (EL &amp; EN), πανεπιστημιακές διαφάνειες, στούντιο πρωτογενούς βιβλιογραφίας και το Αστρόφως 1980 με πρωτότυπη συμφωνική μουσική.</p>
           </div>
-          <span class="pillar-tag">EL &amp; EN Library, 76 BPM Symphonic</span>
+          <span class="pillar-tag">EL &amp; EN Library, Symphonic Score</span>
         </article>
       </div>
     </section>
@@ -1869,7 +1852,7 @@
             <h2 class="sec-title" data-i18n="acc_title">Εγκατάσταση στα Windows 10 &amp; 11, Ντοκιμαντέρ και Επίσημοι Σύνδεσμοι</h2>
           </div>
         </div>
-        <span class="sec-pill">DOI &amp; WDSI</span>
+        <span class="sec-pill">DOI &amp; ORCID</span>
       </div>
 
       <div class="two-col" style="margin-bottom: 16px;">
@@ -1886,19 +1869,17 @@
             <img src="./assets/ai-presentation-video-cover.jpg" alt="4K60 Full Guided Portal Presentation" width="1280" height="720" loading="lazy" />
           </a>
           <div class="shot-title" data-i18n="yt2_t">Πλήρης Καθοδηγούμενη Παρουσίαση 4K @ 60fps (YouTube)</div>
-          <div class="shot-desc" data-i18n="yt2_d">Περιήγηση σε όλες τις ενότητες, τους προσομοιωτές, τα εργαστήρια Python και το Models Manager.</div>
+          <div class="shot-desc" data-i18n="yt2_d">Ολοκληρωμένη παρουσίαση των επιστημονικών ενοτήτων, των 3D προσομοιωτών, των εργαστηρίων Python 3.12+ και του Models Manager.</div>
         </article>
       </div>
 
       <article class="cosmic-card install-card" style="margin-bottom: 16px;">
         <h3 style="font-size:16.5px;color:#ffffff" data-i18n="ins_h">Βήματα Εγκατάστασης στα Windows 10 &amp; 11</h3>
         <ol class="steps-list">
-          <li><span class="step-num">1</span><span data-i18n="ins_1">Κατεβάστε το OpenPortalAI_14.0.0.0_x64_Setup.exe (159,58 MB) από το κουμπί Λήψης στην κορυφή ή από το Release v14.0.</span></li>
-          <li><span class="step-num">2</span><span data-i18n="ins_2">Προαιρετικά επαληθεύστε την ακεραιότητα με το SHA256SUMS.txt στο PowerShell (αναμενόμενο SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68).</span></li>
-          <li><span class="step-num">3</span><span data-i18n="ins_3">Εκτελέστε τον οδηγό εγκατάστασης (εγκαθίσταται καθαρά στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με καθαρή απεγκατάσταση από τις Ρυθμίσεις Windows).</span></li>
-          <li><span class="step-num">4</span><span data-i18n="ins_4">Μέχρι να ολοκληρωθεί η ενημέρωση φήμης SmartScreen για το URL του GitHub, αν εμφανιστεί προειδοποίηση κατά την πρώτη εκτέλεση, επιλέξτε Περισσότερες πληροφορίες και έπειτα Εκτέλεση ούτως ή άλλως.</span></li>
+          <li><span class="step-num">1</span><span data-i18n="ins_1">Κατεβάστε το αρχείο εγκατάστασης OpenPortalAI_14.0.0.0_x64_Setup.exe για υπολογιστές Windows 10 &amp; 11.</span></li>
+          <li><span class="step-num">2</span><span data-i18n="ins_2">Εκτελέστε τον οδηγό εγκατάστασης, ο οποίος ολοκληρώνεται στον φάκελο χρήστη χωρίς ανάγκη δικαιωμάτων διαχειριστή.</span></li>
+          <li><span class="step-num">3</span><span data-i18n="ins_3">Ανοίξτε το Open Portal: Artificial Intelligence από την επιφάνεια εργασίας ή το μενού Έναρξη, με πλήρη υποστήριξη απεγκατάστασης από τις Ρυθμίσεις των Windows.</span></li>
         </ol>
-        <pre class="code-box">Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</pre>
       </article>
 
       <div class="ref-grid">
@@ -1943,7 +1924,7 @@
 
   </main>
 
-  <!-- 8. LIVE RIO-ANTIRRIO BRIDGE HORIZON FOOTER (EXACT OPEN PORTAL AI SIGNATURE) -->
+  <!-- 8. RIO-ANTIRRIO BRIDGE HORIZON FOOTER -->
   <footer id="footer" class="uop-bridge-footer" role="contentinfo" aria-label="Authorship, Archival Links and Copyright">
     <div class="footer-bg" aria-hidden="true"></div>
     <div class="footer-tint" aria-hidden="true"></div>
@@ -1996,7 +1977,7 @@
     </div>
   </footer>
 
-  <!-- Transparent Un-Dimmed Screenshot Lightbox (Closed Strictly via Close Button or Escape) -->
+  <!-- Image Viewer Dialog -->
   <div class="lightbox" id="shotLightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
     <div class="lightbox-panel">
       <div class="lightbox-bar">
@@ -2017,35 +1998,33 @@
           nav_pdf: "Παρουσίαση PDF",
           nav_gallery: "Εικόνες",
           nav_pillars: "Ενότητες",
-          nav_access: "Εγκατάσταση & Πηγές",
-          music_label: "Συμφωνική Μουσική (76 BPM)",
+          nav_access: "Οδηγίες & Πηγές",
+          music_label: "Συμφωνική Μουσική",
           ms_kicker: "ΕΠΙΣΗΜΗ ΕΠΑΛΗΘΕΥΣΗ MICROSOFT SECURITY INTELLIGENCE (WINDOWS 10 & 11)",
           ms_sub: "Επαληθευμένο από το Microsoft Defender Antivirus (Windows 11) και το Microsoft Defender SmartScreen, ελεύθερη δίγλωσση έκδοση (EL & EN).",
-          wdsi_av: "Αναφορά Defender Antivirus (Win 11)",
+          wdsi_av: "Αναφορά Defender Antivirus (Windows 11)",
           wdsi_ss: "Αναφορά Defender SmartScreen",
+          wdsi_ver: "Έκδοση 14.0, Windows 10 & 11",
           dl_kicker: "ΑΠΕΥΘΕΙΑΣ ΟΔΗΓΟΣ ΕΓΚΑΤΑΣΤΑΣΗΣ WINDOWS 10 & 11 (ΕΚΔΟΣΗ 14.0)",
-          dl_sub: "Ελεύθερη δίγλωσση έκδοση (EL & EN), 159,58 MB, εγκατάσταση στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με πρωτότυπη συμφωνική μουσική 76 BPM.",
-          btn_copy_sha: "Αντιγραφή SHA-256",
-          copied_sha: "Αντιγράφηκε",
+          dl_sub: "Ελεύθερη δίγλωσση έκδοση (EL & EN) για Windows 10 & 11, εγκατάσταση στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή και πρωτότυπη συμφωνική μουσική.",
           cta_main: "ΛΗΨΗ SETUP",
-          cta_sub: "Windows 10 & 11 (159,58 MB)",
-          btn_release: "Σελίδα Release v14.0",
+          cta_sub: "Windows 10 & 11, Ελεύθερη Έκδοση",
+          btn_release: "Σελίδα Έκδοσης v14.0",
           btn_portal: "Διαδικτυακό Portal (EL)",
-          tr_kicker: "ΕΠΙΣΗΜΟ SHOWCASE TRAILER, ΠΡΩΤΟΤΥΠΗ ΣΥΜΦΩΝΙΚΗ ΜΟΥΣΙΚΗ",
+          tr_kicker: "ΕΠΙΣΗΜΗ ΠΑΡΟΥΣΙΑΣΗ ΒΙΝΤΕΟ, ΠΡΩΤΟΤΥΠΗ ΣΥΜΦΩΝΙΚΗ ΜΟΥΣΙΚΗ",
           tr_title: "Επίσημη Παρουσίαση Βίντεο του Open Portal: Artificial Intelligence (Έκδοση 14.0)",
-          tr_note: "Η συμφωνική μουσική υποβάθρου παύει αυτόματα όσο παρακολουθείτε το βίντεο και επανέρχεται ομαλά μόλις ολοκληρωθεί.",
+          tr_note: "Επισκόπηση του οικοσυστήματος Τεχνητής Νοημοσύνης, Βαθιάς Μάθησης, LLMs, Υπολογιστικής Όρασης MLOps, Ραδιοαστρονομίας και Κβαντικής Υπολογιστικής.",
           btn_repo: "Αποθετήριο GitHub",
           pdf_kicker: "ΕΙΚΟΝΟΓΡΑΦΗΜΕΝΗ ΑΚΑΔΗΜΑΪΚΗ ΕΚΔΟΣΗ (PDF)",
           pdf_title: "Εικονογραφημένη Παρουσίαση του Open Portal: Artificial Intelligence",
           pdf_h: "From Patras to the Global Constellation of AI Knowledge",
           pdf_p: "Εξερευνήστε την πλήρη εικονογραφημένη αγγλική παρουσίαση του Open Portal: Artificial Intelligence (Έκδοση 14.0), η οποία παρουσιάζει συνολικά το εκπαιδευτικό ντοκιμαντέρ 4K @ 60fps, τον Αστερισμό Γνώσης, τις ενεργές μαθηματικές οπτικοποιήσεις, τους διαδραστικούς 3D προσομοιωτές, το Models Manager Computer Vision MLOps, τα εργαστήρια Python 3.12+ και PyTorch, τη Ραδιοαστρονομία 1.42 GHz, την Κβαντική Υπολογιστική και το Αστρόφως 1980.",
           pdf_btn_read: "Άνοιγμα Παρουσίασης PDF (EN)",
-          pdf_btn_gh: "Προβολή στο GitHub",
           pdf_btn_el: "Ελληνική Έκδοση στο Portal (EL)",
-          gal_kicker: "ΣΤΙΓΜΙΟΤΥΠΑ ΥΨΗΛΗΣ ΑΝΑΛΥΣΗΣ ΜΕ ΕΝΕΡΓΗ ΣΥΜΦΩΝΙΚΗ ΜΟΥΣΙΚΗ (100%)",
+          gal_kicker: "ΕΙΚΟΝΟΓΡΑΦΗΜΕΝΗ ΠΕΡΙΗΓΗΣΗ ΣΤΙΣ ΕΝΟΤΗΤΕΣ",
           gal_title: "Οπτική Παρουσίαση Ενοτήτων, Προσομοιωτών και Εργαστηρίων",
           g1_t: "Ελληνική Αρχική Οθόνη (EL & EN)",
-          g1_d: "Πλήρες δίγλωσσο περιβάλλον με ενεργή συμφωνική μουσική 100%, ακαδημαϊκά εμβλήματα και δείκτες Zenodo και ORCID.",
+          g1_d: "Κεντρική σελίδα εκκίνησης με άμεση πρόσβαση στις ενότητες μελέτης, το εκπαιδευτικό ντοκιμαντέρ 4K @ 60fps και τις ακαδημαϊκές εκδόσεις.",
           g2_t: "Ενεργές Μαθηματικές Οπτικοποιήσεις (4K @ 60fps)",
           g2_d: "Τεχνητός Νευρώνας, Backpropagation, 3D Loss Landscapes, 3D XOR Space Folding, CNNs, LSTMs και Self-Attention.",
           g3_t: "Διαδραστικοί 3D Επιστημονικοί Προσομοιωτές",
@@ -2053,7 +2032,7 @@
           g4_t: "Models Manager: Εργαστήριο Computer Vision MLOps",
           g4_d: "Grad-CAM Explainability, Confusion Matrix, IoU, Non-Maximum Suppression (NMS), SHA-256 Hashing και INT8 Quantization.",
           g5_t: "Δίγλωσσες Εικονογραφημένες Εκδόσεις (EL & EN)",
-          g5_d: "Εικονογραφημένες ακαδημαϊκές μονογραφίες, παρουσιάσεις και πανεπιστημιακές διαφάνειες σε ήρεμο αναγνώστη μελέτης.",
+          g5_d: "Εικονογραφημένες ακαδημαϊκές μονογραφίες, επιστημονικές παρουσιάσεις και πανεπιστημιακές διαφάνειες.",
           g6_t: "Εργαστήρια Python 3.12+ και PyTorch",
           g6_d: "Δομημένα δίγλωσσα πειράματα σε Βαθιά Μάθηση, MLOps, Ραδιοαστρονομία 1.42 GHz και Κβαντική Υπολογιστική.",
           pil_kicker: "ΔΙΓΛΩΣΣΟ ΑΚΑΔΗΜΑΪΚΟ ΟΙΚΟΣΥΣΤΗΜΑ (EL & EN)",
@@ -2067,20 +2046,19 @@
           p4_t: "Models Manager MLOps",
           p4_d: "Ολοκληρωμένος κύκλος Υπολογιστικής Όρασης με Grad-CAM Explainability, Confusion Matrix, IoU, NMS, SHA-256 Hashing, Data Leakage και INT8 Quantization.",
           p5_t: "Python 3.12+, PyTorch, Αστρονομία & Κβαντική Υπολογιστική",
-          p5_d: "Εκτελέσιμα εργαστήρια Βαθιάς Μάθησης, Ραδιοαστρονομίας 1.42 GHz (De-Dispersion, ABACAD Cadence), Surface Code QEC, H5Web και IEEE Code Ocean v2.",
+          p5_d: "Εκτελέσιμα εργαστήρια Βαθιάς Μάθησης, Ραδιοαστρονομίας 1.42 GHz (De-Dispersion, ABACAD Cadence), Surface Code QEC και IEEE Code Ocean v2.",
           p6_t: "Μονογραφίες & Αστρόφως 1980",
-          p6_d: "Εικονογραφημένες δίγλωσσες μονογραφίες (EL & EN), πανεπιστημιακές διαφάνειες, στούντιο πρωτογενούς βιβλιογραφίας και το Αστρόφως 1980 με μουσική 76 BPM.",
+          p6_d: "Εικονογραφημένες δίγλωσσες μονογραφίες (EL & EN), πανεπιστημιακές διαφάνειες, στούντιο πρωτογενούς βιβλιογραφίας και το Αστρόφως 1980 με πρωτότυπη συμφωνική μουσική.",
           acc_kicker: "ΟΔΗΓΟΣ ΕΓΚΑΤΑΣΤΑΣΗΣ, ΝΤΟΚΙΜΑΝΤΕΡ 4K ΚΑΙ ΑΡΧΕΙΑΚΟΙ ΔΕΙΚΤΕΣ",
           acc_title: "Εγκατάσταση στα Windows 10 & 11, Ντοκιμαντέρ και Επίσημοι Σύνδεσμοι",
           yt1_t: "Πλήρες Εκπαιδευτικό Ντοκιμαντέρ 4K @ 60fps (YouTube)",
           yt1_d: "Πολυγλωσσικοί υπότιτλοι (EL, EN, DE, ES, FR, IT, TR, RU, HI, ZH) και ευρετηριασμένα επιστημονικά κεφάλαια.",
           yt2_t: "Πλήρης Καθοδηγούμενη Παρουσίαση 4K @ 60fps (YouTube)",
-          yt2_d: "Περιήγηση σε όλες τις ενότητες, τους προσομοιωτές, τα εργαστήρια Python και το Models Manager.",
+          yt2_d: "Ολοκληρωμένη παρουσίαση των επιστημονικών ενοτήτων, των 3D προσομοιωτών, των εργαστηρίων Python 3.12+ και του Models Manager.",
           ins_h: "Βήματα Εγκατάστασης στα Windows 10 & 11",
-          ins_1: "Κατεβάστε το OpenPortalAI_14.0.0.0_x64_Setup.exe (159,58 MB) από το κουμπί Λήψης στην κορυφή ή από το Release v14.0.",
-          ins_2: "Προαιρετικά επαληθεύστε την ακεραιότητα με το SHA256SUMS.txt στο PowerShell (αναμενόμενο SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68).",
-          ins_3: "Εκτελέστε τον οδηγό εγκατάστασης (εγκαθίσταται καθαρά στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με καθαρή απεγκατάσταση από τις Ρυθμίσεις Windows).",
-          ins_4: "Μέχρι να ολοκληρωθεί η ενημέρωση φήμης SmartScreen για το URL του GitHub, αν εμφανιστεί προειδοποίηση κατά την πρώτη εκτέλεση, επιλέξτε Περισσότερες πληροφορίες και έπειτα Εκτέλεση ούτως ή άλλως.",
+          ins_1: "Κατεβάστε το αρχείο εγκατάστασης OpenPortalAI_14.0.0.0_x64_Setup.exe για υπολογιστές Windows 10 & 11.",
+          ins_2: "Εκτελέστε τον οδηγό εγκατάστασης, ο οποίος ολοκληρώνεται στον φάκελο χρήστη χωρίς ανάγκη δικαιωμάτων διαχειριστή.",
+          ins_3: "Ανοίξτε το Open Portal: Artificial Intelligence από την επιφάνεια εργασίας ή το μενού Έναρξη, με πλήρη υποστήριξη απεγκατάστασης από τις Ρυθμίσεις των Windows.",
           ref_fac: "Πανεπιστημιακό Προφίλ",
           ref_priv: "Πολιτική Απορρήτου (EL & EN)",
           ft_pre: "Δημιουργία & Επιμέλεια:",
@@ -2095,39 +2073,37 @@
         en: {
           brand_sub: "Version 14.0, Windows 10 & 11",
           nav_setup: "Download Setup",
-          nav_trailer: "Trailer",
+          nav_trailer: "Video",
           nav_pdf: "Presentation PDF",
           nav_gallery: "Gallery",
           nav_pillars: "Architecture",
-          nav_access: "Install & Links",
-          music_label: "Symphonic Score (76 BPM)",
+          nav_access: "Guide & Links",
+          music_label: "Symphonic Score",
           ms_kicker: "OFFICIAL MICROSOFT SECURITY INTELLIGENCE VERIFICATION (WINDOWS 10 & 11)",
           ms_sub: "Verified clean by Microsoft Defender Antivirus (Windows 11) and Microsoft Defender SmartScreen, free bilingual desktop edition (EL & EN).",
-          wdsi_av: "Defender Antivirus Report (Win 11)",
+          wdsi_av: "Defender Antivirus Report (Windows 11)",
           wdsi_ss: "Defender SmartScreen Report",
+          wdsi_ver: "Version 14.0, Windows 10 & 11",
           dl_kicker: "DIRECT WINDOWS 10 & 11 DESKTOP INSTALLER (VERSION 14.0)",
-          dl_sub: "Free bilingual desktop edition (EL & EN), 159.58 MB, clean user-profile installation without administrator privileges and original 76 BPM symphonic music.",
-          btn_copy_sha: "Copy SHA-256",
-          copied_sha: "Copied",
+          dl_sub: "Free bilingual desktop edition (EL & EN) for Windows 10 & 11, clean user-folder installation without administrator privileges and original symphonic music.",
           cta_main: "DOWNLOAD SETUP",
-          cta_sub: "Windows 10 & 11 (159.58 MB)",
+          cta_sub: "Windows 10 & 11, Free Edition",
           btn_release: "Release v14.0 Page",
           btn_portal: "Open Web Portal (EN)",
-          tr_kicker: "OFFICIAL SHOWCASE TRAILER, ORIGINAL SYMPHONIC SCORE",
+          tr_kicker: "OFFICIAL VIDEO OVERVIEW, ORIGINAL SYMPHONIC SCORE",
           tr_title: "Official Video Presentation of Open Portal: Artificial Intelligence (Version 14.0)",
-          tr_note: "Background symphonic music automatically pauses while the video plays and resumes smoothly once finished.",
+          tr_note: "Overview of Artificial Intelligence, Deep Learning, LLMs, Computer Vision MLOps, Radio Astronomy, and Quantum Computing.",
           btn_repo: "GitHub Repository",
           pdf_kicker: "OPEN ILLUSTRATED ACADEMIC EDITION (PDF)",
           pdf_title: "Featured Illustrated Presentation of Open Portal: Artificial Intelligence",
           pdf_h: "From Patras to the Global Constellation of AI Knowledge",
           pdf_p: "Explore the complete illustrated English overview presentation of Open Portal: Artificial Intelligence (Version 14.0), uniting the 4K @ 60fps educational documentary, Knowledge Constellation, Active Mathematical Visualizations, Interactive 3D Simulators, Models Manager Computer Vision MLOps Studio, Python 3.12+ and PyTorch laboratories, 1.42 GHz Radio Astronomy, Quantum Computing, and the Starlight 1980 sanctuary.",
           pdf_btn_read: "Open Presentation PDF (EN)",
-          pdf_btn_gh: "View on GitHub",
           pdf_btn_el: "Greek Edition in Portal (EL)",
-          gal_kicker: "HIGH-RESOLUTION CAPTURES WITH ACTIVE SYMPHONIC MUSIC (100%)",
-          gal_title: "Visual Showcase Gallery Across Modules, Simulators and Laboratories",
-          g1_t: "Greek Edition Hero (EL & EN)",
-          g1_d: "Complete bilingual learning environment with 100% active symphonic music, academic crests, and Zenodo and ORCID links.",
+          gal_kicker: "VISUAL TOUR OF MODULES AND LABORATORIES",
+          gal_title: "Visual Showcase Across Modules, Simulators and Laboratories",
+          g1_t: "Greek Edition Opening View (EL & EN)",
+          g1_d: "Opening academic view with direct access to study modules, the 4K @ 60fps educational documentary, and bilingual publications.",
           g2_t: "Active Mathematical Visualizations (4K @ 60fps)",
           g2_d: "Artificial Neuron, Backpropagation, 3D Loss Landscapes, 3D XOR Space Folding, CNNs, LSTMs, and Self-Attention.",
           g3_t: "Interactive 3D Scientific Simulators",
@@ -2135,7 +2111,7 @@
           g4_t: "Models Manager: Computer Vision MLOps Studio",
           g4_d: "Grad-CAM Explainability, Confusion Matrix, IoU, Non-Maximum Suppression (NMS), SHA-256 Hashing, and INT8 Quantization.",
           g5_t: "Illustrated Bilingual Publications (EL & EN)",
-          g5_d: "Illustrated academic monographs, overview presentations, and university lecture decks in a calm reading view.",
+          g5_d: "Illustrated academic monographs, overview presentations, and university lecture decks.",
           g6_t: "Python 3.12+ and PyTorch Laboratories",
           g6_d: "Structured bilingual experiments spanning Deep Learning, MLOps, 1.42 GHz Radio Astronomy, and Quantum Computing.",
           pil_kicker: "BILINGUAL ACADEMIC ECOSYSTEM (EL & EN)",
@@ -2149,20 +2125,19 @@
           p4_t: "Models Manager MLOps",
           p4_d: "Complete Computer Vision lifecycle featuring Grad-CAM Explainability, Confusion Matrix, IoU, NMS, SHA-256 Hashing, Data Leakage auditing, and INT8 Quantization.",
           p5_t: "Python 3.12+, PyTorch, Astronomy & Quantum Computing",
-          p5_d: "Executable Deep Learning laboratories, 1.42 GHz Radio Astronomy (De-Dispersion, ABACAD Cadence), Surface Code QEC, H5Web, and IEEE Code Ocean v2.",
+          p5_d: "Executable Deep Learning laboratories, 1.42 GHz Radio Astronomy (De-Dispersion, ABACAD Cadence), Surface Code QEC, and IEEE Code Ocean v2.",
           p6_t: "Monographs & Starlight 1980",
-          p6_d: "Illustrated EL & EN academic monographs, university slide decks, Primary Literature Studio, and Starlight 1980 with original 76 BPM symphonic music.",
+          p6_d: "Illustrated EL & EN academic monographs, university slide decks, Primary Literature Studio, and Starlight 1980 with original symphonic music.",
           acc_kicker: "WINDOWS INSTALLATION GUIDE, 4K DOCUMENTARY AND ARCHIVAL IDENTIFIERS",
           acc_title: "Installation on Windows 10 & 11, Documentaries and Official Links",
           yt1_t: "Full 4K @ 60fps Educational Documentary (YouTube)",
           yt1_d: "Verified multilingual subtitles (EL, EN, DE, ES, FR, IT, TR, RU, HI, ZH) and indexed scientific chapters.",
           yt2_t: "4K @ 60fps Guided Portal Presentation (YouTube)",
-          yt2_d: "Complete guided tour across modules, interactive simulators, Python laboratories, and Models Manager.",
+          yt2_d: "Comprehensive guided tour of scientific modules, 3D simulators, Python 3.12+ laboratories, and Models Manager.",
           ins_h: "Installation Steps on Windows 10 & 11",
-          ins_1: "Download OpenPortalAI_14.0.0.0_x64_Setup.exe (159.58 MB) from the Download button above or Release v14.0.",
-          ins_2: "Optionally verify integrity against SHA256SUMS.txt in PowerShell (expected SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68).",
-          ins_3: "Run the Windows Setup installer (installs cleanly in your user profile without administrator privileges, with clean removal from Windows Settings).",
-          ins_4: "While Windows SmartScreen updates URL reputation for the new GitHub download link, if prompted on first launch select More info and then Run anyway.",
+          ins_1: "Download the OpenPortalAI_14.0.0.0_x64_Setup.exe installer for Windows 10 & 11.",
+          ins_2: "Run the installation wizard, which installs cleanly inside your user folder without administrator privileges.",
+          ins_3: "Launch Open Portal: Artificial Intelligence from the desktop or Start menu, with clean removal anytime through Windows Settings.",
           ref_fac: "University Faculty Profile",
           ref_priv: "Privacy Policy (EL & EN)",
           ft_pre: "Creation & Curation:",
@@ -2201,18 +2176,7 @@
       document.getElementById("btnEN").addEventListener("click", function () { applyLang("en"); });
       applyLang(activeLang);
 
-      /* Copy SHA-256 button */
-      const shaVal = "0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68";
-      const btnCopySha = document.getElementById("btnCopySha");
-      btnCopySha.addEventListener("click", function () {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(shaVal).catch(function () {});
-        }
-        btnCopySha.textContent = I18N[activeLang].copied_sha;
-        setTimeout(function () { btnCopySha.textContent = I18N[activeLang].btn_copy_sha; }, 1800);
-      });
-
-      /* Complete 6-Movement Original Symphonic Music Player (76 BPM, 100% default) */
+      /* Original Symphonic Music Player */
       const tracks = [
         "./assets/symphonic-mov-1.mp3",
         "./assets/symphonic-mov-2.mp3",
@@ -2273,7 +2237,7 @@
         audio.volume = Math.max(0, Math.min(1, Number(sbVol.value) / 100));
       }, { passive: true });
 
-      /* Smart Autoplay + Seamless First-Interaction Unlock */
+      /* Autoplay and first-interaction audio start */
       playMusic();
       function unlockOnGesture(ev) {
         if (userPaused || pausedForVideo || !audio.paused) {
@@ -2294,7 +2258,7 @@
       window.addEventListener("pointerdown", unlockOnGesture, { passive: true });
       window.addEventListener("keydown", unlockOnGesture, { passive: true });
 
-      /* Automatic Ducking ONLY while Video Plays with Audio */
+      /* Pause symphonic music during video playback */
       const showcaseVideo = document.getElementById("showcaseVideo");
       function syncVideoAudioDucking() {
         const videoHasSound = !showcaseVideo.paused && !showcaseVideo.ended && !showcaseVideo.muted && showcaseVideo.volume > 0;
@@ -2313,7 +2277,7 @@
       showcaseVideo.addEventListener("ended", syncVideoAudioDucking);
       showcaseVideo.addEventListener("volumechange", syncVideoAudioDucking);
 
-      /* Transparent Un-Dimmed Screenshot Lightbox (Close button or Escape only) */
+      /* Image viewer dialog */
       const lb = document.getElementById("shotLightbox");
       const lbImg = document.getElementById("lbImg");
       const lbTitle = document.getElementById("lbTitle");
@@ -2340,7 +2304,7 @@
 
       const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-      /* Live Rio-Antirrio Bridge Horizon Canvas (4 Pylons, Lighthouse Beacon, Water Shimmer & Floating Motes) */
+      /* Rio-Antirrio Bridge Horizon Canvas */
       (function initBridgeFooterCanvas() {
         const fc = document.getElementById("footerCanvas");
         const fEl = document.getElementById("footer");
@@ -2521,7 +2485,7 @@
         });
       })();
 
-      /* Smooth 60fps Cosmic Starfield & Constellation Canvas */
+      /* Cosmic Starfield Canvas */
       const canvas = document.getElementById("cosmosCanvas");
       const ctx = canvas.getContext("2d");
       let stars = [];
