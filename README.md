@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f">
+  <a href="./assets/ms-report-defender-av.png">
     <img src="./assets/microsoft-verification-panel.png" alt="Microsoft Security Intelligence Verified (EL & EN): No Malware Detected, Επαληθευμένο από τη Microsoft" width="100%" />
   </a>
   <br />
@@ -20,8 +20,8 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 
 <div align="center">
   <p>
-    <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f"><img src="https://img.shields.io/badge/Microsoft_WDSI-Defender_Antivirus_(Clean)-10b981?style=flat-square&labelColor=061534" alt="Microsoft Defender Antivirus Verification Report" /></a>
-    <a href="https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5"><img src="https://img.shields.io/badge/Microsoft_WDSI-SmartScreen_(Clean)-0ea5e9?style=flat-square&labelColor=061534" alt="Microsoft Defender SmartScreen Verification Report" /></a>
+    <a href="./assets/ms-report-defender-av.png"><img src="https://img.shields.io/badge/Microsoft_WDSI-Defender_Antivirus_(Clean)-10b981?style=flat-square&labelColor=061534" alt="Microsoft Defender Antivirus Verification Report" /></a>
+    <a href="./assets/ms-report-smartscreen.png"><img src="https://img.shields.io/badge/Microsoft_WDSI-SmartScreen_(Clean)-0ea5e9?style=flat-square&labelColor=061534" alt="Microsoft Defender SmartScreen Verification Report" /></a>
     <a href="https://doi.org/10.5281/zenodo.25328616"><img src="https://img.shields.io/badge/Zenodo_Archive-10.5281%2Fzenodo.25328616-0284c7?style=flat-square&labelColor=061534" alt="Zenodo Archive DOI" /></a>
     <a href="https://doi.org/10.5281/zenodo.25224330"><img src="https://img.shields.io/badge/Scientific_Preprint-10.5281%2Fzenodo.25224330-6366f1?style=flat-square&labelColor=061534" alt="Zenodo Preprint DOI" /></a>
     <a href="https://doi.org/10.24433/CO.5177558.v2"><img src="https://img.shields.io/badge/Code_Ocean_v2-10.24433%2FCO.5177558.v2-1d4ed8?style=flat-square&labelColor=061534" alt="IEEE Code Ocean Capsule v2" /></a>
@@ -189,13 +189,13 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
       <td valign="top">
         <p><strong>1. Download:</strong> Get <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> (<code>159.58 MB</code>) from Release <code>v14.0</code>.</p>
         <p><strong>2. Verify SHA-256:</strong> Confirm <code>0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</code> against <code>SHA256SUMS.txt</code> in PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
-        <p><strong>3. Microsoft Security Verified:</strong> Officially scanned as <strong><code>No malware detected</code></strong> by <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f">Microsoft Defender Antivirus (Win 11)</a> and <a href="https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5">Microsoft Defender SmartScreen</a> (<code>Cloud</code> and <code>Client 1.467.121.0</code>).</p>
+        <p><strong>3. Microsoft Security Verified:</strong> Officially scanned as <strong><code>No malware detected</code></strong> by <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11)</a> and <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> and <code>Client 1.467.121.0</code>).</p>
         <p><strong>4. Clean User-Profile Install:</strong> No administrator privileges required, clean removal from Windows Settings. If SmartScreen shows a first-launch prompt while URL reputation updates, verify the <code>SHA-256</code> and choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
       </td>
       <td valign="top">
         <p><strong>1. Λήψη:</strong> Κατεβάστε το <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> (<code>159,58 MB</code>) από το Release <code>v14.0</code>.</p>
         <p><strong>2. Επαλήθευση SHA-256:</strong> Επιβεβαιώστε το <code>0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</code> μέσω <code>SHA256SUMS.txt</code> στο PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
-        <p><strong>3. Επαλήθευση Microsoft:</strong> Επίσημα επαληθευμένο ως <strong><code>No malware detected</code></strong> από το <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f">Microsoft Defender Antivirus (Win 11)</a> και το <a href="https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5">Microsoft Defender SmartScreen</a> (<code>Cloud</code> και <code>Client 1.467.121.0</code>).</p>
+        <p><strong>3. Επαλήθευση Microsoft:</strong> Επίσημα επαληθευμένο ως <strong><code>No malware detected</code></strong> από το <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11)</a> και το <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> και <code>Client 1.467.121.0</code>).</p>
         <p><strong>4. Καθαρή Εγκατάσταση:</strong> Εγκαθίσταται στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με καθαρή απεγκατάσταση από τις Ρυθμίσεις Windows. Αν εμφανιστεί ειδοποίηση SmartScreen μέχρι την ενημέρωση φήμης URL, επιβεβαιώστε το <code>SHA-256</code> και επιλέξτε <strong>Περισσότερες πληροφορίες</strong> και <strong>Εκτέλεση ούτως ή άλλως</strong>.</p>
       </td>
     </tr>
@@ -204,7 +204,7 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 
 * **Official Open Portal (`EL & EN`), Επίσημη Διαδικτυακή Πύλη:** https://artificial-intelligence-uop.pages.dev/ and https://artificial-intelligence-uop.pages.dev/?lang=el
 * **Windows 10 & 11 Desktop Installer (`v14.0`), Οδηγός Εγκατάστασης Windows:** https://github.com/pefanis27/Artificial-Intelligence/releases/latest
-* **Microsoft Defender Antivirus & SmartScreen Reports (WDSI, `No malware detected`):** https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f and https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5
+* **Microsoft Defender Antivirus & SmartScreen Reports (WDSI, `No malware detected`):** [Defender Antivirus Report (Win 11)](./assets/ms-report-defender-av.png) and [Defender SmartScreen Report](./assets/ms-report-smartscreen.png)
 * **Zenodo Archive & Scientific Preprint (CERN):** https://doi.org/10.5281/zenodo.25328616 and https://doi.org/10.5281/zenodo.25224330
 * **IEEE Code Ocean Capsule (v2), MERLOT & Hugging Face:** https://doi.org/10.24433/CO.5177558.v2, https://www.merlot.org/merlot/viewMaterial.htm?id=824241702, https://huggingface.co/spaces/pefanis27/Open-Portal-AI
 * **Creator ORCID, University Profile, Privacy Policy & License:** https://orcid.org/0009-0001-9983-0156, https://www.ece.uop.gr/en/staff/evangelos-pefanis/, [PRIVACY_POLICY.md](./PRIVACY_POLICY.md), [LICENSE](./LICENSE)

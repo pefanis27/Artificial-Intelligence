@@ -693,8 +693,10 @@
       padding: 5px 11px;
       border-radius: 9px;
       background: rgba(5, 17, 42, 0.86);
+      font-family: var(--sans);
       font-size: 11.8px;
       font-weight: 600;
+      cursor: pointer;
       transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
     }
 
@@ -1704,6 +1706,104 @@
       border-radius: 12px;
     }
 
+    /* Official Microsoft Verification Report Modal (Fixed Height, Transparent Backdrop, Zero Login) */
+    .report-panel {
+      pointer-events: auto;
+      width: min(1040px, 100%);
+      height: min(86vh, 780px);
+      border-radius: 20px;
+      background: rgba(4, 13, 32, 0.97);
+      border: 1.6px solid rgba(70, 244, 184, 0.64);
+      box-shadow: 0 24px 68px rgba(0, 0, 0, 0.82), 0 0 40px rgba(0, 229, 255, 0.24);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .report-tabs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .report-tab {
+      border: 1px solid rgba(92, 230, 255, 0.42);
+      background: rgba(7, 22, 54, 0.86);
+      color: #cbe7ff;
+      font-family: var(--sans);
+      font-size: 12.6px;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+    }
+
+    .report-tab.active {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.34), rgba(0, 229, 255, 0.26));
+      border-color: rgba(70, 244, 184, 0.86);
+      color: #ffffff;
+      box-shadow: 0 0 16px rgba(70, 244, 184, 0.28);
+    }
+
+    .report-meta-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 0.72fr 0.95fr 0.88fr;
+      gap: 8px;
+    }
+
+    .report-kv {
+      padding: 8px 11px;
+      border-radius: 10px;
+      background: rgba(6, 18, 44, 0.90);
+      border: 1px solid rgba(92, 230, 255, 0.28);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .report-k {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .report-v {
+      font-family: var(--mono);
+      font-size: 11.4px;
+      font-weight: 700;
+      color: #a4ffe2;
+      word-break: break-all;
+    }
+
+    .report-scroll {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      border-radius: 12px;
+      border: 1.2px solid rgba(92, 230, 255, 0.38);
+      background: #ffffff;
+      padding: 10px;
+    }
+
+    .report-scroll img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+    }
+
+    @media (max-width: 780px) {
+      .report-panel { height: min(88vh, 720px); padding: 12px; }
+      .report-meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
     /* Responsive Breakpoints */
     @media (max-width: 1040px) {
             .pillars-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1824,9 +1924,9 @@
             </div>
             <p class="ms-sub" data-i18n="ms_sub">Επαληθευμένο από το Microsoft Defender Antivirus (Windows 11) και το Microsoft Defender SmartScreen, ελεύθερη δίγλωσση έκδοση (EL &amp; EN).</p>
             <div class="ms-links-row">
-              <a class="wdsi-chip em" href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f" target="_blank" rel="noopener noreferrer" data-i18n="wdsi_av">Αναφορά Defender Antivirus (Windows 11)</a>
-              <a class="wdsi-chip cy" href="https://www.microsoft.com/en-us/wdsi/submission/2d5c8c2e-a63d-4191-9425-3febf206d534" target="_blank" rel="noopener noreferrer" data-i18n="wdsi_ss">Αναφορά Defender SmartScreen</a>
-              <span class="wdsi-chip gd" data-i18n="wdsi_ver">Έκδοση 14.0, Windows 10 &amp; 11</span>
+              <button type="button" class="wdsi-chip em" id="btnReportAv" data-report-tab="av" data-i18n="wdsi_av">Αναφορά Defender Antivirus (Windows 11)</button>
+              <button type="button" class="wdsi-chip cy" id="btnReportSs" data-report-tab="ss" data-i18n="wdsi_ss">Αναφορά Defender SmartScreen</button>
+              <span class="wdsi-chip gd" style="cursor:default" data-i18n="wdsi_ver">Έκδοση 14.0, Windows 10 &amp; 11</span>
             </div>
           </div>
         </div>
@@ -2241,6 +2341,33 @@
       <img class="lightbox-img" id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
     </div>
   </div>
+
+  <!-- Official Microsoft Security Intelligence Report Modal (Zero Login) -->
+  <div class="lightbox" id="msReportModal" role="dialog" aria-modal="true" aria-labelledby="msRepTitle">
+    <div class="report-panel">
+      <div class="lightbox-bar">
+        <span class="lightbox-title" id="msRepTitle" data-i18n="rep_modal_title">Επίσημες Αναφορές Microsoft Security Intelligence</span>
+        <button type="button" class="lightbox-close" id="msRepClose" data-i18n="lb_close">Κλείσιμο</button>
+      </div>
+
+      <div class="report-tabs" role="tablist">
+        <button type="button" class="report-tab active" id="tabRepAv" role="tab" aria-selected="true" data-rep-switch="av" data-i18n="wdsi_av">Αναφορά Defender Antivirus (Windows 11)</button>
+        <button type="button" class="report-tab" id="tabRepSs" role="tab" aria-selected="false" data-rep-switch="ss" data-i18n="wdsi_ss">Αναφορά Defender SmartScreen</button>
+        <a class="sha-dl-link" href="./assets/SHA256SUMS.txt" download="SHA256SUMS.txt" data-i18n="btn_dl_sha" style="margin-left:auto">Λήψη αρχείου SHA-256</a>
+      </div>
+
+      <div class="report-meta-grid">
+        <div class="report-kv"><span class="report-k">SUBMISSION ID</span><span class="report-v" id="repSubId">7ea9b5b7-0a75-4391-9166-179dd14b170f</span></div>
+        <div class="report-kv"><span class="report-k" data-i18n="rep_k_status">ΚΑΤΑΣΤΑΣΗ</span><span class="report-v">Completed</span></div>
+        <div class="report-kv"><span class="report-k">CLOUD &amp; CLIENT</span><span class="report-v">No malware detected</span></div>
+        <div class="report-kv"><span class="report-k" data-i18n="rep_k_def">ΟΡΙΣΜΟΙ</span><span class="report-v">Online / 1.467.133.0</span></div>
+      </div>
+
+      <div class="report-scroll" id="msRepScroll">
+        <img id="msRepImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Official Microsoft Security Intelligence Report" />
+      </div>
+    </div>
+  </div>
   </div>
 
   <script>
@@ -2328,6 +2455,9 @@
           ft_dl_link: "Λήψη Windows Setup (v14.0)",
           ft_priv: "Μηδενική συλλογή προσωπικών δεδομένων, χωρίς εγγραφή λογαριασμού, χωρίς διαφημίσεις, ελεύθερη εκπαιδευτική χρήση.",
           ft_copy: "© 2026 Ευάγγελος Β. Πεφάνης, Όλα τα δικαιώματα εξασφαλισμένα",
+          rep_modal_title: "Επίσημες Αναφορές Microsoft Security Intelligence",
+          rep_k_status: "ΚΑΤΑΣΤΑΣΗ",
+          rep_k_def: "ΟΡΙΣΜΟΙ",
           lb_close: "Κλείσιμο"
         },
         en: {
@@ -2410,6 +2540,9 @@
           ft_dl_link: "Download Windows Setup (v14.0)",
           ft_priv: "Zero personal data collected, no account registration, no advertising, free educational viewing.",
           ft_copy: "© 2026 Evangelos V. Pefanis, All Rights Reserved",
+          rep_modal_title: "Official Microsoft Security Intelligence Reports",
+          rep_k_status: "STATUS",
+          rep_k_def: "DEFINITIONS",
           lb_close: "Close"
         }
       };
@@ -2877,8 +3010,68 @@
         lbImg.src = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
       }
       lbClose.addEventListener("click", closeLightbox);
+      /* Official Microsoft Security Intelligence Report Modal (Zero Login) */
+      const msModal = document.getElementById("msReportModal");
+      const msClose = document.getElementById("msRepClose");
+      const msImg = document.getElementById("msRepImg");
+      const msScroll = document.getElementById("msRepScroll");
+      const repSubId = document.getElementById("repSubId");
+      const tabRepAv = document.getElementById("tabRepAv");
+      const tabRepSs = document.getElementById("tabRepSs");
+
+      const MS_REPORTS = {
+        av: {
+          id: "7ea9b5b7-0a75-4391-9166-179dd14b170f",
+          img: "./assets/ms-report-defender-av.png",
+          alt: "Microsoft Security Intelligence Defender Antivirus (Windows 11) Verification Report"
+        },
+        ss: {
+          id: "2d5c8c2e-a63d-4191-9425-3febf206d534",
+          img: "./assets/ms-report-smartscreen.png",
+          alt: "Microsoft Security Intelligence Defender SmartScreen Verification Report"
+        }
+      };
+
+      function selectMsReport(key) {
+        const rec = MS_REPORTS[key] || MS_REPORTS.av;
+        repSubId.textContent = rec.id;
+        msImg.src = rec.img;
+        msImg.alt = rec.alt;
+        if (msScroll) msScroll.scrollTop = 0;
+        const isAv = key !== "ss";
+        tabRepAv.classList.toggle("active", isAv);
+        tabRepSs.classList.toggle("active", !isAv);
+        tabRepAv.setAttribute("aria-selected", isAv ? "true" : "false");
+        tabRepSs.setAttribute("aria-selected", !isAv ? "true" : "false");
+      }
+
+      function openMsReport(key) {
+        selectMsReport(key);
+        msModal.classList.add("open");
+        msClose.focus();
+      }
+
+      function closeMsReport() {
+        msModal.classList.remove("open");
+      }
+
+      document.querySelectorAll("[data-report-tab]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openMsReport(btn.getAttribute("data-report-tab"));
+        });
+      });
+      document.querySelectorAll("[data-rep-switch]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          selectMsReport(btn.getAttribute("data-rep-switch"));
+        });
+      });
+      if (msClose) msClose.addEventListener("click", closeMsReport);
+
       window.addEventListener("keydown", function (ev) {
-        if (ev.key === "Escape" && lb.classList.contains("open")) closeLightbox();
+        if (ev.key === "Escape") {
+          if (lb.classList.contains("open")) closeLightbox();
+          if (msModal && msModal.classList.contains("open")) closeMsReport();
+        }
       });
 
       const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
