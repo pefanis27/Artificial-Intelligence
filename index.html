@@ -1,0 +1,2610 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum (v14.0)</title>
+  <meta name="description" content="Open bilingual (EL &amp; EN) university ecosystem for Artificial Intelligence, Deep Learning, LLMs, Computer Vision MLOps, Radio Astronomy &amp; Quantum Computing. Free Windows 10 &amp; 11 Desktop Edition (v14.0), Microsoft Security Intelligence Verified." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Open Portal: Artificial Intelligence, Deep Learning, LLMs &amp; Quantum (v14.0)" />
+  <meta property="og:description" content="Free Windows 10 &amp; 11 Desktop Edition (EL &amp; EN), Microsoft Defender Verified, 4K Documentary, Active Mathematics, 3D Simulators, Models Manager MLOps &amp; Python 3.12+ Labs." />
+  <meta property="og:image" content="https://pefanis27.github.io/Artificial-Intelligence/assets/open-portal-ai-hero-v14.png" />
+  <link rel="icon" type="image/png" href="./assets/uop-app-crest-icon.png" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #030814;
+      --obsidian: #040916;
+      --panel: rgba(6, 18, 44, 0.74);
+      --panel-deep: rgba(4, 11, 28, 0.86);
+      --cyan: #00e5ff;
+      --cyan-soft: #aef8ff;
+      --gold: #ffcc52;
+      --gold-soft: #ffe7a8;
+      --emerald: #46f4b8;
+      --violet: #bfa0ff;
+      --text: #f3f9ff;
+      --muted: #c2daf6;
+      --border: rgba(90, 218, 255, 0.36);
+      --mono: Consolas, "Cascadia Mono", "JetBrains Mono", ui-monospace, monospace;
+      --sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      overflow-x: clip;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.58;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--cyan-soft); text-decoration: none; }
+    a:hover { color: #ffffff; }
+    img, video { max-width: 100%; display: block; }
+    .mono { font-family: var(--mono); }
+
+    /* Multi-layer Open Portal AI Cosmic Atmosphere */
+    .cosmos-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 62% 48% at 14% 14%, rgba(0, 198, 255, 0.24) 0%, transparent 58%),
+        radial-gradient(ellipse 54% 46% at 86% 22%, rgba(168, 118, 255, 0.20) 0%, transparent 56%),
+        radial-gradient(ellipse 60% 48% at 50% 88%, rgba(255, 196, 72, 0.16) 0%, transparent 62%),
+        radial-gradient(ellipse 46% 38% at 18% 78%, rgba(70, 244, 184, 0.13) 0%, transparent 64%),
+        #030814;
+    }
+
+    .aurora-veil {
+      position: fixed;
+      inset: -6%;
+      z-index: 1;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 48% 36% at 24% 72%, rgba(70, 244, 184, 0.12) 0%, transparent 70%),
+        radial-gradient(ellipse 48% 36% at 78% 66%, rgba(0, 229, 255, 0.13) 0%, transparent 70%);
+      animation: auroraDrift 24s ease-in-out infinite alternate;
+      transition: opacity 0.6s ease;
+    }
+
+    body.music-playing .aurora-veil {
+      opacity: 1;
+      filter: saturate(1.18);
+    }
+
+    @keyframes auroraDrift {
+      0% { transform: translate3d(-1.6%, -1.2%, 0) scale(1); opacity: 0.76; }
+      50% { transform: translate3d(1.4%, 1.5%, 0) scale(1.05); opacity: 0.98; }
+      100% { transform: translate3d(2%, -1.2%, 0) scale(1.02); opacity: 0.84; }
+    }
+
+    #cosmosCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    /* Sticky Luminous Top Navigation Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: linear-gradient(180deg, rgba(4, 13, 34, 0.9), rgba(3, 10, 26, 0.78));
+      border-bottom: 1px solid rgba(90, 218, 255, 0.28);
+      backdrop-filter: blur(14px) saturate(148%);
+      -webkit-backdrop-filter: blur(14px) saturate(148%);
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .topbar-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand-cluster {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+      flex-shrink: 0;
+    }
+
+    .uop-emblem-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 6px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, rgba(8, 26, 62, 0.74), rgba(14, 38, 82, 0.6));
+      border: 1.3px solid rgba(112, 220, 255, 0.5);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35), 0 0 16px rgba(0, 229, 255, 0.2);
+    }
+
+    .uop-app-crest {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      object-fit: cover;
+    }
+
+    .uop-dept-crest {
+      height: 38px;
+      width: 114px;
+      object-fit: contain;
+      border-radius: 7px;
+      background: #f6faff;
+      border: 1.2px solid rgba(255, 204, 82, 0.78);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #ffffff;
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--gold);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 600;
+      color: #d6e9ff;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover, .nav-links a:focus-visible {
+      color: var(--cyan);
+      outline: none;
+    }
+
+    .top-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    /* Bilingual EL & EN Switch */
+    .lang-switch {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 10px;
+      background: rgba(5, 16, 40, 0.86);
+      border: 1px solid rgba(90, 218, 255, 0.4);
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: #b7d3f2;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(135deg, rgba(0, 229, 255, 0.28), rgba(70, 244, 184, 0.22));
+      color: #ffffff;
+      box-shadow: inset 0 0 0 1px rgba(0, 229, 255, 0.55);
+    }
+
+    /* Official Luminous Symphonic Soundbar */
+    .soundbar {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 10px 5px 6px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(8, 28, 66, 0.88), rgba(4, 14, 34, 0.92));
+      border: 1.3px solid rgba(255, 204, 82, 0.52);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35), 0 0 18px rgba(0, 229, 255, 0.16);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    body.music-playing .soundbar {
+      border-color: rgba(70, 244, 184, 0.72);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.38), 0 0 22px rgba(70, 244, 184, 0.28);
+    }
+
+    .sb-toggle {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      border: 1px solid rgba(0, 229, 255, 0.55);
+      background: linear-gradient(135deg, rgba(0, 229, 255, 0.22), rgba(70, 244, 184, 0.18));
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .sb-toggle:hover, .sb-toggle:focus-visible {
+      transform: scale(1.06);
+      box-shadow: 0 0 14px rgba(0, 229, 255, 0.45);
+      outline: none;
+    }
+
+    .eq-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2.5px;
+      height: 16px;
+      width: 24px;
+    }
+
+    .eq-bars i {
+      display: block;
+      width: 3px;
+      height: 16px;
+      border-radius: 2px;
+      background: linear-gradient(180deg, var(--gold), var(--cyan));
+      transform-origin: bottom;
+      transform: scaleY(0.28);
+      will-change: transform;
+    }
+
+    body.music-playing .eq-bars i:nth-child(1) { animation: eq1 0.85s ease-in-out infinite alternate; }
+    body.music-playing .eq-bars i:nth-child(2) { animation: eq2 0.65s ease-in-out infinite alternate; }
+    body.music-playing .eq-bars i:nth-child(3) { animation: eq3 0.75s ease-in-out infinite alternate; }
+    body.music-playing .eq-bars i:nth-child(4) { animation: eq2 0.92s ease-in-out infinite alternate; }
+    body.music-playing .eq-bars i:nth-child(5) { animation: eq1 0.7s ease-in-out infinite alternate; }
+
+    @keyframes eq1 { 0% { transform: scaleY(0.25); } 100% { transform: scaleY(0.94); } }
+    @keyframes eq2 { 0% { transform: scaleY(0.36); } 100% { transform: scaleY(1.0); } }
+    @keyframes eq3 { 0% { transform: scaleY(0.2); } 100% { transform: scaleY(0.88); } }
+
+    .sb-meta {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 4px;
+      line-height: 1.15;
+    }
+
+    .sb-label {
+      font-size: 9.5px;
+      font-weight: 700;
+      color: var(--gold-soft);
+      white-space: nowrap;
+    }
+
+    .sb-vol {
+      width: 96px;
+      accent-color: var(--gold);
+      cursor: pointer;
+      height: 12px;
+      margin: 0;
+    }
+
+    /* Main Content Container */
+    .page-wrap {
+      position: relative;
+      z-index: 5;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 20px 20px 56px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* Shared Luminous Glass Shell */
+    .cosmic-card {
+      position: relative;
+      border-radius: 20px;
+      background: linear-gradient(155deg, rgba(7, 21, 52, 0.82), rgba(4, 11, 28, 0.9));
+      border: 1.4px solid rgba(90, 218, 255, 0.42);
+      backdrop-filter: blur(12px) saturate(142%);
+      -webkit-backdrop-filter: blur(12px) saturate(142%);
+      box-shadow:
+        0 18px 46px rgba(0, 0, 0, 0.52),
+        0 0 28px rgba(0, 229, 255, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.18);
+      overflow: hidden;
+    }
+
+    .cosmic-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 8%;
+      right: 8%;
+      height: 1.8px;
+      pointer-events: none;
+      background: linear-gradient(90deg, transparent, rgba(0, 229, 255, 0.88) 26%, rgba(255, 218, 122, 0.95) 50%, rgba(70, 244, 184, 0.88) 74%, transparent);
+    }
+
+    /* 1. Radiant Above-the-Fold Microsoft Security Verification Banner */
+    .ms-hero-frame {
+      padding: 2px;
+      border-radius: 22px;
+      background: linear-gradient(125deg, #ffd666 0%, #00e5ff 38%, #34f5b5 72%, #ffd666 100%);
+      box-shadow: 0 16px 46px rgba(0, 0, 0, 0.55), 0 0 38px rgba(0, 229, 255, 0.24);
+    }
+
+    .ms-hero-inner {
+      position: relative;
+      border-radius: 20px;
+      background:
+        radial-gradient(ellipse 42% 85% at 8% 44%, rgba(0, 212, 255, 0.30) 0%, transparent 64%),
+        radial-gradient(ellipse 38% 80% at 34% 12%, rgba(255, 204, 72, 0.20) 0%, transparent 62%),
+        radial-gradient(ellipse 44% 85% at 62% 48%, rgba(52, 245, 181, 0.19) 0%, transparent 64%),
+        radial-gradient(ellipse 40% 80% at 92% 30%, rgba(168, 118, 255, 0.22) 0%, transparent 64%),
+        linear-gradient(155deg, #061534 0%, #030a1c 48%, #05132e 100%);
+      padding: 18px 24px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .ms-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex: 1 1 560px;
+      min-width: 0;
+    }
+
+    .ms-medal {
+      position: relative;
+      width: 70px;
+      height: 70px;
+      border-radius: 18px;
+      flex-shrink: 0;
+      background:
+        radial-gradient(circle at 30% 25%, rgba(255, 214, 102, 0.26), transparent 62%),
+        linear-gradient(145deg, rgba(10, 34, 80, 0.96), rgba(4, 15, 38, 0.96));
+      border: 1.8px solid rgba(255, 214, 102, 0.78);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.46), 0 0 28px rgba(0, 229, 255, 0.32);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ms-check-dot {
+      position: absolute;
+      right: -6px;
+      bottom: -6px;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #10b981, #34f5b5);
+      border: 2.5px solid #040d21;
+      box-shadow: 0 0 14px rgba(52, 245, 181, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ms-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .ms-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .ms-head-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .ms-head-row h1 {
+      font-size: clamp(20px, 2.3vw, 27px);
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.015em;
+      line-height: 1.15;
+    }
+
+    .verified-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.32), rgba(52, 245, 181, 0.18));
+      border: 1.4px solid rgba(70, 244, 184, 0.82);
+      box-shadow: 0 0 20px rgba(52, 245, 181, 0.34);
+      color: #9effdf;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 10px var(--emerald);
+      animation: dotPulse 1.8s ease-in-out infinite;
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.84); }
+    }
+
+    .ms-sub {
+      font-size: 13.5px;
+      color: #c8ebff;
+      font-weight: 500;
+    }
+
+    .ms-links-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .wdsi-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 9px;
+      background: rgba(5, 17, 42, 0.86);
+      font-size: 11.8px;
+      font-weight: 600;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .wdsi-chip.em { border: 1px solid rgba(70, 244, 184, 0.56); color: #b8ffe7; }
+    .wdsi-chip.cy { border: 1px solid rgba(0, 229, 255, 0.56); color: #bff6ff; }
+    .wdsi-chip.gd { border: 1px solid rgba(255, 204, 82, 0.52); color: #ffe59e; }
+    .wdsi-chip:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0, 229, 255, 0.24); color: #ffffff; }
+
+    /* 2. Eye-Catching Animated-Arrow Windows Setup Download Panel */
+    .dl-panel {
+      padding: 18px 24px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      border-color: rgba(70, 244, 184, 0.52);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.52), 0 0 32px rgba(70, 244, 184, 0.16);
+    }
+
+    .dl-info {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex: 1 1 500px;
+      min-width: 0;
+    }
+
+    .win-badge {
+      width: 58px;
+      height: 58px;
+      border-radius: 15px;
+      flex-shrink: 0;
+      background: linear-gradient(145deg, #0d326e, #051533);
+      border: 1.5px solid rgba(0, 229, 255, 0.7);
+      box-shadow: 0 6px 20px rgba(0, 229, 255, 0.24);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dl-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+    }
+
+    .dl-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .dl-filename {
+      font-size: clamp(16px, 2vw, 22px);
+      font-weight: 800;
+      color: #ffffff;
+      word-break: break-word;
+    }
+
+    .dl-sub {
+      font-size: 13px;
+      color: #b4dcff;
+    }
+
+    .sha-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 5px;
+    }
+
+    .sha-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(3, 10, 26, 0.88);
+      border: 1px solid rgba(70, 244, 184, 0.44);
+      font-size: 11.2px;
+      color: #c5e3ff;
+      max-width: 100%;
+    }
+
+    .sha-pill code {
+      font-family: var(--mono);
+      color: #9df7de;
+      font-size: 11px;
+      word-break: break-all;
+    }
+
+    .copy-btn {
+      border: 1px solid rgba(0, 229, 255, 0.5);
+      background: rgba(0, 229, 255, 0.14);
+      color: #e6fbff;
+      font-family: var(--sans);
+      font-size: 11.2px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .copy-btn:hover { background: rgba(0, 229, 255, 0.28); transform: translateY(-1px); }
+
+    .dl-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 9px;
+      flex-shrink: 0;
+    }
+
+    .cta-download {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 13px 22px 13px 15px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, rgba(8, 42, 86, 0.96), rgba(5, 22, 52, 0.98));
+      border: 2px solid transparent;
+      background-clip: padding-box;
+      box-shadow:
+        0 0 0 2px rgba(70, 244, 184, 0.78),
+        0 10px 30px rgba(0, 229, 255, 0.30),
+        0 0 26px rgba(70, 244, 184, 0.26);
+      color: #ffffff;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cta-download:hover {
+      transform: translateY(-2px);
+      box-shadow:
+        0 0 0 2px #ffd666,
+        0 14px 36px rgba(0, 229, 255, 0.42),
+        0 0 34px rgba(70, 244, 184, 0.42);
+      color: #ffffff;
+    }
+
+    .cta-download::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+      transform: translateX(-160%) skewX(-22deg);
+      animation: sheenSweep 3.2s ease-in-out infinite;
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    @keyframes sheenSweep {
+      0% { transform: translateX(-160%) skewX(-22deg); }
+      42%, 100% { transform: translateX(340%) skewX(-22deg); }
+    }
+
+    .dl-arrow-circle {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(70, 244, 184, 0.16);
+      border: 1.5px solid rgba(70, 244, 184, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 0 16px rgba(70, 244, 184, 0.45);
+    }
+
+    .dl-arrow-svg {
+      animation: bounceArrow 1.05s ease-in-out infinite;
+    }
+
+    @keyframes bounceArrow {
+      0%, 100% { transform: translateY(-3.5px); }
+      50% { transform: translateY(3.5px); }
+    }
+
+    .cta-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.18;
+    }
+
+    .cta-main {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: #ffffff;
+    }
+
+    .cta-sub {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .dl-secondary-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .ghost-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      background: rgba(7, 22, 54, 0.82);
+      border: 1px solid rgba(110, 214, 255, 0.42);
+      font-size: 12px;
+      font-weight: 600;
+      color: #d8eeff;
+      transition: border-color 0.2s ease, background 0.2s ease, transform 0.15s ease;
+    }
+
+    .ghost-btn:hover {
+      border-color: var(--gold);
+      background: rgba(14, 38, 86, 0.92);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    /* Section Header Ribbons */
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 13px 18px;
+      border-radius: 15px;
+      background: linear-gradient(90deg, rgba(8, 28, 66, 0.88), rgba(4, 13, 32, 0.82));
+      border: 1.2px solid rgba(90, 218, 255, 0.42);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.36);
+      margin-bottom: 14px;
+    }
+
+    .sec-head-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .sec-ico {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: rgba(0, 229, 255, 0.14);
+      border: 1px solid rgba(0, 229, 255, 0.5);
+      color: var(--cyan);
+    }
+
+    .sec-ico.gold { background: rgba(255, 204, 82, 0.14); border-color: rgba(255, 204, 82, 0.52); color: var(--gold); }
+    .sec-ico.violet { background: rgba(191, 160, 255, 0.14); border-color: rgba(191, 160, 255, 0.52); color: var(--violet); }
+    .sec-ico.emerald { background: rgba(70, 244, 184, 0.14); border-color: rgba(70, 244, 184, 0.52); color: var(--emerald); }
+
+    .sec-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .sec-title {
+      font-size: clamp(16px, 1.9vw, 20px);
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.22;
+    }
+
+    .sec-pill {
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(0, 229, 255, 0.12);
+      border: 1px solid rgba(0, 229, 255, 0.38);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--cyan-soft);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* 3. Video Cinema Theater */
+    .theater-card {
+      padding: 16px;
+    }
+
+    .video-shell {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #040916;
+      border: 1.2px solid rgba(90, 218, 255, 0.42);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
+    }
+
+    .video-shell video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .theater-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 12px 4px 2px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* 4. Featured Illustrated PDF Card */
+    .pdf-card {
+      padding: 22px;
+      display: grid;
+      grid-template-columns: minmax(210px, 290px) 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .pdf-cover-link {
+      display: block;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1.5px solid rgba(255, 204, 82, 0.55);
+      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.55), 0 0 24px rgba(0, 229, 255, 0.22);
+      transition: transform 0.24s ease, box-shadow 0.24s ease;
+    }
+
+    .pdf-cover-link:hover {
+      transform: translateY(-3px) scale(1.01);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.62), 0 0 32px rgba(255, 204, 82, 0.34);
+    }
+
+    .pdf-cover-link img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 900 / 1273;
+      object-fit: cover;
+    }
+
+    .pdf-body {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .pdf-body h2 {
+      font-size: clamp(20px, 2.2vw, 26px);
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.25;
+    }
+
+    .pdf-body p {
+      font-size: 14.5px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .btn-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .prim-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 11px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #ffffff;
+      background: linear-gradient(135deg, rgba(0, 180, 216, 0.34), rgba(14, 165, 233, 0.22));
+      border: 1.3px solid rgba(0, 229, 255, 0.68);
+      box-shadow: 0 6px 18px rgba(0, 229, 255, 0.2);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .prim-btn.em {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.32), rgba(52, 245, 181, 0.18));
+      border-color: rgba(70, 244, 184, 0.72);
+    }
+
+    .prim-btn.gd {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.3), rgba(255, 204, 82, 0.18));
+      border-color: rgba(255, 204, 82, 0.72);
+    }
+
+    .prim-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(0, 229, 255, 0.34);
+      color: #ffffff;
+    }
+
+    /* 5. 6-Shot Visual Showcase Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .shot-card {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+
+    .shot-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(255, 204, 82, 0.62);
+    }
+
+    .shot-btn {
+      border: 0;
+      padding: 0;
+      background: transparent;
+      cursor: zoom-in;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(90, 218, 255, 0.32);
+      display: block;
+      width: 100%;
+    }
+
+    .shot-btn img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .shot-card:hover .shot-btn img { transform: scale(1.015); }
+
+    .shot-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .shot-desc {
+      font-size: 12.6px;
+      color: var(--muted);
+    }
+
+    /* 6. Scientific Pillars 3x2 Cosmic Bento */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .pillar-card {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .pillar-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .pillar-card h3 {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .pillar-card p {
+      font-size: 13.2px;
+      color: var(--muted);
+      line-height: 1.56;
+    }
+
+    .pillar-tag {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 4px 10px;
+      border-radius: 7px;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      background: rgba(0, 229, 255, 0.12);
+      border: 1px solid rgba(0, 229, 255, 0.38);
+      color: var(--cyan-soft);
+    }
+
+    .pillar-card.gd .pillar-tag { background: rgba(255, 204, 82, 0.12); border-color: rgba(255, 204, 82, 0.42); color: var(--gold-soft); }
+    .pillar-card.vi .pillar-tag { background: rgba(191, 160, 255, 0.12); border-color: rgba(191, 160, 255, 0.42); color: #decfff; }
+    .pillar-card.em .pillar-tag { background: rgba(70, 244, 184, 0.12); border-color: rgba(70, 244, 184, 0.42); color: #9effdf; }
+
+    /* 7. 4K Videos & Installation + Access Grid */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .media-card {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .media-card a.thumb {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(90, 218, 255, 0.36);
+      display: block;
+    }
+
+    .media-card a.thumb img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+
+    .install-card {
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .steps-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .steps-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      font-size: 13.6px;
+      color: var(--muted);
+    }
+
+    .step-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      background: rgba(0, 229, 255, 0.16);
+      border: 1px solid rgba(0, 229, 255, 0.5);
+      color: var(--cyan-soft);
+      margin-top: 1px;
+    }
+
+    .code-box {
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: rgba(2, 8, 20, 0.9);
+      border: 1px solid rgba(90, 218, 255, 0.34);
+      font-family: var(--mono);
+      font-size: 11.8px;
+      color: #a6f2ff;
+      overflow-x: auto;
+    }
+
+    .ref-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .ref-pill {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      background: rgba(5, 16, 40, 0.82);
+      border: 1px solid rgba(90, 218, 255, 0.34);
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .ref-pill:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+    }
+
+    .ref-k {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .ref-v {
+      font-size: 13px;
+      font-weight: 600;
+      color: #eef7ff;
+    }
+
+    /* 8. Full-Bleed Live Rio-Antirrio Bridge Horizon Footer (Exact Open Portal AI Signature) */
+    .uop-bridge-footer {
+      position: relative;
+      z-index: 5;
+      width: 100%;
+      min-height: 610px;
+      padding: 58px 20px 64px;
+      margin-top: 12px;
+      overflow: hidden;
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .uop-bridge-footer::before {
+      content: "";
+      position: absolute;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 4;
+      pointer-events: none;
+      width: min(1220px, 94%);
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(0, 229, 255, 0.28) 14%, rgba(0, 229, 255, 0.58) 32%, rgba(255, 214, 118, 0.82) 46%, rgba(191, 160, 255, 0.65) 50%, rgba(255, 214, 118, 0.82) 54%, rgba(0, 229, 255, 0.58) 68%, rgba(0, 229, 255, 0.28) 86%, transparent 100%);
+      box-shadow: 0 0 10px rgba(0, 229, 255, 0.28);
+    }
+
+    .footer-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background: url("./assets/footer-horizon.jpg") center 92% / cover no-repeat;
+      background-image: -webkit-image-set(url("./assets/footer-horizon.webp") 1x, url("./assets/footer-horizon.jpg") 1x);
+      background-image: image-set(url("./assets/footer-horizon.webp") type("image/webp"), url("./assets/footer-horizon.jpg") type("image/jpeg"));
+      opacity: 0.97;
+      -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.78) 28px, rgba(0, 0, 0, 0.94) 38%, #000 72%, #000 100%);
+      mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.78) 28px, rgba(0, 0, 0, 0.94) 38%, #000 72%, #000 100%);
+      filter: saturate(1.22) contrast(1.12) brightness(0.88);
+    }
+
+    .footer-tint {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 36% 24% at 50% 14%, rgba(2, 8, 24, 0.36), rgba(2, 8, 24, 0)),
+        radial-gradient(ellipse 68% 36% at 50% 82%, rgba(2, 8, 24, 0.62), rgba(2, 8, 24, 0.22) 64%, rgba(2, 8, 24, 0)),
+        linear-gradient(180deg, rgba(2, 7, 20, 0.28), rgba(2, 8, 24, 0) 24% 58%, rgba(2, 6, 16, 0.62));
+    }
+
+    #footerCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 2;
+      pointer-events: none;
+      opacity: 0.96;
+      -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.72) 22px, #000 44px, #000 100%);
+      mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.72) 22px, #000 44px, #000 100%);
+    }
+
+    .footer-stack {
+      position: relative;
+      z-index: 3;
+      width: min(1140px, 100%);
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 170px;
+    }
+
+    .footer-crest-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      width: 100%;
+      max-width: 780px;
+    }
+
+    .footer-crest-wrap::before,
+    .footer-crest-wrap::after {
+      content: "";
+      flex: 1;
+      height: 1.5px;
+      border-radius: 2px;
+    }
+
+    .footer-crest-wrap::before {
+      background: linear-gradient(90deg, transparent 0%, rgba(0, 229, 255, 0.48) 48%, rgba(255, 214, 120, 0.85) 100%);
+      box-shadow: 0 0 8px rgba(0, 229, 255, 0.35);
+    }
+
+    .footer-crest-wrap::after {
+      background: linear-gradient(90deg, rgba(255, 214, 120, 0.85) 0%, rgba(0, 229, 255, 0.48) 52%, transparent 100%);
+      box-shadow: 0 0 8px rgba(255, 204, 82, 0.35);
+    }
+
+    .footer-emblem-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 10px;
+      border-radius: 17px;
+      background: linear-gradient(135deg, rgba(6, 20, 52, 0.78), rgba(10, 28, 68, 0.68));
+      border: 1.5px solid rgba(112, 220, 255, 0.56);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.5), 0 0 28px rgba(0, 229, 255, 0.25);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .footer-app-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 13px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45), 0 0 16px rgba(0, 229, 255, 0.32);
+    }
+
+    .footer-dept-crest {
+      height: 60px;
+      width: 180px;
+      object-fit: contain;
+      border-radius: 10px;
+      background: #f6faff;
+      border: 1.5px solid rgba(255, 204, 82, 0.82);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.38);
+    }
+
+    .footer-credits-bottom {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      max-width: 980px;
+    }
+
+    .footer-credits-bottom p {
+      color: #eaf4ff;
+      text-shadow: 0 2px 14px rgba(2, 6, 18, 0.96), 0 0 8px rgba(2, 6, 18, 0.92);
+    }
+
+    .ft-lead {
+      font-size: clamp(16px, 1.5vw, 19px);
+      line-height: 1.45;
+    }
+
+    .author-link {
+      font-size: clamp(21px, 2.2vw, 26px);
+      font-weight: 700;
+      color: #fff3c9;
+      margin: 0 4px;
+      white-space: nowrap;
+      text-shadow: 0 0 20px rgba(255, 204, 82, 0.52), 0 2px 14px rgba(2, 6, 18, 0.96);
+    }
+
+    .author-link:hover {
+      color: #ffffff;
+      text-shadow: 0 0 22px rgba(0, 229, 255, 0.82), 0 2px 14px rgba(2, 6, 18, 0.96);
+    }
+
+    .ft-role-txt {
+      font-size: clamp(15px, 1.4vw, 18px);
+      font-weight: 500;
+      color: #dbeeff;
+    }
+
+    .ft-line2 {
+      font-size: clamp(14.5px, 1.3vw, 17px);
+      font-weight: 600;
+      color: #e8f5ff;
+    }
+
+    .footer-arch-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 8px 0 4px;
+    }
+
+    .arch-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(4, 15, 36, 0.82);
+      border: 1.2px solid rgba(0, 229, 255, 0.52);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.44);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      font-size: 12px;
+      font-weight: 700;
+      color: #e9f6ff;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .arch-pill.orcid { border-color: rgba(166, 206, 57, 0.62); }
+    .arch-pill:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+      box-shadow: 0 10px 24px rgba(0, 229, 255, 0.28);
+      color: #ffffff;
+    }
+
+    .arch-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: var(--cyan);
+      letter-spacing: 0.06em;
+    }
+
+    .arch-pill.orcid .arch-tag { color: #b8e84e; }
+
+    .arch-code {
+      font-family: var(--mono);
+      font-size: 11.4px;
+      color: #f3f9ff;
+      font-weight: 600;
+    }
+
+    .footer-links-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .footer-links-row a { color: var(--cyan); }
+    .footer-links-row a:hover { color: #ffffff; }
+    .ft-sep { color: rgba(210, 232, 255, 0.58); }
+
+    .ft-priv-line {
+      font-size: 12.6px;
+      font-weight: 600;
+      color: #8df8d2;
+      margin-top: 2px;
+    }
+
+    .ft-copy-line {
+      margin-top: 6px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(3, 10, 26, 0.72);
+      border: 1px solid rgba(255, 204, 82, 0.44);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--gold-soft);
+      text-shadow: 0 2px 10px rgba(2, 6, 18, 0.96);
+    }
+
+    @media (max-width: 900px) {
+      .uop-bridge-footer { min-height: 550px; padding: 44px 14px 56px; }
+      .footer-bg { background-position: center 94%; }
+      .footer-stack { gap: 96px; }
+      .footer-crest-wrap::before, .footer-crest-wrap::after { display: none; }
+      .footer-app-icon { width: 48px; height: 48px; }
+      .footer-dept-crest { height: 48px; width: 144px; }
+    }
+
+    /* Transparent Un-Dimmed Lightbox Modal (Strict Rule Compliance) */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: transparent;
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      pointer-events: none;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox-panel {
+      pointer-events: auto;
+      width: min(1140px, 100%);
+      border-radius: 18px;
+      background: rgba(4, 12, 30, 0.96);
+      border: 1.6px solid rgba(0, 229, 255, 0.62);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.78), 0 0 38px rgba(0, 229, 255, 0.25);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .lightbox-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .lightbox-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .lightbox-close {
+      border: 1px solid rgba(255, 204, 82, 0.65);
+      background: rgba(255, 204, 82, 0.14);
+      color: #ffffff;
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+
+    .lightbox-close:hover { background: rgba(255, 204, 82, 0.28); }
+
+    .lightbox-img {
+      width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1040px) {
+      .nav-links { display: none; }
+      .pillars-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .ref-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 780px) {
+      .topbar-inner { padding: 8px 14px; gap: 8px; }
+      .brand-text { display: none; }
+      .sb-meta { display: none; }
+      .page-wrap { padding: 14px 14px 40px; gap: 18px; }
+      .pdf-card { grid-template-columns: 1fr; }
+      .pdf-cover-link { max-width: 280px; margin: 0 auto; }
+      .gallery-grid, .pillars-grid, .two-col, .ref-grid { grid-template-columns: 1fr; }
+      .dl-actions { width: 100%; }
+      .cta-download { justify-content: center; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .aurora-veil, .dl-arrow-svg, .cta-download::after, .pulse-dot, .eq-bars i {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cosmos-bg" aria-hidden="true"></div>
+  <div class="aurora-veil" aria-hidden="true"></div>
+  <canvas id="cosmosCanvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Luminous Topbar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-cluster" href="#top" aria-label="Open Portal: Artificial Intelligence">
+        <div class="uop-emblem-box">
+          <img class="uop-app-crest" src="./assets/uop-app-crest-icon.png" alt="Open Portal AI Emblem" width="38" height="38" />
+          <img class="uop-dept-crest" id="deptCrestImg" src="./assets/uop-ece-badge-site-el.png" alt="Department of Electrical and Computer Engineering, University of the Peloponnese" width="114" height="38" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Open Portal: Artificial Intelligence</span>
+          <span class="brand-sub" data-i18n="brand_sub">Έκδοση 14.0, Windows 10 &amp; 11</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#setup" data-i18n="nav_setup">Λήψη Setup</a></li>
+          <li><a href="#trailer" data-i18n="nav_trailer">Βίντεο</a></li>
+          <li><a href="#presentation" data-i18n="nav_pdf">Παρουσίαση PDF</a></li>
+          <li><a href="#gallery" data-i18n="nav_gallery">Εικόνες</a></li>
+          <li><a href="#pillars" data-i18n="nav_pillars">Ενότητες</a></li>
+          <li><a href="#access" data-i18n="nav_access">Εγκατάσταση &amp; Πηγές</a></li>
+        </ul>
+      </nav>
+
+      <div class="top-controls">
+        <div class="lang-switch" role="group" aria-label="Language EL and EN">
+          <button type="button" class="lang-btn active" id="btnEL" data-lang="el">EL</button>
+          <button type="button" class="lang-btn" id="btnEN" data-lang="en">EN</button>
+        </div>
+
+        <div class="soundbar" role="region" aria-label="Symphonic Background Music">
+          <button type="button" class="sb-toggle" id="sbToggle" aria-label="Play or Pause Symphonic Music">
+            <svg id="icoPlay" viewBox="0 0 24 24" width="15" height="15"><polygon points="7,5 19,12 7,19" fill="currentColor" /></svg>
+            <svg id="icoPause" viewBox="0 0 24 24" width="15" height="15" style="display:none"><rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor" /><rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor" /></svg>
+          </button>
+          <div class="eq-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="sb-meta">
+            <span class="sb-label" id="sbTrackLabel" data-i18n="music_label">Συμφωνική Μουσική (76 BPM)</span>
+            <input class="sb-vol" id="sbVol" type="range" min="0" max="100" value="100" aria-label="Symphonic Music Volume" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrap" id="top">
+    <!-- 1. RADIANT ABOVE-THE-FOLD MICROSOFT SECURITY VERIFICATION PANEL -->
+    <section class="ms-hero-frame" aria-label="Microsoft Security Verification">
+      <div class="ms-hero-inner">
+        <div class="ms-left">
+          <div class="ms-medal" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="40" height="40">
+              <rect x="1.2" y="1.2" width="10" height="10" rx="1.6" fill="#F25022" />
+              <rect x="12.8" y="1.2" width="10" height="10" rx="1.6" fill="#7FBA00" />
+              <rect x="1.2" y="12.8" width="10" height="10" rx="1.6" fill="#00A4EF" />
+              <rect x="12.8" y="12.8" width="10" height="10" rx="1.6" fill="#FFB900" />
+            </svg>
+            <div class="ms-check-dot">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none">
+                <path d="M3.4 8.3l2.9 2.9 6.3-6.3" stroke="#031224" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="ms-copy">
+            <span class="ms-kicker" data-i18n="ms_kicker">ΕΠΙΣΗΜΗ ΕΠΑΛΗΘΕΥΣΗ MICROSOFT SECURITY INTELLIGENCE (WINDOWS 10 &amp; 11)</span>
+            <div class="ms-head-row">
+              <h1>Microsoft Defender Verified</h1>
+              <span class="verified-pill"><span class="pulse-dot" aria-hidden="true"></span><span>NO MALWARE DETECTED</span></span>
+            </div>
+            <p class="ms-sub" data-i18n="ms_sub">Επαληθευμένο από το Microsoft Defender Antivirus (Windows 11) και το Microsoft Defender SmartScreen, ελεύθερη δίγλωσση έκδοση (EL &amp; EN).</p>
+            <div class="ms-links-row">
+              <a class="wdsi-chip em" href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f" target="_blank" rel="noopener noreferrer" data-i18n="wdsi_av">Αναφορά Defender Antivirus (Win 11)</a>
+              <a class="wdsi-chip cy" href="https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5" target="_blank" rel="noopener noreferrer" data-i18n="wdsi_ss">Αναφορά Defender SmartScreen</a>
+              <span class="wdsi-chip gd mono">Cloud &amp; Client 1.467.121.0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. EYE-CATCHING ANIMATED-ARROW WINDOWS SETUP DOWNLOAD PANEL -->
+    <section class="cosmic-card dl-panel" id="setup" aria-label="Windows 10 and 11 Desktop Installer">
+      <div class="dl-info">
+        <div class="win-badge" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="30" height="30">
+            <rect x="0" y="0" width="12.5" height="12.5" rx="2" fill="#38d9ff" />
+            <rect x="15.5" y="0" width="12.5" height="12.5" rx="2" fill="#00b4ff" />
+            <rect x="0" y="15.5" width="12.5" height="12.5" rx="2" fill="#00a4ef" />
+            <rect x="15.5" y="15.5" width="12.5" height="12.5" rx="2" fill="#0086d6" />
+          </svg>
+        </div>
+
+        <div class="dl-meta">
+          <span class="dl-kicker" data-i18n="dl_kicker">ΑΠΕΥΘΕΙΑΣ ΟΔΗΓΟΣ ΕΓΚΑΤΑΣΤΑΣΗΣ WINDOWS 10 &amp; 11 (ΕΚΔΟΣΗ 14.0)</span>
+          <div class="dl-filename">OpenPortalAI_14.0.0.0_x64_Setup.exe</div>
+          <p class="dl-sub" data-i18n="dl_sub">Ελεύθερη δίγλωσση έκδοση (EL &amp; EN), 159,58 MB, εγκατάσταση στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με πρωτότυπη συμφωνική μουσική 76 BPM.</p>
+          <div class="sha-bar">
+            <span class="sha-pill"><strong>SHA-256</strong><code>0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</code></span>
+            <button type="button" class="copy-btn" id="btnCopySha" data-i18n="btn_copy_sha">Αντιγραφή SHA-256</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dl-actions">
+        <a class="cta-download" href="https://github.com/pefanis27/Artificial-Intelligence/releases/download/v14.0/OpenPortalAI_14.0.0.0_x64_Setup.exe">
+          <span class="dl-arrow-circle" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+              <path d="M5 17.5v2.2h14v-2.2" stroke="#ffd666" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              <g class="dl-arrow-svg">
+                <path d="M12 4v10.5M7.4 10.2L12 15l4.6-4.8" stroke="#6affd0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </g>
+            </svg>
+          </span>
+          <span class="cta-text">
+            <span class="cta-main" data-i18n="cta_main">ΛΗΨΗ SETUP</span>
+            <span class="cta-sub" data-i18n="cta_sub">Windows 10 &amp; 11 (159,58 MB)</span>
+          </span>
+        </a>
+
+        <div class="dl-secondary-row">
+          <a class="ghost-btn" href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="btn_release">Σελίδα Release v14.0</a>
+          <a class="ghost-btn" href="https://artificial-intelligence-uop.pages.dev/" target="_blank" rel="noopener noreferrer" id="btnWebPortal" data-i18n="btn_portal">Διαδικτυακό Portal</a>
+          <a class="ghost-btn" href="https://github.com/pefanis27/Artificial-Intelligence/releases/download/v14.0/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PLAYABLE SHOWCASE TRAILER (VIBRANT FULL-MUSIC HERO FRAME 0, ZERO BLACK SCREEN) -->
+    <section id="trailer" aria-label="Official Showcase Trailer">
+      <div class="sec-head">
+        <div class="sec-head-left">
+          <div class="sec-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6,4 20,12 6,20" /></svg>
+          </div>
+          <div>
+            <div class="sec-kicker" data-i18n="tr_kicker">ΕΠΙΣΗΜΟ SHOWCASE TRAILER, ΠΡΩΤΟΤΥΠΗ ΣΥΜΦΩΝΙΚΗ ΜΟΥΣΙΚΗ</div>
+            <h2 class="sec-title" data-i18n="tr_title">Επίσημη Παρουσίαση Βίντεο του Open Portal: Artificial Intelligence (Έκδοση 14.0)</h2>
+          </div>
+        </div>
+        <span class="sec-pill">EL &amp; EN</span>
+      </div>
+
+      <div class="cosmic-card theater-card">
+        <div class="video-shell">
+          <video id="showcaseVideo" controls playsinline preload="metadata" poster="./assets/open-portal-ai-hero-v14.png">
+            <source src="./assets/OpenPortalAI_Showcase_Trailer_HeroStart.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="theater-foot">
+          <span data-i18n="tr_note">Η συμφωνική μουσική υποβάθρου παύει αυτόματα όσο παρακολουθείτε το βίντεο και επανέρχεται ομαλά μόλις ολοκληρωθεί.</span>
+          <a class="ghost-btn" href="https://github.com/pefanis27/Artificial-Intelligence#readme" target="_blank" rel="noopener noreferrer" data-i18n="btn_repo">Αποθετήριο GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED ILLUSTRATED PRESENTATION PDF -->
+    <section id="presentation" aria-label="Illustrated Presentation PDF">
+      <div class="sec-head">
+        <div class="sec-head-left">
+          <div class="sec-ico gold" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+          </div>
+          <div>
+            <div class="sec-kicker" data-i18n="pdf_kicker">ΕΙΚΟΝΟΓΡΑΦΗΜΕΝΗ ΑΚΑΔΗΜΑΪΚΗ ΕΚΔΟΣΗ (PDF)</div>
+            <h2 class="sec-title" data-i18n="pdf_title">Εικονογραφημένη Παρουσίαση του Open Portal: Artificial Intelligence</h2>
+          </div>
+        </div>
+        <span class="sec-pill">PDF (EN &amp; EL)</span>
+      </div>
+
+      <article class="cosmic-card pdf-card">
+        <a class="pdf-cover-link" href="./assets/Presentation_Portal_AI_EN.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open Illustrated Presentation PDF">
+          <img src="./assets/presentation-portal-ai-en-cover.jpg" alt="From Patras to the Global Constellation of AI Knowledge, Illustrated Presentation Cover" width="900" height="1273" loading="lazy" />
+        </a>
+
+        <div class="pdf-body">
+          <h2 data-i18n="pdf_h">From Patras to the Global Constellation of AI Knowledge</h2>
+          <p data-i18n="pdf_p">Εξερευνήστε την πλήρη εικονογραφημένη αγγλική παρουσίαση του Open Portal: Artificial Intelligence (Έκδοση 14.0), η οποία παρουσιάζει συνολικά το εκπαιδευτικό ντοκιμαντέρ 4K @ 60fps, τον Αστερισμό Γνώσης, τις ενεργές μαθηματικές οπτικοποιήσεις, τους διαδραστικούς 3D προσομοιωτές, το Models Manager Computer Vision MLOps, τα εργαστήρια Python 3.12+ και PyTorch, τη Ραδιοαστρονομία 1.42 GHz, την Κβαντική Υπολογιστική και το Αστρόφως 1980.</p>
+          <div class="btn-row">
+            <a class="prim-btn" href="./assets/Presentation_Portal_AI_EN.pdf" target="_blank" rel="noopener noreferrer" data-i18n="pdf_btn_read">Άνοιγμα Παρουσίασης PDF (EN)</a>
+            <a class="prim-btn em" href="https://github.com/pefanis27/Artificial-Intelligence/blob/main/assets/Presentation_Portal_AI_EN.pdf" target="_blank" rel="noopener noreferrer" data-i18n="pdf_btn_gh">Προβολή στο GitHub</a>
+            <a class="prim-btn gd" href="https://artificial-intelligence-uop.pages.dev/?lang=el" target="_blank" rel="noopener noreferrer" data-i18n="pdf_btn_el">Ελληνική Έκδοση στο Portal (EL)</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 5. 6-SHOT FULL-MUSIC VISUAL SHOWCASE GALLERY -->
+    <section id="gallery" aria-label="Visual Showcase Gallery">
+      <div class="sec-head">
+        <div class="sec-head-left">
+          <div class="sec-ico violet" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5L7 19"/></svg>
+          </div>
+          <div>
+            <div class="sec-kicker" data-i18n="gal_kicker">ΣΤΙΓΜΙΟΤΥΠΑ ΥΨΗΛΗΣ ΑΝΑΛΥΣΗΣ ΜΕ ΕΝΕΡΓΗ ΣΥΜΦΩΝΙΚΗ ΜΟΥΣΙΚΗ (100%)</div>
+            <h2 class="sec-title" data-i18n="gal_title">Οπτική Παρουσίαση Ενοτήτων, Προσομοιωτών και Εργαστηρίων</h2>
+          </div>
+        </div>
+        <span class="sec-pill">1920x1080</span>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="cosmic-card shot-card">
+          <button type="button" class="shot-btn" data-shot="./assets/gallery-hero-el.jpg" data-title-el="Ελληνική Αρχική Οθόνη (EL &amp; EN)" data-title-en="Greek Edition Hero (EL &amp; EN)">
+            <img src="./assets/gallery-hero-el.jpg" alt="Greek Edition Hero with Active Symphonic Music" width="1600" height="900" loading="lazy" />
+          </button>
+          <div class="shot-title" data-i18n="g1_t">Ελληνική Αρχική Οθόνη (EL &amp; EN)</div>
+          <div class="shot-desc" data-i18n="g1_d">Πλήρες δίγλωσσο περιβάλλον με ενεργή συμφωνική μουσική 100%, ακαδημαϊκά εμβλήματα και δείκτες Zenodo και ORCID.</div>
+        </article>
+
+        <article class="cosmic-card shot-card">
+          <button type="button" class="shot-btn" data-shot="./assets/gallery-live-math.jpg" data-title-el="Ενεργές Μαθηματικές Οπτικοποιήσεις (4K @ 60fps)" data-title-en="Active Mathematical Visualizations (4K @ 60fps)">
+            <img src="./assets/gallery-live-math.jpg" alt="Active Mathematical Visualizations" width="1600" height="900" loading="lazy" />
+          </button>
+          <div class="shot-title" data-i18n="g2_t">Ενεργές Μαθηματικές Οπτικοποιήσεις (4K @ 60fps)</div>
+          <div class="shot-desc" data-i18n="g2_d">Τεχνητός Νευρώνας, Backpropagation, 3D Loss Landscapes, 3D XOR Space Folding, CNNs, LSTMs και Self-Attention.</div>
+        </article>
+
+        <article class="cosmic-card shot-card">
+          <button type="button" class="shot-btn" data-shot="./assets/gallery-simulators.jpg" data-title-el="Διαδραστικοί 3D Επιστημονικοί Προσομοιωτές" data-title-en="Interactive 3D Scientific Simulators">
+            <img src="./assets/gallery-simulators.jpg" alt="Interactive 3D Scientific Simulators" width="1600" height="900" loading="lazy" />
+          </button>
+          <div class="shot-title" data-i18n="g3_t">Διαδραστικοί 3D Επιστημονικοί Προσομοιωτές</div>
+          <div class="shot-desc" data-i18n="g3_d">Εξερεύνηση Optimizers, Decision Planes, 3D XOR Space Folding, Latent Diffusion και 3D Bloch Sphere.</div>
+        </article>
+
+        <article class="cosmic-card shot-card">
+          <button type="button" class="shot-btn" data-shot="./assets/gallery-models-manager.jpg" data-title-el="Models Manager: Εργαστήριο Computer Vision MLOps" data-title-en="Models Manager: Computer Vision MLOps Studio">
+            <img src="./assets/gallery-models-manager.jpg" alt="Models Manager Computer Vision MLOps Studio" width="1600" height="900" loading="lazy" />
+          </button>
+          <div class="shot-title" data-i18n="g4_t">Models Manager: Εργαστήριο Computer Vision MLOps</div>
+          <div class="shot-desc" data-i18n="g4_d">Grad-CAM Explainability, Confusion Matrix, IoU, Non-Maximum Suppression (NMS), SHA-256 Hashing και INT8 Quantization.</div>
+        </article>
+
+        <article class="cosmic-card shot-card">
+          <button type="button" class="shot-btn" data-shot="./assets/gallery-document-reader-el.jpg" data-title-el="Δίγλωσσες Εικονογραφημένες Εκδόσεις (EL &amp; EN)" data-title-en="Illustrated Bilingual Publications (EL &amp; EN)">
+            <img src="./assets/gallery-document-reader-el.jpg" alt="Illustrated Bilingual Publications Reader" width="1600" height="900" loading="lazy" />
+          </button>
+          <div class="shot-title" data-i18n="g5_t">Δίγλωσσες Εικονογραφημένες Εκδόσεις (EL &amp; EN)</div>
+          <div class="shot-desc" data-i18n="g5_d">Εικονογραφημένες ακαδημαϊκές μονογραφίες, παρουσιάσεις και πανεπιστημιακές διαφάνειες σε ήρεμο αναγνώστη μελέτης.</div>
+        </article>
+
+        <article class="cosmic-card shot-card">
+          <button type="button" class="shot-btn" data-shot="./assets/gallery-python-labs.jpg" data-title-el="Εργαστήρια Python 3.12+ και PyTorch" data-title-en="Interactive Python 3.12+ and PyTorch Laboratories">
+            <img src="./assets/gallery-python-labs.jpg" alt="Interactive Python 3.12+ and PyTorch Laboratories" width="1600" height="900" loading="lazy" />
+          </button>
+          <div class="shot-title" data-i18n="g6_t">Εργαστήρια Python 3.12+ και PyTorch</div>
+          <div class="shot-desc" data-i18n="g6_d">Δομημένα δίγλωσσα πειράματα σε Βαθιά Μάθηση, MLOps, Ραδιοαστρονομία 1.42 GHz και Κβαντική Υπολογιστική.</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. SCIENTIFIC & EDUCATIONAL ARCHITECTURE (3x2 BENTO) -->
+    <section id="pillars" aria-label="Scientific and Educational Architecture">
+      <div class="sec-head">
+        <div class="sec-head-left">
+          <div class="sec-ico gold" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M6.8 7.4l3 2.5M17.2 7.4l-3 2.5M6.8 16.6l3-2.5M17.2 16.6l-3-2.5"/></svg>
+          </div>
+          <div>
+            <div class="sec-kicker" data-i18n="pil_kicker">ΔΙΓΛΩΣΣΟ ΑΚΑΔΗΜΑΪΚΟ ΟΙΚΟΣΥΣΤΗΜΑ (EL &amp; EN)</div>
+            <h2 class="sec-title" data-i18n="pil_title">Επιστημονική και Εκπαιδευτική Αρχιτεκτονική (Έκδοση 14.0)</h2>
+          </div>
+        </div>
+        <span class="sec-pill">v14.0</span>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="cosmic-card pillar-card">
+          <div>
+            <div class="pillar-top">
+              <div class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6,4 20,12 6,20"/></svg></div>
+              <h3 data-i18n="p1_t">Ντοκιμαντέρ 4K @ 60fps</h3>
+            </div>
+            <p data-i18n="p1_d">Εκπαιδευτικό ντοκιμαντέρ και καθοδηγούμενη παρουσίαση με ευρετηριασμένα επιστημονικά κεφάλαια και επαληθευμένους πολυγλωσσικούς υπότιτλους.</p>
+          </div>
+          <span class="pillar-tag">4K @ 60fps, Multilingual Subtitles</span>
+        </article>
+
+        <article class="cosmic-card pillar-card gd">
+          <div>
+            <div class="pillar-top">
+              <div class="sec-ico gold" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3"/></svg></div>
+              <h3 data-i18n="p2_t">Ακαδημία Πρώτων Βημάτων</h3>
+            </div>
+            <p data-i18n="p2_d">Ομαλή εισαγωγή χωρίς προαπαιτούμενα («Από το Μηδέν στο Φως»), με ενεργό εκπαιδευτή νευρώνα, οπτικές μαθηματικές γέφυρες και Python Pre-Labs.</p>
+          </div>
+          <span class="pillar-tag">From Zero to Light, Python Pre-Labs</span>
+        </article>
+
+        <article class="cosmic-card pillar-card vi">
+          <div>
+            <div class="pillar-top">
+              <div class="sec-ico violet" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 10.9l7.4-3.8M8.3 13.1l7.4 3.8"/></svg></div>
+              <h3 data-i18n="p3_t">Ενεργά Μαθηματικά &amp; 3D Προσομοιωτές</h3>
+            </div>
+            <p data-i18n="p3_d">Backpropagation, Gradient Descent, Loss Landscapes, 3D XOR Space Folding, Multi-Head Self-Attention, RoPE, LoRA, RAG, Latent Diffusion και 3D Bloch Sphere.</p>
+          </div>
+          <span class="pillar-tag">Knowledge Constellation, Real-Time</span>
+        </article>
+
+        <article class="cosmic-card pillar-card em">
+          <div>
+            <div class="pillar-top">
+              <div class="sec-ico emerald" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg></div>
+              <h3 data-i18n="p4_t">Models Manager MLOps</h3>
+            </div>
+            <p data-i18n="p4_d">Ολοκληρωμένος κύκλος Υπολογιστικής Όρασης με Grad-CAM Explainability, Confusion Matrix, IoU, NMS, SHA-256 Hashing, Data Leakage και INT8 Quantization.</p>
+          </div>
+          <span class="pillar-tag">Computer Vision MLOps, Pareto Frontier</span>
+        </article>
+
+        <article class="cosmic-card pillar-card">
+          <div>
+            <div class="pillar-top">
+              <div class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="7 8 3 12 7 16"/><polyline points="17 8 21 12 17 16"/><line x1="14" y1="5" x2="10" y2="19"/></svg></div>
+              <h3 data-i18n="p5_t">Python 3.12+, PyTorch, Αστρονομία &amp; Κβαντική Υπολογιστική</h3>
+            </div>
+            <p data-i18n="p5_d">Εκτελέσιμα εργαστήρια Βαθιάς Μάθησης, Ραδιοαστρονομίας 1.42 GHz (De-Dispersion, ABACAD Cadence), Surface Code QEC, H5Web και IEEE Code Ocean v2.</p>
+          </div>
+          <span class="pillar-tag">Python 3.12+, 1.42 GHz, Surface Code QEC</span>
+        </article>
+
+        <article class="cosmic-card pillar-card gd">
+          <div>
+            <div class="pillar-top">
+              <div class="sec-ico gold" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></div>
+              <h3 data-i18n="p6_t">Μονογραφίες &amp; Αστρόφως 1980</h3>
+            </div>
+            <p data-i18n="p6_d">Εικονογραφημένες δίγλωσσες μονογραφίες (EL &amp; EN), πανεπιστημιακές διαφάνειες, στούντιο πρωτογενούς βιβλιογραφίας και το Αστρόφως 1980 με μουσική 76 BPM.</p>
+          </div>
+          <span class="pillar-tag">EL &amp; EN Library, 76 BPM Symphonic</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. 4K DOCUMENTARY, INSTALLATION & OFFICIAL IDENTIFIERS -->
+    <section id="access" aria-label="4K Documentaries, Installation and Official References">
+      <div class="sec-head">
+        <div class="sec-head-left">
+          <div class="sec-ico emerald" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L4 5v6c0 5.2 3.4 9.8 8 11 4.6-1.2 8-5.8 8-11V5l-8-3z"/><path d="M9 12.2l2 2 4.2-4.2"/></svg>
+          </div>
+          <div>
+            <div class="sec-kicker" data-i18n="acc_kicker">ΟΔΗΓΟΣ ΕΓΚΑΤΑΣΤΑΣΗΣ, ΝΤΟΚΙΜΑΝΤΕΡ 4K ΚΑΙ ΑΡΧΕΙΑΚΟΙ ΔΕΙΚΤΕΣ</div>
+            <h2 class="sec-title" data-i18n="acc_title">Εγκατάσταση στα Windows 10 &amp; 11, Ντοκιμαντέρ και Επίσημοι Σύνδεσμοι</h2>
+          </div>
+        </div>
+        <span class="sec-pill">DOI &amp; WDSI</span>
+      </div>
+
+      <div class="two-col" style="margin-bottom: 16px;">
+        <article class="cosmic-card media-card">
+          <a class="thumb" href="https://www.youtube.com/watch?v=eQKDgg7daPw" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/ai-documentary-cover.jpg" alt="Full 4K60 Educational Documentary" width="1280" height="720" loading="lazy" />
+          </a>
+          <div class="shot-title" data-i18n="yt1_t">Πλήρες Εκπαιδευτικό Ντοκιμαντέρ 4K @ 60fps (YouTube)</div>
+          <div class="shot-desc" data-i18n="yt1_d">Πολυγλωσσικοί υπότιτλοι (EL, EN, DE, ES, FR, IT, TR, RU, HI, ZH) και ευρετηριασμένα επιστημονικά κεφάλαια.</div>
+        </article>
+
+        <article class="cosmic-card media-card">
+          <a class="thumb" href="https://www.youtube.com/watch?v=KknlPFrJkDM" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/ai-presentation-video-cover.jpg" alt="4K60 Full Guided Portal Presentation" width="1280" height="720" loading="lazy" />
+          </a>
+          <div class="shot-title" data-i18n="yt2_t">Πλήρης Καθοδηγούμενη Παρουσίαση 4K @ 60fps (YouTube)</div>
+          <div class="shot-desc" data-i18n="yt2_d">Περιήγηση σε όλες τις ενότητες, τους προσομοιωτές, τα εργαστήρια Python και το Models Manager.</div>
+        </article>
+      </div>
+
+      <article class="cosmic-card install-card" style="margin-bottom: 16px;">
+        <h3 style="font-size:16.5px;color:#ffffff" data-i18n="ins_h">Βήματα Εγκατάστασης στα Windows 10 &amp; 11</h3>
+        <ol class="steps-list">
+          <li><span class="step-num">1</span><span data-i18n="ins_1">Κατεβάστε το OpenPortalAI_14.0.0.0_x64_Setup.exe (159,58 MB) από το κουμπί Λήψης στην κορυφή ή από το Release v14.0.</span></li>
+          <li><span class="step-num">2</span><span data-i18n="ins_2">Προαιρετικά επαληθεύστε την ακεραιότητα με το SHA256SUMS.txt στο PowerShell (αναμενόμενο SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68).</span></li>
+          <li><span class="step-num">3</span><span data-i18n="ins_3">Εκτελέστε τον οδηγό εγκατάστασης (εγκαθίσταται καθαρά στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με καθαρή απεγκατάσταση από τις Ρυθμίσεις Windows).</span></li>
+          <li><span class="step-num">4</span><span data-i18n="ins_4">Μέχρι να ολοκληρωθεί η ενημέρωση φήμης SmartScreen για το URL του GitHub, αν εμφανιστεί προειδοποίηση κατά την πρώτη εκτέλεση, επιλέξτε Περισσότερες πληροφορίες και έπειτα Εκτέλεση ούτως ή άλλως.</span></li>
+        </ol>
+        <pre class="code-box">Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</pre>
+      </article>
+
+      <div class="ref-grid">
+        <a class="ref-pill" href="https://artificial-intelligence-uop.pages.dev/" target="_blank" rel="noopener noreferrer">
+          <span class="ref-k">Web Portal (EL &amp; EN)</span>
+          <span class="ref-v">artificial-intelligence-uop.pages.dev</span>
+        </a>
+        <a class="ref-pill" href="https://doi.org/10.5281/zenodo.25328616" target="_blank" rel="noopener noreferrer">
+          <span class="ref-k">Zenodo Archive (CERN)</span>
+          <span class="ref-v">10.5281/zenodo.25328616</span>
+        </a>
+        <a class="ref-pill" href="https://doi.org/10.5281/zenodo.25224330" target="_blank" rel="noopener noreferrer">
+          <span class="ref-k">Scientific Preprint (Zenodo)</span>
+          <span class="ref-v">10.5281/zenodo.25224330</span>
+        </a>
+        <a class="ref-pill" href="https://doi.org/10.24433/CO.5177558.v2" target="_blank" rel="noopener noreferrer">
+          <span class="ref-k">IEEE Code Ocean (v2)</span>
+          <span class="ref-v">10.24433/CO.5177558.v2</span>
+        </a>
+        <a class="ref-pill" href="https://www.merlot.org/merlot/viewMaterial.htm?id=824241702" target="_blank" rel="noopener noreferrer">
+          <span class="ref-k">MERLOT (CSU)</span>
+          <span class="ref-v">Catalog ID 824241702</span>
+        </a>
+        <a class="ref-pill" href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI" target="_blank" rel="noopener noreferrer">
+          <span class="ref-k">Hugging Face Space</span>
+          <span class="ref-v">pefanis27/Open-Portal-AI</span>
+        </a>
+        <a class="ref-pill" href="https://orcid.org/0009-0001-9983-0156" target="_blank" rel="noopener noreferrer">
+          <span class="ref-k">Author ORCID</span>
+          <span class="ref-v">0009-0001-9983-0156</span>
+        </a>
+        <a class="ref-pill" href="https://www.ece.uop.gr/en/staff/evangelos-pefanis/" target="_blank" rel="noopener noreferrer">
+          <span class="ref-k" data-i18n="ref_fac">Πανεπιστημιακό Προφίλ</span>
+          <span class="ref-v">ece.uop.gr/en/staff/evangelos-pefanis</span>
+        </a>
+        <a class="ref-pill" href="https://github.com/pefanis27/Artificial-Intelligence/blob/main/PRIVACY_POLICY.md" target="_blank" rel="noopener noreferrer">
+          <span class="ref-k" data-i18n="ref_priv">Πολιτική Απορρήτου (EL &amp; EN)</span>
+          <span class="ref-v">PRIVACY_POLICY.md</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 8. LIVE RIO-ANTIRRIO BRIDGE HORIZON FOOTER (EXACT OPEN PORTAL AI SIGNATURE) -->
+  <footer id="footer" class="uop-bridge-footer" role="contentinfo" aria-label="Authorship, Archival Links and Copyright">
+    <div class="footer-bg" aria-hidden="true"></div>
+    <div class="footer-tint" aria-hidden="true"></div>
+    <canvas id="footerCanvas" aria-hidden="true"></canvas>
+
+    <div class="footer-stack">
+      <div class="footer-crest-wrap">
+        <div class="footer-emblem-box">
+          <img class="footer-app-icon" src="./assets/uop-app-crest-icon.png" alt="Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum" width="60" height="60" />
+          <img class="footer-dept-crest" id="footerDeptImg" src="./assets/uop-ece-badge-site-el.png" alt="Department of Electrical and Computer Engineering, University of the Peloponnese" width="180" height="60" />
+        </div>
+      </div>
+
+      <div class="footer-credits-bottom">
+        <p class="ft-lead">
+          <strong data-i18n="ft_pre">Δημιουργία &amp; Επιμέλεια:</strong>
+          <a class="author-link" href="https://www.ece.uop.gr/en/staff/evangelos-pefanis/" target="_blank" rel="noopener noreferrer" data-i18n="ft_author">Ευάγγελος Β. Πεφάνης</a>,
+          <span class="ft-role-txt" data-i18n="ft_role">Ειδικό Τεχνικό Εργαστηριακό Προσωπικό</span>
+        </p>
+        <p class="ft-line2" data-i18n="ft_line2">Τμήμα Ηλεκτρολόγων Μηχανικών και Μηχανικών Υπολογιστών, Πανεπιστήμιο Πελοποννήσου, Πάτρα</p>
+
+        <div class="footer-arch-row">
+          <a class="arch-pill" href="https://doi.org/10.5281/zenodo.25328616" target="_blank" rel="noopener noreferrer">
+            <span class="arch-tag">ZENODO</span>
+            <span class="arch-code">10.5281/zenodo.25328616</span>
+          </a>
+          <a class="arch-pill" href="https://doi.org/10.5281/zenodo.25224330" target="_blank" rel="noopener noreferrer">
+            <span class="arch-tag">ZENODO</span>
+            <span class="arch-code">10.5281/zenodo.25224330</span>
+          </a>
+          <a class="arch-pill orcid" href="https://orcid.org/0009-0001-9983-0156" target="_blank" rel="noopener noreferrer">
+            <span class="arch-tag">ORCID</span>
+            <span class="arch-code">0009-0001-9983-0156</span>
+          </a>
+        </div>
+
+        <p class="footer-links-row">
+          <a href="https://artificial-intelligence-uop.pages.dev/" target="_blank" rel="noopener noreferrer">artificial-intelligence-uop.pages.dev</a>
+          <span class="ft-sep" aria-hidden="true">,</span>
+          <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="ft_dl_link">Λήψη Windows Setup (v14.0)</a>
+          <span class="ft-sep" aria-hidden="true">,</span>
+          <a href="https://github.com/pefanis27/Artificial-Intelligence#readme" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span class="ft-sep" aria-hidden="true">,</span>
+          <a href="https://github.com/pefanis27/Artificial-Intelligence/blob/main/PRIVACY_POLICY.md" target="_blank" rel="noopener noreferrer" data-i18n="ref_priv">Πολιτική Απορρήτου (EL &amp; EN)</a>
+        </p>
+
+        <p class="ft-priv-line" data-i18n="ft_priv">Μηδενική συλλογή προσωπικών δεδομένων, χωρίς εγγραφή λογαριασμού, χωρίς διαφημίσεις, ελεύθερη εκπαιδευτική χρήση.</p>
+        <p class="ft-copy-line" data-i18n="ft_copy">© 2026 Ευάγγελος Β. Πεφάνης, Όλα τα δικαιώματα εξασφαλισμένα</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Transparent Un-Dimmed Screenshot Lightbox (Closed Strictly via Close Button or Escape) -->
+  <div class="lightbox" id="shotLightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lightbox-panel">
+      <div class="lightbox-bar">
+        <span class="lightbox-title" id="lbTitle"></span>
+        <button type="button" class="lightbox-close" id="lbClose" data-i18n="lb_close">Κλείσιμο</button>
+      </div>
+      <img class="lightbox-img" id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const I18N = {
+        el: {
+          brand_sub: "Έκδοση 14.0, Windows 10 & 11",
+          nav_setup: "Λήψη Setup",
+          nav_trailer: "Βίντεο",
+          nav_pdf: "Παρουσίαση PDF",
+          nav_gallery: "Εικόνες",
+          nav_pillars: "Ενότητες",
+          nav_access: "Εγκατάσταση & Πηγές",
+          music_label: "Συμφωνική Μουσική (76 BPM)",
+          ms_kicker: "ΕΠΙΣΗΜΗ ΕΠΑΛΗΘΕΥΣΗ MICROSOFT SECURITY INTELLIGENCE (WINDOWS 10 & 11)",
+          ms_sub: "Επαληθευμένο από το Microsoft Defender Antivirus (Windows 11) και το Microsoft Defender SmartScreen, ελεύθερη δίγλωσση έκδοση (EL & EN).",
+          wdsi_av: "Αναφορά Defender Antivirus (Win 11)",
+          wdsi_ss: "Αναφορά Defender SmartScreen",
+          dl_kicker: "ΑΠΕΥΘΕΙΑΣ ΟΔΗΓΟΣ ΕΓΚΑΤΑΣΤΑΣΗΣ WINDOWS 10 & 11 (ΕΚΔΟΣΗ 14.0)",
+          dl_sub: "Ελεύθερη δίγλωσση έκδοση (EL & EN), 159,58 MB, εγκατάσταση στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με πρωτότυπη συμφωνική μουσική 76 BPM.",
+          btn_copy_sha: "Αντιγραφή SHA-256",
+          copied_sha: "Αντιγράφηκε",
+          cta_main: "ΛΗΨΗ SETUP",
+          cta_sub: "Windows 10 & 11 (159,58 MB)",
+          btn_release: "Σελίδα Release v14.0",
+          btn_portal: "Διαδικτυακό Portal (EL)",
+          tr_kicker: "ΕΠΙΣΗΜΟ SHOWCASE TRAILER, ΠΡΩΤΟΤΥΠΗ ΣΥΜΦΩΝΙΚΗ ΜΟΥΣΙΚΗ",
+          tr_title: "Επίσημη Παρουσίαση Βίντεο του Open Portal: Artificial Intelligence (Έκδοση 14.0)",
+          tr_note: "Η συμφωνική μουσική υποβάθρου παύει αυτόματα όσο παρακολουθείτε το βίντεο και επανέρχεται ομαλά μόλις ολοκληρωθεί.",
+          btn_repo: "Αποθετήριο GitHub",
+          pdf_kicker: "ΕΙΚΟΝΟΓΡΑΦΗΜΕΝΗ ΑΚΑΔΗΜΑΪΚΗ ΕΚΔΟΣΗ (PDF)",
+          pdf_title: "Εικονογραφημένη Παρουσίαση του Open Portal: Artificial Intelligence",
+          pdf_h: "From Patras to the Global Constellation of AI Knowledge",
+          pdf_p: "Εξερευνήστε την πλήρη εικονογραφημένη αγγλική παρουσίαση του Open Portal: Artificial Intelligence (Έκδοση 14.0), η οποία παρουσιάζει συνολικά το εκπαιδευτικό ντοκιμαντέρ 4K @ 60fps, τον Αστερισμό Γνώσης, τις ενεργές μαθηματικές οπτικοποιήσεις, τους διαδραστικούς 3D προσομοιωτές, το Models Manager Computer Vision MLOps, τα εργαστήρια Python 3.12+ και PyTorch, τη Ραδιοαστρονομία 1.42 GHz, την Κβαντική Υπολογιστική και το Αστρόφως 1980.",
+          pdf_btn_read: "Άνοιγμα Παρουσίασης PDF (EN)",
+          pdf_btn_gh: "Προβολή στο GitHub",
+          pdf_btn_el: "Ελληνική Έκδοση στο Portal (EL)",
+          gal_kicker: "ΣΤΙΓΜΙΟΤΥΠΑ ΥΨΗΛΗΣ ΑΝΑΛΥΣΗΣ ΜΕ ΕΝΕΡΓΗ ΣΥΜΦΩΝΙΚΗ ΜΟΥΣΙΚΗ (100%)",
+          gal_title: "Οπτική Παρουσίαση Ενοτήτων, Προσομοιωτών και Εργαστηρίων",
+          g1_t: "Ελληνική Αρχική Οθόνη (EL & EN)",
+          g1_d: "Πλήρες δίγλωσσο περιβάλλον με ενεργή συμφωνική μουσική 100%, ακαδημαϊκά εμβλήματα και δείκτες Zenodo και ORCID.",
+          g2_t: "Ενεργές Μαθηματικές Οπτικοποιήσεις (4K @ 60fps)",
+          g2_d: "Τεχνητός Νευρώνας, Backpropagation, 3D Loss Landscapes, 3D XOR Space Folding, CNNs, LSTMs και Self-Attention.",
+          g3_t: "Διαδραστικοί 3D Επιστημονικοί Προσομοιωτές",
+          g3_d: "Εξερεύνηση Optimizers, Decision Planes, 3D XOR Space Folding, Latent Diffusion και 3D Bloch Sphere.",
+          g4_t: "Models Manager: Εργαστήριο Computer Vision MLOps",
+          g4_d: "Grad-CAM Explainability, Confusion Matrix, IoU, Non-Maximum Suppression (NMS), SHA-256 Hashing και INT8 Quantization.",
+          g5_t: "Δίγλωσσες Εικονογραφημένες Εκδόσεις (EL & EN)",
+          g5_d: "Εικονογραφημένες ακαδημαϊκές μονογραφίες, παρουσιάσεις και πανεπιστημιακές διαφάνειες σε ήρεμο αναγνώστη μελέτης.",
+          g6_t: "Εργαστήρια Python 3.12+ και PyTorch",
+          g6_d: "Δομημένα δίγλωσσα πειράματα σε Βαθιά Μάθηση, MLOps, Ραδιοαστρονομία 1.42 GHz και Κβαντική Υπολογιστική.",
+          pil_kicker: "ΔΙΓΛΩΣΣΟ ΑΚΑΔΗΜΑΪΚΟ ΟΙΚΟΣΥΣΤΗΜΑ (EL & EN)",
+          pil_title: "Επιστημονική και Εκπαιδευτική Αρχιτεκτονική (Έκδοση 14.0)",
+          p1_t: "Ντοκιμαντέρ 4K @ 60fps",
+          p1_d: "Εκπαιδευτικό ντοκιμαντέρ και καθοδηγούμενη παρουσίαση με ευρετηριασμένα επιστημονικά κεφάλαια και επαληθευμένους πολυγλωσσικούς υπότιτλους.",
+          p2_t: "Ακαδημία Πρώτων Βημάτων",
+          p2_d: "Ομαλή εισαγωγή χωρίς προαπαιτούμενα («Από το Μηδέν στο Φως»), με ενεργό εκπαιδευτή νευρώνα, οπτικές μαθηματικές γέφυρες και Python Pre-Labs.",
+          p3_t: "Ενεργά Μαθηματικά & 3D Προσομοιωτές",
+          p3_d: "Backpropagation, Gradient Descent, Loss Landscapes, 3D XOR Space Folding, Multi-Head Self-Attention, RoPE, LoRA, RAG, Latent Diffusion και 3D Bloch Sphere.",
+          p4_t: "Models Manager MLOps",
+          p4_d: "Ολοκληρωμένος κύκλος Υπολογιστικής Όρασης με Grad-CAM Explainability, Confusion Matrix, IoU, NMS, SHA-256 Hashing, Data Leakage και INT8 Quantization.",
+          p5_t: "Python 3.12+, PyTorch, Αστρονομία & Κβαντική Υπολογιστική",
+          p5_d: "Εκτελέσιμα εργαστήρια Βαθιάς Μάθησης, Ραδιοαστρονομίας 1.42 GHz (De-Dispersion, ABACAD Cadence), Surface Code QEC, H5Web και IEEE Code Ocean v2.",
+          p6_t: "Μονογραφίες & Αστρόφως 1980",
+          p6_d: "Εικονογραφημένες δίγλωσσες μονογραφίες (EL & EN), πανεπιστημιακές διαφάνειες, στούντιο πρωτογενούς βιβλιογραφίας και το Αστρόφως 1980 με μουσική 76 BPM.",
+          acc_kicker: "ΟΔΗΓΟΣ ΕΓΚΑΤΑΣΤΑΣΗΣ, ΝΤΟΚΙΜΑΝΤΕΡ 4K ΚΑΙ ΑΡΧΕΙΑΚΟΙ ΔΕΙΚΤΕΣ",
+          acc_title: "Εγκατάσταση στα Windows 10 & 11, Ντοκιμαντέρ και Επίσημοι Σύνδεσμοι",
+          yt1_t: "Πλήρες Εκπαιδευτικό Ντοκιμαντέρ 4K @ 60fps (YouTube)",
+          yt1_d: "Πολυγλωσσικοί υπότιτλοι (EL, EN, DE, ES, FR, IT, TR, RU, HI, ZH) και ευρετηριασμένα επιστημονικά κεφάλαια.",
+          yt2_t: "Πλήρης Καθοδηγούμενη Παρουσίαση 4K @ 60fps (YouTube)",
+          yt2_d: "Περιήγηση σε όλες τις ενότητες, τους προσομοιωτές, τα εργαστήρια Python και το Models Manager.",
+          ins_h: "Βήματα Εγκατάστασης στα Windows 10 & 11",
+          ins_1: "Κατεβάστε το OpenPortalAI_14.0.0.0_x64_Setup.exe (159,58 MB) από το κουμπί Λήψης στην κορυφή ή από το Release v14.0.",
+          ins_2: "Προαιρετικά επαληθεύστε την ακεραιότητα με το SHA256SUMS.txt στο PowerShell (αναμενόμενο SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68).",
+          ins_3: "Εκτελέστε τον οδηγό εγκατάστασης (εγκαθίσταται καθαρά στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με καθαρή απεγκατάσταση από τις Ρυθμίσεις Windows).",
+          ins_4: "Μέχρι να ολοκληρωθεί η ενημέρωση φήμης SmartScreen για το URL του GitHub, αν εμφανιστεί προειδοποίηση κατά την πρώτη εκτέλεση, επιλέξτε Περισσότερες πληροφορίες και έπειτα Εκτέλεση ούτως ή άλλως.",
+          ref_fac: "Πανεπιστημιακό Προφίλ",
+          ref_priv: "Πολιτική Απορρήτου (EL & EN)",
+          ft_pre: "Δημιουργία & Επιμέλεια:",
+          ft_author: "Ευάγγελος Β. Πεφάνης",
+          ft_role: "Ειδικό Τεχνικό Εργαστηριακό Προσωπικό",
+          ft_line2: "Τμήμα Ηλεκτρολόγων Μηχανικών και Μηχανικών Υπολογιστών, Πανεπιστήμιο Πελοποννήσου, Πάτρα",
+          ft_dl_link: "Λήψη Windows Setup (v14.0)",
+          ft_priv: "Μηδενική συλλογή προσωπικών δεδομένων, χωρίς εγγραφή λογαριασμού, χωρίς διαφημίσεις, ελεύθερη εκπαιδευτική χρήση.",
+          ft_copy: "© 2026 Ευάγγελος Β. Πεφάνης, Όλα τα δικαιώματα εξασφαλισμένα",
+          lb_close: "Κλείσιμο"
+        },
+        en: {
+          brand_sub: "Version 14.0, Windows 10 & 11",
+          nav_setup: "Download Setup",
+          nav_trailer: "Trailer",
+          nav_pdf: "Presentation PDF",
+          nav_gallery: "Gallery",
+          nav_pillars: "Architecture",
+          nav_access: "Install & Links",
+          music_label: "Symphonic Score (76 BPM)",
+          ms_kicker: "OFFICIAL MICROSOFT SECURITY INTELLIGENCE VERIFICATION (WINDOWS 10 & 11)",
+          ms_sub: "Verified clean by Microsoft Defender Antivirus (Windows 11) and Microsoft Defender SmartScreen, free bilingual desktop edition (EL & EN).",
+          wdsi_av: "Defender Antivirus Report (Win 11)",
+          wdsi_ss: "Defender SmartScreen Report",
+          dl_kicker: "DIRECT WINDOWS 10 & 11 DESKTOP INSTALLER (VERSION 14.0)",
+          dl_sub: "Free bilingual desktop edition (EL & EN), 159.58 MB, clean user-profile installation without administrator privileges and original 76 BPM symphonic music.",
+          btn_copy_sha: "Copy SHA-256",
+          copied_sha: "Copied",
+          cta_main: "DOWNLOAD SETUP",
+          cta_sub: "Windows 10 & 11 (159.58 MB)",
+          btn_release: "Release v14.0 Page",
+          btn_portal: "Open Web Portal (EN)",
+          tr_kicker: "OFFICIAL SHOWCASE TRAILER, ORIGINAL SYMPHONIC SCORE",
+          tr_title: "Official Video Presentation of Open Portal: Artificial Intelligence (Version 14.0)",
+          tr_note: "Background symphonic music automatically pauses while the video plays and resumes smoothly once finished.",
+          btn_repo: "GitHub Repository",
+          pdf_kicker: "OPEN ILLUSTRATED ACADEMIC EDITION (PDF)",
+          pdf_title: "Featured Illustrated Presentation of Open Portal: Artificial Intelligence",
+          pdf_h: "From Patras to the Global Constellation of AI Knowledge",
+          pdf_p: "Explore the complete illustrated English overview presentation of Open Portal: Artificial Intelligence (Version 14.0), uniting the 4K @ 60fps educational documentary, Knowledge Constellation, Active Mathematical Visualizations, Interactive 3D Simulators, Models Manager Computer Vision MLOps Studio, Python 3.12+ and PyTorch laboratories, 1.42 GHz Radio Astronomy, Quantum Computing, and the Starlight 1980 sanctuary.",
+          pdf_btn_read: "Open Presentation PDF (EN)",
+          pdf_btn_gh: "View on GitHub",
+          pdf_btn_el: "Greek Edition in Portal (EL)",
+          gal_kicker: "HIGH-RESOLUTION CAPTURES WITH ACTIVE SYMPHONIC MUSIC (100%)",
+          gal_title: "Visual Showcase Gallery Across Modules, Simulators and Laboratories",
+          g1_t: "Greek Edition Hero (EL & EN)",
+          g1_d: "Complete bilingual learning environment with 100% active symphonic music, academic crests, and Zenodo and ORCID links.",
+          g2_t: "Active Mathematical Visualizations (4K @ 60fps)",
+          g2_d: "Artificial Neuron, Backpropagation, 3D Loss Landscapes, 3D XOR Space Folding, CNNs, LSTMs, and Self-Attention.",
+          g3_t: "Interactive 3D Scientific Simulators",
+          g3_d: "Hands-on exploration of Optimizers, Decision Planes, 3D XOR Space Folding, Latent Diffusion, and 3D Bloch Sphere.",
+          g4_t: "Models Manager: Computer Vision MLOps Studio",
+          g4_d: "Grad-CAM Explainability, Confusion Matrix, IoU, Non-Maximum Suppression (NMS), SHA-256 Hashing, and INT8 Quantization.",
+          g5_t: "Illustrated Bilingual Publications (EL & EN)",
+          g5_d: "Illustrated academic monographs, overview presentations, and university lecture decks in a calm reading view.",
+          g6_t: "Python 3.12+ and PyTorch Laboratories",
+          g6_d: "Structured bilingual experiments spanning Deep Learning, MLOps, 1.42 GHz Radio Astronomy, and Quantum Computing.",
+          pil_kicker: "BILINGUAL ACADEMIC ECOSYSTEM (EL & EN)",
+          pil_title: "Scientific and Educational Architecture (Version 14.0)",
+          p1_t: "4K @ 60fps Documentary",
+          p1_d: "Feature academic documentary and guided presentation with indexed scientific chapters and verified multilingual subtitles.",
+          p2_t: "AI First-Steps Academy",
+          p2_d: "Zero-prerequisite onboarding (From Zero to Light) uniting an active Mini-Neuron trainer, visual intuition bridges, and Python Pre-Labs.",
+          p3_t: "Active Math & 3D Simulators",
+          p3_d: "Backpropagation, Gradient Descent, Loss Landscapes, 3D XOR Space Folding, Multi-Head Self-Attention, RoPE, LoRA, RAG, Latent Diffusion, and 3D Bloch Sphere.",
+          p4_t: "Models Manager MLOps",
+          p4_d: "Complete Computer Vision lifecycle featuring Grad-CAM Explainability, Confusion Matrix, IoU, NMS, SHA-256 Hashing, Data Leakage auditing, and INT8 Quantization.",
+          p5_t: "Python 3.12+, PyTorch, Astronomy & Quantum Computing",
+          p5_d: "Executable Deep Learning laboratories, 1.42 GHz Radio Astronomy (De-Dispersion, ABACAD Cadence), Surface Code QEC, H5Web, and IEEE Code Ocean v2.",
+          p6_t: "Monographs & Starlight 1980",
+          p6_d: "Illustrated EL & EN academic monographs, university slide decks, Primary Literature Studio, and Starlight 1980 with original 76 BPM symphonic music.",
+          acc_kicker: "WINDOWS INSTALLATION GUIDE, 4K DOCUMENTARY AND ARCHIVAL IDENTIFIERS",
+          acc_title: "Installation on Windows 10 & 11, Documentaries and Official Links",
+          yt1_t: "Full 4K @ 60fps Educational Documentary (YouTube)",
+          yt1_d: "Verified multilingual subtitles (EL, EN, DE, ES, FR, IT, TR, RU, HI, ZH) and indexed scientific chapters.",
+          yt2_t: "4K @ 60fps Guided Portal Presentation (YouTube)",
+          yt2_d: "Complete guided tour across modules, interactive simulators, Python laboratories, and Models Manager.",
+          ins_h: "Installation Steps on Windows 10 & 11",
+          ins_1: "Download OpenPortalAI_14.0.0.0_x64_Setup.exe (159.58 MB) from the Download button above or Release v14.0.",
+          ins_2: "Optionally verify integrity against SHA256SUMS.txt in PowerShell (expected SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68).",
+          ins_3: "Run the Windows Setup installer (installs cleanly in your user profile without administrator privileges, with clean removal from Windows Settings).",
+          ins_4: "While Windows SmartScreen updates URL reputation for the new GitHub download link, if prompted on first launch select More info and then Run anyway.",
+          ref_fac: "University Faculty Profile",
+          ref_priv: "Privacy Policy (EL & EN)",
+          ft_pre: "Creation & Curation:",
+          ft_author: "Evangelos V. Pefanis",
+          ft_role: "Laboratory Teaching Staff",
+          ft_line2: "Department of Electrical and Computer Engineering, University of the Peloponnese, Patras, Greece",
+          ft_dl_link: "Download Windows Setup (v14.0)",
+          ft_priv: "Zero personal data collected, no account registration, no advertising, free educational viewing.",
+          ft_copy: "© 2026 Evangelos V. Pefanis, All Rights Reserved",
+          lb_close: "Close"
+        }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const savedLang = (function () { try { return localStorage.getItem("uop_ghp_lang"); } catch (e) { return null; } })();
+      let activeLang = params.get("lang") === "en" ? "en" : (params.get("lang") === "el" ? "el" : (savedLang || (navigator.language && navigator.language.toLowerCase().startsWith("el") ? "el" : "el")));
+
+      function applyLang(lang) {
+        activeLang = lang === "en" ? "en" : "el";
+        document.documentElement.lang = activeLang;
+        try { localStorage.setItem("uop_ghp_lang", activeLang); } catch (e) {}
+        const dict = I18N[activeLang];
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          const k = el.getAttribute("data-i18n");
+          if (dict[k]) el.textContent = dict[k];
+        });
+        document.getElementById("btnEL").classList.toggle("active", activeLang === "el");
+        document.getElementById("btnEN").classList.toggle("active", activeLang === "en");
+        const crestSrc = activeLang === "el" ? "./assets/uop-ece-badge-site-el.png" : "./assets/uop-ece-badge-site.png";
+        document.getElementById("deptCrestImg").src = crestSrc;
+        document.getElementById("footerDeptImg").src = crestSrc;
+        document.getElementById("btnWebPortal").href = activeLang === "el" ? "https://artificial-intelligence-uop.pages.dev/?lang=el" : "https://artificial-intelligence-uop.pages.dev/";
+      }
+
+      document.getElementById("btnEL").addEventListener("click", function () { applyLang("el"); });
+      document.getElementById("btnEN").addEventListener("click", function () { applyLang("en"); });
+      applyLang(activeLang);
+
+      /* Copy SHA-256 button */
+      const shaVal = "0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68";
+      const btnCopySha = document.getElementById("btnCopySha");
+      btnCopySha.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(shaVal).catch(function () {});
+        }
+        btnCopySha.textContent = I18N[activeLang].copied_sha;
+        setTimeout(function () { btnCopySha.textContent = I18N[activeLang].btn_copy_sha; }, 1800);
+      });
+
+      /* Complete 6-Movement Original Symphonic Music Player (76 BPM, 100% default) */
+      const tracks = [
+        "./assets/symphonic-mov-1.mp3",
+        "./assets/symphonic-mov-2.mp3",
+        "./assets/symphonic-mov-3.mp3",
+        "./assets/symphonic-mov-4.mp3",
+        "./assets/symphonic-mov-5.mp3",
+        "./assets/symphonic-mov-6.mp3"
+      ];
+      let trackIdx = 0;
+      let userPaused = false;
+      let pausedForVideo = false;
+      const audio = new Audio();
+      audio.preload = "auto";
+      audio.volume = 1.0;
+      audio.src = tracks[trackIdx];
+
+      const sbToggle = document.getElementById("sbToggle");
+      const icoPlay = document.getElementById("icoPlay");
+      const icoPause = document.getElementById("icoPause");
+      const sbVol = document.getElementById("sbVol");
+
+      function syncMusicUI(playing) {
+        document.body.classList.toggle("music-playing", playing);
+        icoPlay.style.display = playing ? "none" : "block";
+        icoPause.style.display = playing ? "block" : "none";
+      }
+
+      function playMusic() {
+        const p = audio.play();
+        if (p && typeof p.then === "function") {
+          p.then(function () { syncMusicUI(true); }).catch(function () { syncMusicUI(false); });
+        }
+      }
+
+      audio.addEventListener("ended", function () {
+        trackIdx = (trackIdx + 1) % tracks.length;
+        audio.src = tracks[trackIdx];
+        if (!userPaused && !pausedForVideo) playMusic();
+      });
+
+      audio.addEventListener("pause", function () { syncMusicUI(false); });
+      audio.addEventListener("play", function () { syncMusicUI(true); });
+
+      sbToggle.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        if (audio.paused) {
+          userPaused = false;
+          pausedForVideo = false;
+          if (!showcaseVideo.paused) showcaseVideo.pause();
+          playMusic();
+        } else {
+          userPaused = true;
+          audio.pause();
+        }
+      });
+
+      sbVol.addEventListener("input", function () {
+        audio.volume = Math.max(0, Math.min(1, Number(sbVol.value) / 100));
+      }, { passive: true });
+
+      /* Smart Autoplay + Seamless First-Interaction Unlock */
+      playMusic();
+      function unlockOnGesture(ev) {
+        if (userPaused || pausedForVideo || !audio.paused) {
+          cleanupUnlock();
+          return;
+        }
+        if (ev.target && ev.target.closest && ev.target.closest("#showcaseVideo, #sbToggle")) {
+          cleanupUnlock();
+          return;
+        }
+        playMusic();
+        cleanupUnlock();
+      }
+      function cleanupUnlock() {
+        window.removeEventListener("pointerdown", unlockOnGesture);
+        window.removeEventListener("keydown", unlockOnGesture);
+      }
+      window.addEventListener("pointerdown", unlockOnGesture, { passive: true });
+      window.addEventListener("keydown", unlockOnGesture, { passive: true });
+
+      /* Automatic Ducking ONLY while Video Plays with Audio */
+      const showcaseVideo = document.getElementById("showcaseVideo");
+      function syncVideoAudioDucking() {
+        const videoHasSound = !showcaseVideo.paused && !showcaseVideo.ended && !showcaseVideo.muted && showcaseVideo.volume > 0;
+        if (videoHasSound) {
+          if (!audio.paused) {
+            pausedForVideo = true;
+            audio.pause();
+          }
+        } else if (pausedForVideo && !userPaused) {
+          pausedForVideo = false;
+          playMusic();
+        }
+      }
+      showcaseVideo.addEventListener("play", syncVideoAudioDucking);
+      showcaseVideo.addEventListener("pause", syncVideoAudioDucking);
+      showcaseVideo.addEventListener("ended", syncVideoAudioDucking);
+      showcaseVideo.addEventListener("volumechange", syncVideoAudioDucking);
+
+      /* Transparent Un-Dimmed Screenshot Lightbox (Close button or Escape only) */
+      const lb = document.getElementById("shotLightbox");
+      const lbImg = document.getElementById("lbImg");
+      const lbTitle = document.getElementById("lbTitle");
+      const lbClose = document.getElementById("lbClose");
+
+      document.querySelectorAll(".shot-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          lbImg.src = btn.getAttribute("data-shot");
+          lbTitle.textContent = btn.getAttribute(activeLang === "el" ? "data-title-el" : "data-title-en") || "";
+          lbImg.alt = lbTitle.textContent;
+          lb.classList.add("open");
+          lbClose.focus();
+        });
+      });
+
+      function closeLightbox() {
+        lb.classList.remove("open");
+        lbImg.src = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+      }
+      lbClose.addEventListener("click", closeLightbox);
+      window.addEventListener("keydown", function (ev) {
+        if (ev.key === "Escape" && lb.classList.contains("open")) closeLightbox();
+      });
+
+      const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      /* Live Rio-Antirrio Bridge Horizon Canvas (4 Pylons, Lighthouse Beacon, Water Shimmer & Floating Motes) */
+      (function initBridgeFooterCanvas() {
+        const fc = document.getElementById("footerCanvas");
+        const fEl = document.getElementById("footer");
+        if (!fc || !fEl) return;
+        const fctx = fc.getContext("2d");
+        const pylons = [
+          { u: 0.1563, v: 0.5868, wv: 0.7405, depth: 0.165, c: "0,229,255", alt: "255,212,108", p: 1.0 },
+          { u: 0.2856, v: 0.6298, wv: 0.7392, depth: 0.125, c: "72,218,255", alt: "255,204,96", p: 0.72 },
+          { u: 0.3516, v: 0.6624, wv: 0.7386, depth: 0.088, c: "126,228,255", alt: "255,218,126", p: 0.52 },
+          { u: 0.3934, v: 0.6876, wv: 0.7380, depth: 0.056, c: "164,238,255", alt: "255,224,142", p: 0.35 }
+        ];
+        const lighthouse = { u: 0.7281, v: 0.6707, wv: 0.7388, depth: 0.145 };
+        const motes = Array.from({ length: 28 }, function (_, i) {
+          return {
+            u: 0.04 + ((i * 0.3717) % 0.92),
+            v: 0.44 + ((i * 0.1931) % 0.38),
+            vy: 0.005 + (i % 5) * 0.0018,
+            ph: i * 1.37,
+            r: 1.0 + (i % 4) * 0.5,
+            gold: i % 3 === 0
+          };
+        });
+        let fw = 1, fh = 1, fRaf = 0, visible = true;
+
+        function fitFooter() {
+          const rect = fEl.getBoundingClientRect();
+          if (rect.width < 40 || rect.height < 40) return;
+          fw = Math.max(1, rect.width);
+          fh = Math.max(1, rect.height);
+          const dpr = Math.min(window.devicePixelRatio || 1, 1.75);
+          fc.width = Math.round(fw * dpr);
+          fc.height = Math.round(fh * dpr);
+          fctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function mapHorizonY(v) {
+          /* Matches cover alignment anchored near bottom (92%) of 16:9 bridge artwork */
+          const imgRatio = 16 / 9;
+          const boxRatio = fw / fh;
+          let drawH = fh, offY = 0;
+          if (boxRatio > imgRatio) {
+            drawH = fw / imgRatio;
+            offY = -(drawH - fh) * 0.92;
+          }
+          return offY + v * drawH;
+        }
+
+        function mapHorizonX(u) {
+          const imgRatio = 16 / 9;
+          const boxRatio = fw / fh;
+          let drawW = fw, offX = 0;
+          if (boxRatio < imgRatio) {
+            drawW = fh * imgRatio;
+            offX = -(drawW - fw) * 0.5;
+          }
+          return offX + u * drawW;
+        }
+
+        function renderFooter(ts) {
+          const t = ts * 0.001;
+          const boost = document.body.classList.contains("music-playing") ? 1.25 : 1.0;
+          fctx.clearRect(0, 0, fw, fh);
+
+          /* 4 Rio-Antirrio Bridge Pylon Crown Glows & Water Reflections */
+          for (let i = 0; i < pylons.length; i++) {
+            const p = pylons[i];
+            const px = mapHorizonX(p.u);
+            const py = mapHorizonY(p.v);
+            const wy = mapHorizonY(p.wv);
+            const pulse = 0.62 + 0.38 * Math.sin(t * 2.1 + i * 1.15);
+            const col = i % 2 === 0 ? p.c : p.alt;
+
+            const crown = fctx.createRadialGradient(px, py, 0, px, py, 26 * p.p * boost);
+            crown.addColorStop(0, "rgba(" + col + "," + (0.65 * pulse).toFixed(3) + ")");
+            crown.addColorStop(1, "rgba(" + col + ",0)");
+            fctx.fillStyle = crown;
+            fctx.beginPath();
+            fctx.arc(px, py, 26 * p.p * boost, 0, Math.PI * 2);
+            fctx.fill();
+
+            /* Shimmering Water Reflection Column */
+            const refH = fh * p.depth;
+            for (let s = 0; s < 10; s++) {
+              const frac = s / 10;
+              const ry = wy + frac * refH;
+              const sway = Math.sin(t * 3.1 + s * 0.8 + i) * (2.5 + frac * 5.5);
+              const rw = (11 + frac * 14) * p.p;
+              fctx.fillStyle = "rgba(" + col + "," + ((1 - frac) * 0.28 * pulse * boost).toFixed(3) + ")";
+              fctx.fillRect(px + sway - rw * 0.5, ry, rw, 1.8);
+            }
+          }
+
+          /* Lighthouse Golden Rotating Beacon & Sea Shimmer */
+          const lx = mapHorizonX(lighthouse.u);
+          const ly = mapHorizonY(lighthouse.v);
+          const lwy = mapHorizonY(lighthouse.wv);
+          const lPulse = 0.72 + 0.28 * Math.sin(t * 2.4);
+          const sweep = Math.sin(t * 0.9) * 0.35;
+
+          const halo = fctx.createRadialGradient(lx, ly, 0, lx, ly, 44 * boost);
+          halo.addColorStop(0, "rgba(255,238,168," + (0.85 * lPulse).toFixed(3) + ")");
+          halo.addColorStop(0.35, "rgba(255,204,82," + (0.36 * lPulse).toFixed(3) + ")");
+          halo.addColorStop(1, "rgba(255,204,82,0)");
+          fctx.fillStyle = halo;
+          fctx.beginPath();
+          fctx.arc(lx, ly, 44 * boost, 0, Math.PI * 2);
+          fctx.fill();
+
+          fctx.save();
+          fctx.translate(lx, ly);
+          fctx.rotate(sweep);
+          const beam = fctx.createLinearGradient(0, 0, -140, 0);
+          beam.addColorStop(0, "rgba(255,226,130," + (0.28 * lPulse).toFixed(3) + ")");
+          beam.addColorStop(1, "rgba(255,226,130,0)");
+          fctx.fillStyle = beam;
+          fctx.beginPath();
+          fctx.moveTo(0, 0);
+          fctx.lineTo(-140, -14);
+          fctx.lineTo(-140, 14);
+          fctx.closePath();
+          fctx.fill();
+          fctx.restore();
+
+          for (let s = 0; s < 12; s++) {
+            const frac = s / 12;
+            const ry = lwy + frac * (fh * lighthouse.depth);
+            const sway = Math.sin(t * 2.8 + s * 0.9) * (2 + frac * 5);
+            const rw = 8 + frac * 14;
+            fctx.fillStyle = "rgba(255,214,102," + ((1 - frac) * 0.32 * lPulse).toFixed(3) + ")";
+            fctx.fillRect(lx + sway - rw * 0.5, ry, rw, 1.8);
+          }
+
+          /* Floating Golden & Cyan Starlight Motes above the Gulf */
+          for (let i = 0; i < motes.length; i++) {
+            const m = motes[i];
+            const mu = (m.u + Math.sin(t * 0.4 + m.ph) * 0.008 + 1) % 1;
+            const mv = 0.12 + ((m.v - (reduceMotion ? 0 : t * m.vy) + 10) % 0.64);
+            const tw = 0.45 + 0.55 * Math.sin(t * 2.2 + m.ph);
+            fctx.globalAlpha = 0.62 * tw;
+            fctx.fillStyle = m.gold ? "#ffd878" : "#7cf2ff";
+            fctx.beginPath();
+            fctx.arc(mu * fw, mv * fh, m.r, 0, Math.PI * 2);
+            fctx.fill();
+          }
+          fctx.globalAlpha = 1;
+
+          if (!reduceMotion && visible && !document.hidden) {
+            fRaf = requestAnimationFrame(renderFooter);
+          }
+        }
+
+        fitFooter();
+        if (reduceMotion) {
+          renderFooter(0);
+        } else {
+          fRaf = requestAnimationFrame(renderFooter);
+        }
+
+        window.addEventListener("resize", fitFooter, { passive: true });
+        if ("IntersectionObserver" in window) {
+          new IntersectionObserver(function (entries) {
+            visible = entries.some(function (en) { return en.isIntersecting; });
+            if (visible && !reduceMotion && !document.hidden && !fRaf) {
+              fRaf = requestAnimationFrame(renderFooter);
+            } else if (!visible && fRaf) {
+              cancelAnimationFrame(fRaf);
+              fRaf = 0;
+            }
+          }, { rootMargin: "200px 0px" }).observe(fEl);
+        }
+        document.addEventListener("visibilitychange", function () {
+          if (document.hidden && fRaf) {
+            cancelAnimationFrame(fRaf);
+            fRaf = 0;
+          } else if (!document.hidden && visible && !reduceMotion && !fRaf) {
+            fRaf = requestAnimationFrame(renderFooter);
+          }
+        });
+      })();
+
+      /* Smooth 60fps Cosmic Starfield & Constellation Canvas */
+      const canvas = document.getElementById("cosmosCanvas");
+      const ctx = canvas.getContext("2d");
+      let stars = [];
+      let cw = 0, ch = 0, rafId = 0;
+
+      function resizeCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        cw = window.innerWidth;
+        ch = window.innerHeight;
+        canvas.width = Math.floor(cw * dpr);
+        canvas.height = Math.floor(ch * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const count = Math.min(110, Math.max(48, Math.floor((cw * ch) / 18000)));
+        stars = Array.from({ length: count }, function () {
+          const palette = ["#aef8ff", "#ffd87a", "#bfa0ff", "#46f4b8", "#ffffff"];
+          return {
+            x: Math.random() * cw,
+            y: Math.random() * ch,
+            r: 0.7 + Math.random() * 1.5,
+            vx: (Math.random() - 0.5) * 0.16,
+            vy: (Math.random() - 0.5) * 0.14,
+            a: 0.32 + Math.random() * 0.55,
+            ph: Math.random() * Math.PI * 2,
+            c: palette[Math.floor(Math.random() * palette.length)]
+          };
+        });
+      }
+
+      function drawCosmos(t) {
+        ctx.clearRect(0, 0, cw, ch);
+        const playingBoost = document.body.classList.contains("music-playing") ? 1.25 : 1.0;
+        for (let i = 0; i < stars.length; i++) {
+          const s = stars[i];
+          if (!reduceMotion) {
+            s.x = (s.x + s.vx * playingBoost + cw) % cw;
+            s.y = (s.y + s.vy * playingBoost + ch) % ch;
+          }
+          const tw = 0.65 + 0.35 * Math.sin(t * 0.0018 + s.ph);
+          ctx.globalAlpha = s.a * tw;
+          ctx.fillStyle = s.c;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fill();
+
+          for (let j = i + 1; j < stars.length; j++) {
+            const s2 = stars[j];
+            const dx = s.x - s2.x;
+            const dy = s.y - s2.y;
+            const d2 = dx * dx + dy * dy;
+            if (d2 < 14500) {
+              ctx.globalAlpha = (1 - d2 / 14500) * 0.11 * playingBoost;
+              ctx.strokeStyle = "#5ad8ff";
+              ctx.lineWidth = 0.7;
+              ctx.beginPath();
+              ctx.moveTo(s.x, s.y);
+              ctx.lineTo(s2.x, s2.y);
+              ctx.stroke();
+            }
+          }
+        }
+        ctx.globalAlpha = 1;
+        if (!reduceMotion && !document.hidden) {
+          rafId = requestAnimationFrame(drawCosmos);
+        }
+      }
+
+      resizeCanvas();
+      if (reduceMotion) {
+        drawCosmos(0);
+      } else {
+        rafId = requestAnimationFrame(drawCosmos);
+      }
+
+      window.addEventListener("resize", resizeCanvas, { passive: true });
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden && rafId) {
+          cancelAnimationFrame(rafId);
+          rafId = 0;
+        } else if (!document.hidden && !reduceMotion && !rafId) {
+          rafId = requestAnimationFrame(drawCosmos);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
