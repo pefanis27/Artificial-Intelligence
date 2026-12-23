@@ -1,43 +1,37 @@
 <div align="center">
-  <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0">
-    <img src="./assets/download-windows-setup-cta.svg" alt="Direct Windows Installer (v14.0): Download OpenPortalAI_14.0.0.0_x64_Setup.exe with verified integrity SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68" width="100%" />
-  </a>
-  <br />
   <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f">
     <img src="./assets/microsoft-verification-panel.png" alt="Microsoft Security Intelligence Verified: No Malware Detected for Open Portal: Artificial Intelligence v14.0" width="100%" />
   </a>
+  <br />
+  <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0">
+    <img src="./assets/download-windows-setup-cta.svg" alt="Direct Windows Installer (v14.0): Download OpenPortalAI_14.0.0.0_x64_Setup.exe with verified integrity SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68" width="100%" />
+  </a>
   <p>
-    <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_(EN)-Launch_Now-0284C7?style=flat-square" alt="Open Portal EN" /></a>
-    <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Open_Portal_(EL)-Ελληνικά-0F766E?style=flat-square" alt="Open Portal EL" /></a>
-    <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/download/v14.0/OpenPortalAI_14.0.0.0_x64_Setup.exe"><img src="https://img.shields.io/badge/Direct_.exe_Download-159.58_MB-10B981?style=flat-square&logo=windows&logoColor=white" alt="Direct Windows Setup Download" /></a>
-    <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-20_Pages_(EN)-8B5CF6?style=flat-square" alt="Illustrated Presentation PDF" /></a>
-    <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Space-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face Space" /></a>
+    <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_(EN)-Launch_Now-00b4d8?style=flat-square&labelColor=061534" alt="Open Portal EN" /></a>
+    <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Open_Portal_(EL)-Ελληνικά-10b981?style=flat-square&labelColor=061534" alt="Open Portal EL" /></a>
+    <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/download/v14.0/OpenPortalAI_14.0.0.0_x64_Setup.exe"><img src="https://img.shields.io/badge/Windows_Setup-Direct_.exe_Download-0078d4?style=flat-square&labelColor=061534&logo=windows&logoColor=38d9ff" alt="Direct Windows Setup Download" /></a>
+    <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-English_Edition-8b5cf6?style=flat-square&labelColor=061534" alt="Illustrated Presentation PDF" /></a>
+    <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Space-f59e0b?style=flat-square&labelColor=061534" alt="Hugging Face Space" /></a>
   </p>
 </div>
 
 https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 
 <div align="center">
-  <h2>Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum (v14.0)</h2>
   <p>
-    <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f"><img src="https://img.shields.io/badge/Microsoft_WDSI-Defender_Antivirus_(Clean)-10B981?style=flat-square" alt="Microsoft Defender Antivirus Verification Report" /></a>
-    <a href="https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5"><img src="https://img.shields.io/badge/Microsoft_WDSI-SmartScreen_(Clean)-0EA5E9?style=flat-square" alt="Microsoft Defender SmartScreen Verification Report" /></a>
-    <a href="https://doi.org/10.5281/zenodo.25328616"><img src="https://img.shields.io/badge/Zenodo_Archive-10.5281%2Fzenodo.25328616-1682D4?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo Archive DOI" /></a>
-    <a href="https://doi.org/10.5281/zenodo.25224330"><img src="https://img.shields.io/badge/Scientific_Preprint-10.5281%2Fzenodo.25224330-334155?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo Preprint DOI" /></a>
-    <a href="https://doi.org/10.24433/CO.5177558.v2"><img src="https://img.shields.io/badge/IEEE_Code_Ocean_v2-10.24433%2FCO.5177558.v2-1D4ED8?style=flat-square" alt="IEEE Code Ocean Capsule v2" /></a>
-    <a href="https://www.merlot.org/merlot/viewMaterial.htm?id=824241702"><img src="https://img.shields.io/badge/MERLOT_CSU-ID_824241702-92400E?style=flat-square" alt="MERLOT" /></a>
-    <a href="https://orcid.org/0009-0001-9983-0156"><img src="https://img.shields.io/badge/ORCID-0009%E2%80%900001%E2%80%909983%E2%80%900156-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
-    <a href="./LICENSE"><img src="https://img.shields.io/badge/License-All_Rights_Reserved-475569?style=flat-square" alt="All Rights Reserved" /></a>
+    <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f"><img src="https://img.shields.io/badge/Microsoft_WDSI-Defender_Antivirus_(Clean)-10b981?style=flat-square&labelColor=061534" alt="Microsoft Defender Antivirus Verification Report" /></a>
+    <a href="https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5"><img src="https://img.shields.io/badge/Microsoft_WDSI-SmartScreen_(Clean)-0ea5e9?style=flat-square&labelColor=061534" alt="Microsoft Defender SmartScreen Verification Report" /></a>
+    <a href="https://doi.org/10.5281/zenodo.25328616"><img src="https://img.shields.io/badge/Zenodo_Archive-10.5281%2Fzenodo.25328616-0284c7?style=flat-square&labelColor=061534" alt="Zenodo Archive DOI" /></a>
+    <a href="https://doi.org/10.5281/zenodo.25224330"><img src="https://img.shields.io/badge/Scientific_Preprint-10.5281%2Fzenodo.25224330-6366f1?style=flat-square&labelColor=061534" alt="Zenodo Preprint DOI" /></a>
+    <a href="https://doi.org/10.24433/CO.5177558.v2"><img src="https://img.shields.io/badge/Code_Ocean_v2-10.24433%2FCO.5177558.v2-1d4ed8?style=flat-square&labelColor=061534" alt="IEEE Code Ocean Capsule v2" /></a>
+    <a href="https://www.merlot.org/merlot/viewMaterial.htm?id=824241702"><img src="https://img.shields.io/badge/MERLOT_CSU-ID_824241702-d97706?style=flat-square&labelColor=061534" alt="MERLOT" /></a>
+    <a href="https://orcid.org/0009-0001-9983-0156"><img src="https://img.shields.io/badge/ORCID-0009%E2%80%900001%E2%80%909983%E2%80%900156-84cc16?style=flat-square&labelColor=061534" alt="ORCID" /></a>
   </p>
 </div>
 
-## Windows 10 & 11 Desktop Edition & Microsoft Security Verification
-
-* **Direct Windows Installer (`v14.0`):** Download [`OpenPortalAI_14.0.0.0_x64_Setup.exe`](https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0) with verified integrity `SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68`.
-* **Microsoft Defender Antivirus (Windows 11):** Verified **`No malware detected`** (`Cloud` and `Client 1.467.121.0`, Status `Completed`, Submission [`7ea9b5b7-0a75-4391-9166-179dd14b170f`](https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f)).
-* **Microsoft Defender SmartScreen:** Verified **`No malware detected`** (`Cloud` and `Client 1.467.121.0`, Status `Completed`, Submission [`1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5`](https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5)).
-
-## Featured Illustrated Presentation (PDF, 20 Pages, English Edition)
+<p align="center">
+  <img src="./assets/sec-presentation-pdf.svg" alt="Featured Illustrated Presentation (English Edition)" width="100%" />
+</p>
 
 <table>
   <tr>
@@ -48,29 +42,31 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
     </td>
     <td width="66%" align="left" valign="middle">
       <h3>From Patras to the Global Constellation of AI Knowledge</h3>
-      <p>Read the complete <strong>20-page illustrated English presentation</strong> of <strong>Open Portal: Artificial Intelligence (Version 14.0)</strong> directly on GitHub or download it for offline academic review. The edition presents the 4K documentary chapters, Knowledge Constellation, Active Mathematical Visualizations, Interactive Simulators, Models Manager Computer Vision MLOps Studio, Python 3.12+ laboratories, 1.42 GHz Radio Astronomy, Quantum Computing, and the Starlight 1980 symphonic sanctuary.</p>
+      <p>Read the complete <strong>illustrated English presentation</strong> of <strong>Open Portal: Artificial Intelligence (Version 14.0)</strong> directly on GitHub or download it for offline academic review. The edition presents the 4K documentary chapters, Knowledge Constellation, Active Mathematical Visualizations, Interactive Simulators, Models Manager Computer Vision MLOps Studio, Python 3.12+ laboratories, 1.42 GHz Radio Astronomy, Quantum Computing, and the Starlight 1980 symphonic sanctuary.</p>
       <p>
-        <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Read_Illustrated_PDF-20_Pages_(EN)-0EA5E9?style=for-the-badge" alt="Read Illustrated Presentation PDF" /></a>
-        <a href="https://raw.githubusercontent.com/pefanis27/Artificial-Intelligence/main/assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Download_PDF-Direct_File-10B981?style=for-the-badge" alt="Download Presentation PDF" /></a>
-        <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Greek_Edition-Open_in_Portal-0F766E?style=for-the-badge" alt="Read Greek Edition in Portal" /></a>
+        <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Read_Illustrated_PDF-Open_on_GitHub-00b4d8?style=for-the-badge&labelColor=061534" alt="Read Illustrated Presentation PDF" /></a>
+        <a href="https://raw.githubusercontent.com/pefanis27/Artificial-Intelligence/main/assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Download_PDF-Direct_File-10b981?style=for-the-badge&labelColor=061534" alt="Download Presentation PDF" /></a>
+        <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Greek_Edition-Open_in_Portal-f59e0b?style=for-the-badge&labelColor=061534" alt="Read Greek Edition in Portal" /></a>
       </p>
     </td>
   </tr>
 </table>
 
-## Visual Showcase Gallery (Active Symphonic Music, 1920x1080)
+<p align="center">
+  <img src="./assets/sec-visual-gallery.svg" alt="Visual Showcase Gallery Across Modules and Laboratories" width="100%" />
+</p>
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-hero-el.jpg" alt="Greek Edition Hero with Active Symphonic Music" width="100%" />
       <br /><strong>Greek Edition Hero (EL &amp; EN)</strong>
-      <br /><sub>Bilingual desktop and web experience with full active symphonic music and archival identifiers</sub>
+      <br /><sub>Bilingual desktop and web experience with active symphonic music and archival identifiers</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-live-math.jpg" alt="Active Mathematical Visualizations" width="100%" />
-      <br /><strong>Active Mathematical Visualizations (4K60)</strong>
-      <br /><sub>Artificial Neuron, 3D Loss Landscapes, 3D XOR Folding, CNNs, LSTMs, and Self-Attention</sub>
+      <br /><strong>Active Mathematical Visualizations (4K @ 60fps)</strong>
+      <br /><sub>Artificial Neuron, 3D Loss Landscapes, 3D XOR Space Folding, CNNs, LSTMs, and Self-Attention</sub>
     </td>
   </tr>
   <tr>
@@ -99,13 +95,17 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
   </tr>
 </table>
 
-## Overview
+<p align="center">
+  <img src="./assets/sec-scientific-pillars.svg" alt="Scientific and Educational Architecture (Version 14.0)" width="100%" />
+</p>
 
-**Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum** is a bilingual (`EL & EN`) open educational ecosystem created by **Evangelos V. Pefanis** (Laboratory Teaching Staff, Department of Electrical and Computer Engineering, University of the Peloponnese, Patras, Greece) and provided freely for **personal study and university classroom viewing** (**© 2026 Evangelos V. Pefanis, All Rights Reserved**) with zero registration barriers.
+<p align="center">
+  <img src="./assets/scientific-pillars-panel.png" alt="Six Core Pillars of Open Portal: Artificial Intelligence (Version 14.0)" width="100%" />
+</p>
 
-It bridges mathematical foundations, active visual experimentation, executable Python 3.12+ & PyTorch laboratories, Computer Vision MLOps, Radio Astronomy signal processing, and Quantum Computing for university teaching, self-paced learners, and scientific outreach.
-
-## 4K @ 60fps Video Presentations
+<p align="center">
+  <img src="./assets/sec-video-publications.svg" alt="Full 4K 60fps Documentary, Guided Presentation and Open Library" width="100%" />
+</p>
 
 <table>
   <tr>
@@ -121,17 +121,15 @@ It bridges mathematical foundations, active visual experimentation, executable P
         <img src="./assets/ai-presentation-video-cover.jpg" alt="4K60 Full Guided Portal Presentation" width="100%" />
       </a>
       <br /><strong><a href="https://www.youtube.com/watch?v=KknlPFrJkDM">4K @ 60fps Full Guided Portal Presentation</a></strong>
-      <br /><sub>Complete walkthrough across all modules, simulators, Python labs &amp; Models Manager</sub>
+      <br /><sub>Complete walkthrough across modules, simulators, Python labs &amp; Models Manager</sub>
     </td>
   </tr>
 </table>
 
-## Open Illustrated Publications (Read Online in Portal: EL & EN)
-
 <table>
   <thead>
     <tr>
-      <th align="left">Publication</th>
+      <th align="left">Open Illustrated Publication</th>
       <th align="left">English Edition</th>
       <th align="left">Greek Edition</th>
     </tr>
@@ -155,38 +153,21 @@ It bridges mathematical foundations, active visual experimentation, executable P
   </tbody>
 </table>
 
-## Core Pillars
+<p align="center">
+  <img src="./assets/sec-access-citation.svg" alt="Official Access, Microsoft Security Reports and Archival DOIs" width="100%" />
+</p>
 
-* **AI First-Steps Academy ("From Zero to Light"):** Zero-prerequisite onboarding with an active Mini-Neuron trainer, interactive visual mathematical bridges, `Python Pre-Labs`, everyday analogies glossary, and guided missions.
-* **4K @ 60fps Multilingual Documentary & Guided Presentation:** Full-length 4K 60fps educational documentary with verified multilingual subtitles (`EL, EN, DE, ES, FR, IT, TR, RU, HI, ZH`) and a narrated 4K guided presentation synchronized directly to interactive modules and laboratories.
-* **Interactive Mathematical Visualizations & Scientific Simulators:** Artificial Neuron, `Backpropagation` & `Adam` Optimizer Race, `3D XOR Space Folding`, 2D CNN Convolution, LSTM Memory & Forget Gate, Transformer `Self-Attention`, `Regularization` & Bias-Variance, ROC/PR-AUC, `GPU Roofline`, LLM `Tokenization` & `RoPE`, `4-Bit Quantization` VRAM, `LoRA / QLoRA` `Fine-Tuning` & `Alignment`, Semantic `RAG` & `MCP Agents`, `Reinforcement Learning`, `1.42 GHz` SETI Radio Astronomy `De-Dispersion` with acoustic synthesis & Fast Radio Burst triggering, `Latent Diffusion`, and `3D Bloch Sphere` / `Surface Code QEC` / Grover & `Bell Entanglement` simulators, unified by an interactive Knowledge Constellation.
-* **Models Manager (Computer Vision MLOps Studio):** Complete lifecycle environment featuring a 2D CNN trainer, `Grad-CAM` `Explainability`, error anatomy & `Confusion Matrix`, `IoU`/`NMS`/mAP explorer, `SHA-256 Hashing` `Data Leakage` auditing, `INT8` `Quantization`, tamper testing, and executable Python MLOps labs (`M1` to `M4`).
-* **Executable Python 3.12+ & PyTorch Laboratories:** Hands-on computational laboratories spanning Core Machine Learning & Deep Learning, PyTorch, Quantum Computing, and Models Manager MLOps, complemented by H5Web `.h5` model inspection and verified in the published [IEEE Code Ocean Compute Capsule v2](https://doi.org/10.24433/CO.5177558.v2).
-* **Open Academic Library & Primary Literature Studio:** Illustrated bilingual monographs (`EL & EN`), illustrated presentations, academic lecture decks, concise overview brochures, a structured university study roadmap, a curated Primary Literature & Verification Reading Studio (BibTeX, IEEE, APA 7), and the **Starlight 1980** poetic sanctuary with original `76 BPM` symphonic music.
-
-## Direct Access & Archival Identifiers
-
-* **Official Open Portal (English):** https://artificial-intelligence-uop.pages.dev/
-* **Official Open Portal (Greek):** https://artificial-intelligence-uop.pages.dev/?lang=el
-* **Windows 10 & 11 Desktop Installer (Release v14.0):** https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0
-* **Illustrated Presentation PDF (20 Pages, EN):** https://github.com/pefanis27/Artificial-Intelligence/blob/main/assets/Presentation_Portal_AI_EN.pdf
-* **Microsoft Defender Antivirus Verification (WDSI):** https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f
-* **Microsoft Defender SmartScreen Verification (WDSI):** https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5
-* **4K Full Educational Documentary:** https://www.youtube.com/watch?v=eQKDgg7daPw
-* **4K Guided Video Presentation:** https://www.youtube.com/watch?v=KknlPFrJkDM
-* **Zenodo Archival Package (CERN):** https://doi.org/10.5281/zenodo.25328616
+* **Direct Windows Installer (`v14.0`):** Download [`OpenPortalAI_14.0.0.0_x64_Setup.exe`](https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0) with verified integrity `SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68`.
+* **Microsoft Defender Antivirus Verification (WDSI, `No malware detected`):** https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f
+* **Microsoft Defender SmartScreen Verification (WDSI, `No malware detected`):** https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5
+* **Official Open Portal (`EL & EN`):** https://artificial-intelligence-uop.pages.dev/ and https://artificial-intelligence-uop.pages.dev/?lang=el
+* **Zenodo Archival Record (CERN):** https://doi.org/10.5281/zenodo.25328616
 * **Scientific Preprint (Zenodo):** https://doi.org/10.5281/zenodo.25224330
 * **IEEE Code Ocean Compute Capsule (v2):** https://doi.org/10.24433/CO.5177558.v2
 * **MERLOT Catalog Entry (CSU):** https://www.merlot.org/merlot/viewMaterial.htm?id=824241702
-* **Creator ORCID:** https://orcid.org/0009-0001-9983-0156
 * **Hugging Face Space:** https://huggingface.co/spaces/pefanis27/Open-Portal-AI
-* **IEEE Collabratec Profile:** https://ieee-collabratec.ieee.org/app/p/EvangelosPefanis
-* **University Faculty Profile:** https://www.ece.uop.gr/en/staff/evangelos-pefanis/
-* **Privacy Policy (EL & EN):** https://github.com/pefanis27/Artificial-Intelligence/blob/main/PRIVACY_POLICY.md
-
-## Citation
-
-Machine-readable citation metadata is provided in [CITATION.cff](./CITATION.cff) (use GitHub's **Cite this repository** button in the sidebar), or cite directly via BibTeX:
+* **Creator ORCID & University Profile:** https://orcid.org/0009-0001-9983-0156 and https://www.ece.uop.gr/en/staff/evangelos-pefanis/
+* **Privacy Policy (`EL & EN`) & License:** [PRIVACY_POLICY.md](./PRIVACY_POLICY.md) and [LICENSE](./LICENSE)
 
 ```bibtex
 @misc{pefanis2026_open_portal_ai,
@@ -199,6 +180,8 @@ Machine-readable citation metadata is provided in [CITATION.cff](./CITATION.cff)
 }
 ```
 
-## License
-
-© 2026 Evangelos V. Pefanis, **All Rights Reserved**, **Free Educational Viewing Only**. See [LICENSE](./LICENSE) and [Open Portal: Artificial Intelligence](https://artificial-intelligence-uop.pages.dev/).
+<p align="center">
+  <a href="https://artificial-intelligence-uop.pages.dev/">
+    <img src="./assets/creator-copyright-footer.png" alt="Evangelos V. Pefanis, All Rights Reserved, Free Educational Viewing Only" width="100%" />
+  </a>
+</p>
