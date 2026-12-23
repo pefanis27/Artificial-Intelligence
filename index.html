@@ -24,7 +24,37 @@
   <link rel="preload" as="image" href="./assets/navbar-cosmic-symphony.webp" />
   <link rel="preload" as="image" href="./assets/hero-music-bg.webp" />
   <link rel="preload" as="image" href="./assets/uop-app-crest-icon.png" />
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/eb-garamond-600i-greek.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/eb-garamond-600i-latin.woff2" crossorigin />
   <style>
+    @font-face {
+      font-family: "EB Garamond";
+      font-style: italic;
+      font-weight: 600;
+      font-display: swap;
+      src: url("./assets/fonts/eb-garamond-600i-greek.woff2") format("woff2");
+      unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+      font-family: "EB Garamond";
+      font-style: italic;
+      font-weight: 600;
+      font-display: swap;
+      src: url("./assets/fonts/eb-garamond-600i-latin.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+      font-family: "EB Garamond Fallback";
+      font-style: italic;
+      font-weight: 600;
+      src: local("Georgia Italic"), local("Georgia"), local("Palatino Linotype Italic"), local("Liberation Serif Italic"), local("DejaVu Serif Italic");
+      size-adjust: 94%;
+      ascent-override: 102%;
+      descent-override: 28%;
+      line-gap-override: 0%;
+    }
     :root {
       color-scheme: dark;
       --bg: #02050d;
@@ -1521,7 +1551,7 @@
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
-      gap: 220px;
+      gap: 272px;
     }
 
     .footer-crest-wrap {
@@ -1600,17 +1630,26 @@
     }
 
     .author-link {
-      font-size: clamp(21px, 2.2vw, 26px);
-      font-weight: 700;
+      font-family: "EB Garamond", "EB Garamond Fallback", Georgia, "Palatino Linotype", "Book Antiqua", serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 1.58rem;
+      line-height: 1.16;
+      letter-spacing: 0.022em;
       color: #fff3c9;
-      margin: 0 4px;
+      margin: 0 0 0 0.18em;
       white-space: nowrap;
-      text-shadow: 0 0 20px rgba(255, 204, 82, 0.52), 0 2px 14px rgba(2, 6, 18, 0.96);
+      text-shadow: 0 0 18px rgba(255, 204, 82, 0.44), 0 2px 14px rgba(2, 6, 18, 0.96);
+      transition: color 0.2s ease, text-shadow 0.2s ease;
+    }
+
+    html[lang="el"] .author-link {
+      font-size: 1.64rem;
     }
 
     .author-link:hover {
       color: #ffffff;
-      text-shadow: 0 0 22px rgba(0, 229, 255, 0.82), 0 2px 14px rgba(2, 6, 18, 0.96);
+      text-shadow: 0 0 18px rgba(0, 229, 255, 0.72), 0 2px 14px rgba(2, 6, 18, 0.96);
     }
 
     .ft-role-txt {
@@ -1623,57 +1662,6 @@
       font-size: clamp(14.5px, 1.3vw, 17px);
       font-weight: 600;
       color: #e8f5ff;
-    }
-
-    .footer-arch-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin: 8px 0 4px;
-    }
-
-    .arch-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: rgba(4, 15, 36, 0.82);
-      border: 1.2px solid rgba(0, 229, 255, 0.52);
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.44);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      font-size: 12px;
-      font-weight: 700;
-      color: #e9f6ff;
-      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
-    }
-
-    .arch-pill.orcid { border-color: rgba(166, 206, 57, 0.62); }
-    .arch-pill:hover {
-      transform: translateY(-2px);
-      border-color: var(--gold);
-      box-shadow: 0 10px 24px rgba(0, 229, 255, 0.28);
-      color: #ffffff;
-    }
-
-    .arch-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      color: var(--cyan);
-      letter-spacing: 0.06em;
-    }
-
-    .arch-pill.orcid .arch-tag { color: #b8e84e; }
-
-    .arch-code {
-      font-family: var(--mono);
-      font-size: 11.4px;
-      color: #f3f9ff;
-      font-weight: 600;
     }
 
     .footer-links-row {
@@ -1712,17 +1700,18 @@
 
     @media (max-width: 1580px) and (min-width: 901px) {
       .uop-bridge-footer { min-height: 604px; padding: 48px 20px 14px; }
-      .footer-stack { gap: 224px; }
+      .footer-stack { gap: 276px; }
       .footer-bg { background-position: center 100%; }
     }
 
     @media (max-width: 900px) {
       .uop-bridge-footer { min-height: 552px; padding: 48px 14px 16px; }
       .footer-bg { background-position: center 94%; }
-      .footer-stack { gap: 152px; }
+      .footer-stack { gap: 210px; }
       .footer-crest-wrap::before, .footer-crest-wrap::after { display: none; }
       .footer-app-icon { width: 62px; height: 62px; border-radius: 13px; }
       .footer-dept-crest { height: 62px; width: 198px; border-radius: 10px; }
+      .author-link, html[lang="el"] .author-link { font-size: 1.38rem; }
     }
 
     /* Image Viewer Dialog */
@@ -2406,21 +2395,6 @@
           <span class="ft-role-txt" data-i18n="ft_role">Ειδικό Τεχνικό Εργαστηριακό Προσωπικό</span>
         </p>
         <p class="ft-line2" data-i18n="ft_line2">Τμήμα Ηλεκτρολόγων Μηχανικών και Μηχανικών Υπολογιστών, Πανεπιστήμιο Πελοποννήσου, Πάτρα</p>
-
-        <div class="footer-arch-row">
-          <a class="arch-pill" href="https://doi.org/10.5281/zenodo.25328616" target="_blank" rel="noopener noreferrer">
-            <span class="arch-tag">ZENODO</span>
-            <span class="arch-code">10.5281/zenodo.25328616</span>
-          </a>
-          <a class="arch-pill" href="https://doi.org/10.5281/zenodo.25224330" target="_blank" rel="noopener noreferrer">
-            <span class="arch-tag">ZENODO</span>
-            <span class="arch-code">10.5281/zenodo.25224330</span>
-          </a>
-          <a class="arch-pill orcid" href="https://orcid.org/0009-0001-9983-0156" target="_blank" rel="noopener noreferrer">
-            <span class="arch-tag">ORCID</span>
-            <span class="arch-code">0009-0001-9983-0156</span>
-          </a>
-        </div>
 
         <p class="footer-links-row">
           <a href="https://artificial-intelligence-uop.pages.dev/" target="_blank" rel="noopener noreferrer">artificial-intelligence-uop.pages.dev</a>
