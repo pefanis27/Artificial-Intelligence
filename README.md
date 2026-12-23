@@ -1,16 +1,23 @@
 <div align="center">
-  <h1>Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum</h1>
-  <p><strong>Bilingual (English &amp; Greek) Open Educational Ecosystem, Version 14.0, All Rights Reserved</strong></p>
+  <h2>Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum (v14.0)</h2>
   <p>
     <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_(EN)-Launch_Now-0284C7?style=for-the-badge" alt="Open Portal EN" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Open_Portal_(EL)-Ελληνικά-0F766E?style=for-the-badge" alt="Open Portal EL" /></a>
     <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0"><img src="https://img.shields.io/badge/Windows_Desktop-v14.0_Setup-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 and 11 Desktop Edition v14.0" /></a>
     <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-20_Pages_(EN)-8B5CF6?style=for-the-badge" alt="Illustrated Presentation PDF" /></a>
     <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Space-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face Space" /></a>
-    <a href="https://www.youtube.com/watch?v=KknlPFrJkDM"><img src="https://img.shields.io/badge/4K_Video_Tour-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="4K Video Presentation" /></a>
   </p>
+  <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f">
+    <img src="./assets/microsoft-verification-panel.png" alt="Microsoft Security Intelligence Verified: No Malware Detected for Open Portal: Artificial Intelligence v14.0" width="100%" />
+  </a>
+</div>
+
+https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
+
+<div align="center">
   <p>
-    <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f"><img src="https://img.shields.io/badge/Microsoft_Defender-No_Malware_Detected-10B981?style=flat-square" alt="Microsoft Defender Antivirus Verified Clean" /></a>
+    <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f"><img src="https://img.shields.io/badge/Microsoft_WDSI-Defender_Antivirus_(Clean)-10B981?style=flat-square" alt="Microsoft Defender Antivirus Verification Report" /></a>
+    <a href="https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5"><img src="https://img.shields.io/badge/Microsoft_WDSI-SmartScreen_(Clean)-0EA5E9?style=flat-square" alt="Microsoft Defender SmartScreen Verification Report" /></a>
     <a href="https://doi.org/10.5281/zenodo.25328616"><img src="https://img.shields.io/badge/Zenodo_Archive-10.5281%2Fzenodo.25328616-1682D4?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo Archive DOI" /></a>
     <a href="https://doi.org/10.5281/zenodo.25224330"><img src="https://img.shields.io/badge/Scientific_Preprint-10.5281%2Fzenodo.25224330-334155?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo Preprint DOI" /></a>
     <a href="https://doi.org/10.24433/CO.5177558.v2"><img src="https://img.shields.io/badge/IEEE_Code_Ocean_v2-10.24433%2FCO.5177558.v2-1D4ED8?style=flat-square" alt="IEEE Code Ocean Capsule v2" /></a>
@@ -18,32 +25,13 @@
     <a href="https://orcid.org/0009-0001-9983-0156"><img src="https://img.shields.io/badge/ORCID-0009%E2%80%900001%E2%80%909983%E2%80%900156-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
     <a href="./LICENSE"><img src="https://img.shields.io/badge/License-All_Rights_Reserved-475569?style=flat-square" alt="All Rights Reserved" /></a>
   </p>
-  <br />
-  <a href="https://artificial-intelligence-uop.pages.dev/">
-    <img src="./assets/open-portal-ai-hero-v14.png" alt="Open Portal: Artificial Intelligence, Deep Learning, LLMs & Quantum (Version 14.0, Active Symphonic Music)" width="100%" />
-  </a>
 </div>
 
 ## Windows 10 & 11 Desktop Edition & Microsoft Security Verification
 
-<div align="center">
-  <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0">
-    <img src="./assets/microsoft-verification-panel.png" alt="Microsoft Security Verification Panel for Open Portal: Artificial Intelligence v14.0" width="100%" />
-  </a>
-  <p>
-    <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0"><img src="https://img.shields.io/badge/Download_Windows_Setup-v14.0_(x64)-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Setup v14.0" /></a>
-    <a href="https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f"><img src="https://img.shields.io/badge/Microsoft_WDSI-Defender_Antivirus_Report-10B981?style=for-the-badge" alt="Microsoft Defender Antivirus Report" /></a>
-    <a href="https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5"><img src="https://img.shields.io/badge/Microsoft_WDSI-SmartScreen_Report-0EA5E9?style=for-the-badge" alt="Microsoft Defender SmartScreen Report" /></a>
-  </p>
-</div>
-
 * **Microsoft Defender Antivirus (Windows 11):** Verified **`No malware detected`** (`Cloud` and `Client 1.467.121.0`, Status `Completed`, Submission [`7ea9b5b7-0a75-4391-9166-179dd14b170f`](https://www.microsoft.com/en-us/wdsi/submission/7ea9b5b7-0a75-4391-9166-179dd14b170f)).
 * **Microsoft Defender SmartScreen:** Verified **`No malware detected`** (`Cloud` and `Client 1.467.121.0`, Status `Completed`, Submission [`1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5`](https://www.microsoft.com/en-us/wdsi/submission/1d4ea491-6b60-4e40-b1ba-ef5631c5c1b5)).
 * **Direct Windows Installer (`v14.0`):** Download [`OpenPortalAI_14.0.0.0_x64_Setup.exe`](https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0) with verified integrity `SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68`.
-
-## Official Showcase Trailer (Original Symphonic Score)
-
-https://github.com/user-attachments/assets/587550f9-8f7f-4cd7-bbdc-c749ebd58467
 
 ## Featured Illustrated Presentation (PDF, 20 Pages, English Edition)
 
