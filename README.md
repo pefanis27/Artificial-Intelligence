@@ -9,12 +9,38 @@
   <p>
     <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_(EN)-Launch_Now-00b4d8?style=flat-square&labelColor=061534" alt="Open Portal EN" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Open_Portal_(EL)-Ελληνικά-10b981?style=flat-square&labelColor=061534" alt="Open Portal EL" /></a>
-    <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/download/v14.0/OpenPortalAI_14.0.0.0_x64_Setup.exe"><img src="https://img.shields.io/badge/Windows_Setup-Λήψη_.exe_(159.58_MB)-0078d4?style=flat-square&labelColor=061534&logo=windows&logoColor=38d9ff" alt="Direct Windows Setup Download" /></a>
+    <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/download/v14.0/OpenPortalAI_14.0.0.0_x64_Setup.exe"><img src="https://img.shields.io/badge/Windows_Setup-Λήψη_.exe_(v14.0)-0078d4?style=flat-square&labelColor=061534&logo=windows&logoColor=38d9ff" alt="Direct Windows Setup Download" /></a>
+    <a href="./assets/SHA256SUMS.txt"><img src="https://img.shields.io/badge/Verify-SHA256_File-10b981?style=flat-square&labelColor=061534" alt="Download SHA-256 Verification File" /></a>
     <a href="./assets/Presentation_Portal_AI_EL.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-Παρουσίαση_(EL)-f59e0b?style=flat-square&labelColor=061534" alt="Greek Illustrated Presentation PDF" /></a>
     <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-Presentation_(EN)-8b5cf6?style=flat-square&labelColor=061534" alt="English Illustrated Presentation PDF" /></a>
     <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Space-f59e0b?style=flat-square&labelColor=061534" alt="Hugging Face Space" /></a>
   </p>
 </div>
+
+<table>
+  <thead>
+    <tr>
+      <th width="50%" align="left">Οδηγός Πρώτης Εκτέλεσης στα Windows 11 &amp; 10 (EL)</th>
+      <th width="50%" align="left">First-Launch Guide on Windows 11 &amp; 10 (EN)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        Επειδή η έκδοση <code>14.0</code> είναι νέα και διατίθεται ελεύθερα από το GitHub, τα Windows εμφανίζουν στην πρώτη εκτέλεση το μπλε πλαίσιο <strong>Windows Defender SmartScreen</strong> (<em>Windows protected your PC</em>) μέχρι να συγκεντρωθεί ιστορικό λήψεων:
+        <br /><strong>1.</strong> Επιλέξτε <strong>«Περισσότερες πληροφορίες»</strong> (<em>More info</em>).
+        <br /><strong>2.</strong> Επιλέξτε <strong>«Εκτέλεση ούτως ή άλλως»</strong> (<em>Run anyway</em>).
+        <br /><sub>Εμφανίζεται μόνο μία φορά κατά την εγκατάσταση. Επίσημα επαληθευμένο ως <code>No malware detected</code> (<a href="./assets/ms-report-smartscreen.png">Αναφορά SmartScreen</a>, <a href="./assets/ms-report-defender-av.png">Αναφορά Defender Antivirus</a>).</sub>
+      </td>
+      <td valign="top">
+        Because Version <code>14.0</code> is newly released and freely distributed via GitHub, Windows displays the blue <strong>Windows Defender SmartScreen</strong> prompt (<em>Windows protected your PC</em>) on first launch until download history builds:
+        <br /><strong>1.</strong> Select <strong>More info</strong>.
+        <br /><strong>2.</strong> Select <strong>Run anyway</strong>.
+        <br /><sub>Appears only once during installation. Officially verified clean as <code>No malware detected</code> (<a href="./assets/ms-report-smartscreen.png">SmartScreen Report</a>, <a href="./assets/ms-report-defender-av.png">Defender Antivirus Report</a>).</sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 
@@ -71,10 +97,10 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="./assets/gallery-hero-el.jpg" alt="Greek Edition Hero with Active Symphonic Music" width="100%" />
+      <img src="./assets/gallery-hero-el.jpg" alt="Greek Edition Hero with Active Music" width="100%" />
       <br /><strong>Greek Edition Hero (EL &amp; EN), Ελληνική Αρχική Οθόνη</strong>
-      <br /><sub>Bilingual desktop and web experience with active symphonic music and archival identifiers</sub>
-      <br /><sub>Δίγλωσσο περιβάλλον με ενεργή συμφωνική μουσική 100% και ακαδημαϊκούς δείκτες</sub>
+      <br /><sub>Bilingual desktop and web experience with active music and archival identifiers</sub>
+      <br /><sub>Δίγλωσσο περιβάλλον με ενεργή μουσική 100% και ακαδημαϊκούς δείκτες</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-live-math.jpg" alt="Active Mathematical Visualizations" width="100%" />
@@ -187,16 +213,16 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
   <tbody>
     <tr>
       <td valign="top">
-        <p><strong>1. Download:</strong> Get <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> (<code>159.58 MB</code>) from Release <code>v14.0</code>.</p>
-        <p><strong>2. Verify SHA-256:</strong> Confirm <code>0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</code> against <code>SHA256SUMS.txt</code> in PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
-        <p><strong>3. Microsoft Security Verified:</strong> Officially scanned as <strong><code>No malware detected</code></strong> by <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11)</a> and <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> and <code>Client 1.467.121.0</code>).</p>
-        <p><strong>4. Clean User-Profile Install:</strong> No administrator privileges required, clean removal from Windows Settings. If SmartScreen shows a first-launch prompt while URL reputation updates, verify the <code>SHA-256</code> and choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+        <p><strong>1. Download:</strong> Get <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> from Release <code>v14.0</code>.</p>
+        <p><strong>2. Verify SHA-256:</strong> Confirm <code>0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</code> against <a href="./assets/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> in PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
+        <p><strong>3. Microsoft Security Verified:</strong> Officially scanned as <strong><code>No malware detected</code></strong> by <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11)</a> and <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> and <code>Client 1.467.133.0</code>).</p>
+        <p><strong>4. Clean User-Profile Install:</strong> No administrator privileges required, clean removal from Windows Settings. If the blue SmartScreen prompt (<em>Windows protected your PC</em>) appears on first launch while download history builds, select <strong>More info</strong> and then <strong>Run anyway</strong>. It appears only once during installation.</p>
       </td>
       <td valign="top">
-        <p><strong>1. Λήψη:</strong> Κατεβάστε το <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> (<code>159,58 MB</code>) από το Release <code>v14.0</code>.</p>
-        <p><strong>2. Επαλήθευση SHA-256:</strong> Επιβεβαιώστε το <code>0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</code> μέσω <code>SHA256SUMS.txt</code> στο PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
-        <p><strong>3. Επαλήθευση Microsoft:</strong> Επίσημα επαληθευμένο ως <strong><code>No malware detected</code></strong> από το <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11)</a> και το <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> και <code>Client 1.467.121.0</code>).</p>
-        <p><strong>4. Καθαρή Εγκατάσταση:</strong> Εγκαθίσταται στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με καθαρή απεγκατάσταση από τις Ρυθμίσεις Windows. Αν εμφανιστεί ειδοποίηση SmartScreen μέχρι την ενημέρωση φήμης URL, επιβεβαιώστε το <code>SHA-256</code> και επιλέξτε <strong>Περισσότερες πληροφορίες</strong> και <strong>Εκτέλεση ούτως ή άλλως</strong>.</p>
+        <p><strong>1. Λήψη:</strong> Κατεβάστε το <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> από το Release <code>v14.0</code>.</p>
+        <p><strong>2. Επαλήθευση SHA-256:</strong> Επιβεβαιώστε το <code>0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</code> μέσω του <a href="./assets/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> στο PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
+        <p><strong>3. Επαλήθευση Microsoft:</strong> Επίσημα επαληθευμένο ως <strong><code>No malware detected</code></strong> από το <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11)</a> και το <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> και <code>Client 1.467.133.0</code>).</p>
+        <p><strong>4. Καθαρή Εγκατάσταση:</strong> Εγκαθίσταται στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με καθαρή απεγκατάσταση από τις Ρυθμίσεις Windows. Αν στην πρώτη εκτέλεση εμφανιστεί το μπλε πλαίσιο SmartScreen (<em>Windows protected your PC</em>) μέχρι να συγκεντρωθεί ιστορικό λήψεων, επιλέξτε <strong>Περισσότερες πληροφορίες</strong> (<em>More info</em>) και έπειτα <strong>Εκτέλεση ούτως ή άλλως</strong> (<em>Run anyway</em>). Εμφανίζεται μόνο μία φορά.</p>
       </td>
     </tr>
   </tbody>
