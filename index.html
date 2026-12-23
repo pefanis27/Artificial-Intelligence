@@ -1452,7 +1452,7 @@
       z-index: 5;
       width: 100%;
       min-height: 610px;
-      padding: 58px 20px 64px;
+      padding: 58px 20px 14px;
       margin-top: 12px;
       overflow: hidden;
       display: flex;
@@ -1496,8 +1496,8 @@
       pointer-events: none;
       background:
         radial-gradient(ellipse 36% 24% at 50% 14%, rgba(2, 8, 24, 0.36), rgba(2, 8, 24, 0)),
-        radial-gradient(ellipse 68% 36% at 50% 82%, rgba(2, 8, 24, 0.62), rgba(2, 8, 24, 0.22) 64%, rgba(2, 8, 24, 0)),
-        linear-gradient(180deg, rgba(2, 7, 20, 0.28), rgba(2, 8, 24, 0) 24% 58%, rgba(2, 6, 16, 0.62));
+        radial-gradient(ellipse 70% 34% at 50% 88%, rgba(2, 8, 24, 0.66), rgba(2, 8, 24, 0.24) 64%, rgba(2, 8, 24, 0)),
+        linear-gradient(180deg, rgba(2, 7, 20, 0.28), rgba(2, 8, 24, 0) 24% 62%, rgba(2, 6, 16, 0.68));
     }
 
     #footerCanvas {
@@ -1521,7 +1521,7 @@
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
-      gap: 170px;
+      gap: 220px;
     }
 
     .footer-crest-wrap {
@@ -1711,14 +1711,15 @@
     }
 
     @media (max-width: 1580px) and (min-width: 901px) {
-      .uop-bridge-footer { min-height: 604px; padding: 48px 20px 68px; }
+      .uop-bridge-footer { min-height: 604px; padding: 48px 20px 14px; }
+      .footer-stack { gap: 224px; }
       .footer-bg { background-position: center 100%; }
     }
 
     @media (max-width: 900px) {
-      .uop-bridge-footer { min-height: 552px; padding: 48px 14px 72px; }
+      .uop-bridge-footer { min-height: 552px; padding: 48px 14px 16px; }
       .footer-bg { background-position: center 94%; }
-      .footer-stack { gap: 96px; }
+      .footer-stack { gap: 152px; }
       .footer-crest-wrap::before, .footer-crest-wrap::after { display: none; }
       .footer-app-icon { width: 62px; height: 62px; border-radius: 13px; }
       .footer-dept-crest { height: 62px; width: 198px; border-radius: 10px; }
