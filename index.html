@@ -3818,7 +3818,7 @@
             window.removeEventListener("blur", cleanup);
             document.removeEventListener("visibilitychange", onVis);
             if (!appLaunched && !document.hidden) {
-              window.open("https://apps.microsoft.com/detail/9N9HP8H36KK4", "_blank", "noopener,noreferrer");
+              window.location.assign("https://apps.microsoft.com/detail/9N9HP8H36KK4");
             }
           }, 1600);
         });
