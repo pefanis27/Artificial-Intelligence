@@ -21,7 +21,7 @@ identifiers:
     description: "Published IEEE Code Ocean Companion Compute Capsule (Version 2.0)"
   - type: url
     value: "https://artificial-intelligence-uop.pages.dev/"
-    description: "Live Bilingual Open Educational Portal (English & Greek)"
+    description: "Bilingual Open Educational Portal (English & Greek)"
 authors:
   - family-names: "Pefanis"
     given-names: "Evangelos V."
@@ -29,7 +29,7 @@ authors:
     email: "pefanis27@gmail.com"
     city: "Patras"
     country: "GR"
-abstract: "Independent educational initiative. Copyright 2026 Evangelos V. Pefanis. All Rights Reserved. Provided freely for online personal study and university classroom viewing exclusively inside the Portal. Combines a feature-length multilingual 4K60 educational documentary, the zero-prerequisite AI First-Steps Academy ('From Zero to Light': interactive neuron trainer, visual math bridges, interactive Python Pre-Labs, everyday analogies glossary, and certified open sources), bilingual illustrated monographs (English and Greek), bilingual illustrated overview presentations, executive brochures, bilingual lecture presentations, an interactive Knowledge Constellation, real-time mathematical visualizations and interactive simulators with live 1.42 GHz Radio Astronomy listening and Fast Radio Burst playback, the self-contained Models Manager Computer Vision MLOps laboratory (complete vision MLOps lifecycle, live IoU/NMS/mAP explorer, and executable laboratories), an interactive Python 3.12+ studio covering Core AI, PyTorch 2, Quantum Computing, and Models Manager MLOps with H5Web HDF5 inspection, the 'Starlight 1980' poetic sanctuary with Concert Grand Piano and Analog Poly-Synthesizer score, and a verified primary literature reading studio."
+abstract: "Independent educational initiative. Copyright 2026 Evangelos V. Pefanis. All Rights Reserved. Provided freely for online personal study and university classroom viewing exclusively in Open Portal: Artificial Intelligence. Combines a feature-length multilingual 4K60 educational documentary, the zero-prerequisite AI First-Steps Academy ('From Zero to Light': interactive neuron trainer, visual math bridges, interactive Python Pre-Labs, everyday analogies glossary, and certified open sources), bilingual illustrated monographs (English and Greek), bilingual illustrated overview presentations, executive brochures, bilingual lecture presentations, an interactive Knowledge Constellation, real-time mathematical visualizations and interactive simulators with real-time 1.42 GHz Radio Astronomy listening and Fast Radio Burst playback, the Models Manager Computer Vision MLOps laboratory (complete vision MLOps lifecycle, interactive IoU, NMS, and mAP explorer, and executable laboratories), an interactive Python 3.12+ studio covering Core AI, PyTorch 2, Quantum Computing, and Models Manager MLOps with H5Web HDF5 inspection, 'Starlight 1980' with Concert Grand Piano and Analog Poly-Synthesizer music, and a verified primary literature reading studio."
 keywords:
   - "Artificial Intelligence"
   - "Machine Learning"

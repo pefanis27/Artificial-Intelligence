@@ -98,9 +98,9 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-hero-el.jpg" alt="Greek Edition Hero with Active Music" width="100%" />
-      <br /><strong>Greek Edition Hero (EL &amp; EN), Ελληνική Αρχική Οθόνη</strong>
-      <br /><sub>Bilingual desktop and web experience with active music and archival identifiers</sub>
-      <br /><sub>Δίγλωσσο περιβάλλον με ενεργή μουσική 100% και ακαδημαϊκούς δείκτες</sub>
+      <br /><strong>Greek Edition Opening View (EL &amp; EN), Ελληνική Αρχική Οθόνη</strong>
+      <br /><sub>Bilingual Windows and web edition with active music and archival identifiers</sub>
+      <br /><sub>Δίγλωσσο περιβάλλον με ενεργή μουσική και ακαδημαϊκούς δείκτες</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-live-math.jpg" alt="Active Mathematical Visualizations" width="100%" />
@@ -148,7 +148,7 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 </p>
 
 <p align="center">
-  <img src="./assets/sec-video-publications.svg" alt="Full 4K 60fps Documentary, Guided Presentation and Open Library (EL & EN)" width="100%" />
+  <img src="./assets/sec-video-publications.svg" alt="Full 4K @ 60fps Documentary, Full 4K Presentation and Open Library (EL & EN)" width="100%" />
 </p>
 
 <table>
@@ -163,11 +163,11 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=KknlPFrJkDM">
-        <img src="./assets/ai-presentation-video-cover.jpg" alt="4K60 Full Guided Portal Presentation" width="100%" />
+        <img src="./assets/ai-presentation-video-cover.jpg" alt="Full 4K @ 60fps Presentation" width="100%" />
       </a>
-      <br /><strong><a href="https://www.youtube.com/watch?v=KknlPFrJkDM">4K @ 60fps Guided Portal Presentation, Καθοδηγούμενη Παρουσίαση</a></strong>
-      <br /><sub>Complete walkthrough across modules, simulators, Python labs &amp; Models Manager</sub>
-      <br /><sub>Πλήρης περιήγηση σε ενότητες, προσομοιωτές, εργαστήρια Python και Models Manager</sub>
+      <br /><strong><a href="https://www.youtube.com/watch?v=KknlPFrJkDM">Full 4K @ 60fps Presentation, Πλήρης Παρουσίαση 4K</a></strong>
+      <br /><sub>Complete presentation of modules, simulators, Python labs &amp; Models Manager</sub>
+      <br /><sub>Πλήρης παρουσίαση ενοτήτων, προσομοιωτών, εργαστηρίων Python και Models Manager</sub>
     </td>
   </tr>
 </table>
@@ -183,8 +183,8 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
   <tbody>
     <tr>
       <td><strong>Illustrated Academic Monograph, Εικονογραφημένη Μονογραφία</strong></td>
-      <td><a href="https://artificial-intelligence-uop.pages.dev/">Read Monograph Online (EN)</a></td>
-      <td><a href="https://artificial-intelligence-uop.pages.dev/?lang=el">Ανάγνωση Μονογραφίας Online (EL)</a></td>
+      <td><a href="https://artificial-intelligence-uop.pages.dev/">Read Monograph (EN)</a></td>
+      <td><a href="https://artificial-intelligence-uop.pages.dev/?lang=el">Ανάγνωση Μονογραφίας (EL)</a></td>
     </tr>
     <tr>
       <td><strong>Illustrated Portal Presentation, Εικονογραφημένη Παρουσίαση</strong></td>
@@ -193,8 +193,8 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
     </tr>
     <tr>
       <td><strong>Academic Lecture Slide Deck, Πανεπιστημιακές Διαφάνειες</strong></td>
-      <td><a href="https://artificial-intelligence-uop.pages.dev/">View Lecture Slides Online (EN)</a></td>
-      <td><a href="https://artificial-intelligence-uop.pages.dev/?lang=el">Προβολή Διαφανειών Online (EL)</a></td>
+      <td><a href="https://artificial-intelligence-uop.pages.dev/">View Lecture Slides (EN)</a></td>
+      <td><a href="https://artificial-intelligence-uop.pages.dev/?lang=el">Προβολή Διαφανειών (EL)</a></td>
     </tr>
   </tbody>
 </table>
@@ -214,13 +214,13 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
     <tr>
       <td valign="top">
         <p><strong>1. Download:</strong> Get <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> from Release <code>v14.0</code>.</p>
-        <p><strong>2. Verify SHA-256:</strong> Confirm <code>f6d8b5322637cad11761502e86643b875560996b70fe76c32ea5946e4e894857</code> against <a href="./assets/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> in PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
+        <p><strong>2. Verify SHA-256:</strong> Confirm <code>f6d8b5322637cad11761502e86643b875560996b70fe76c32ea5946e4e894857</code> against <a href="./assets/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>.</p>
         <p><strong>3. Microsoft Security Verified:</strong> Officially scanned as <strong><code>No malware detected</code></strong> by <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11, ID <code>2d25917a-34a4-4cc6-a46d-7e5dc767d562</code>)</a> and <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> and <code>Client 1.467.147.0</code>).</p>
         <p><strong>4. Clean User-Profile Install:</strong> No administrator privileges required, clean removal from Windows Settings. If the blue SmartScreen prompt (<em>Windows protected your PC</em>) appears on first launch while download history builds, select <strong>More info</strong> and then <strong>Run anyway</strong>. It appears only once during installation.</p>
       </td>
       <td valign="top">
         <p><strong>1. Λήψη:</strong> Κατεβάστε το <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> από το Release <code>v14.0</code>.</p>
-        <p><strong>2. Επαλήθευση SHA-256:</strong> Επιβεβαιώστε το <code>f6d8b5322637cad11761502e86643b875560996b70fe76c32ea5946e4e894857</code> μέσω του <a href="./assets/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> στο PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
+        <p><strong>2. Επαλήθευση SHA-256:</strong> Επιβεβαιώστε το <code>f6d8b5322637cad11761502e86643b875560996b70fe76c32ea5946e4e894857</code> μέσω του <a href="./assets/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>.</p>
         <p><strong>3. Επαλήθευση Microsoft:</strong> Επίσημα επαληθευμένο ως <strong><code>No malware detected</code></strong> από το <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11, ID <code>2d25917a-34a4-4cc6-a46d-7e5dc767d562</code>)</a> και το <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> και <code>Client 1.467.147.0</code>).</p>
         <p><strong>4. Καθαρή Εγκατάσταση:</strong> Εγκαθίσταται στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με καθαρή απεγκατάσταση από τις Ρυθμίσεις Windows. Αν στην πρώτη εκτέλεση εμφανιστεί το μπλε πλαίσιο SmartScreen (<em>Windows protected your PC</em>) μέχρι να συγκεντρωθεί ιστορικό λήψεων, επιλέξτε <strong>Περισσότερες πληροφορίες</strong> (<em>More info</em>) και έπειτα <strong>Εκτέλεση ούτως ή άλλως</strong> (<em>Run anyway</em>). Εμφανίζεται μόνο μία φορά.</p>
       </td>
