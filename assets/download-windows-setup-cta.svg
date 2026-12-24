@@ -88,7 +88,7 @@
       </circle>
       <text x="15" y="29" fill="#ffd970" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="10.2" font-weight="700" letter-spacing="1.05">WINDOWS 10 &amp; 11 INSTALLER (v14.0), ΟΔΗΓΟΣ ΕΓΚΑΤΑΣΤΑΣΗΣ WINDOWS</text>
       <text x="0" y="54" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="20.5" font-weight="700" letter-spacing="-0.2">OpenPortalAI_14.0.0.0_x64_Setup.exe</text>
-      <text x="0" y="73" fill="#9ef0ff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="11.0" font-weight="600">Free Bilingual Edition (EL &amp; EN), Δωρεάν Δίγλωσση Έκδοση, 159.58 MB</text>
+      <text x="0" y="73" fill="#9ef0ff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="11.0" font-weight="600">Free Bilingual Edition (EL &amp; EN), Ελεύθερη Δίγλωσση Έκδοση, 160.68 MB</text>
     </g>
 
     <!-- Right Animated Bilingual Download CTA Button -->
@@ -123,7 +123,7 @@
     <line x1="2" y1="88" x2="878" y2="88" stroke="#00e5ff" stroke-opacity="0.28" stroke-width="1" />
     <rect x="18" y="93" width="114" height="16" rx="4" fill="#34f5b5" fill-opacity="0.16" stroke="#34f5b5" stroke-opacity="0.55" stroke-width="0.9" />
     <text x="25" y="104.5" fill="#7dffcf" font-family="Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.4" font-weight="700">VERIFIED SHA-256</text>
-    <text x="142" y="104.5" fill="#cbe5ff" font-family="Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.9" font-weight="500">0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</text>
+    <text x="142" y="104.5" fill="#cbe5ff" font-family="Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.9" font-weight="500">f6d8b5322637cad11761502e86643b875560996b70fe76c32ea5946e4e894857</text>
     <text x="862" y="104.5" text-anchor="end" fill="#ffd970" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="9.6" font-weight="700">Download / Λήψη v14.0</text>
   </g>
 </svg>

@@ -4,7 +4,7 @@
   </a>
   <br />
   <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0">
-    <img src="./assets/download-windows-setup-cta.svg" alt="Direct Windows 10 and 11 Installer (v14.0), Οδηγός Εγκατάστασης Windows: OpenPortalAI_14.0.0.0_x64_Setup.exe, SHA-256: 0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68" width="100%" />
+    <img src="./assets/download-windows-setup-cta.svg" alt="Direct Windows 10 and 11 Installer (v14.0), Οδηγός Εγκατάστασης Windows: OpenPortalAI_14.0.0.0_x64_Setup.exe, SHA-256: f6d8b5322637cad11761502e86643b875560996b70fe76c32ea5946e4e894857" width="100%" />
   </a>
   <p>
     <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_(EN)-Launch_Now-00b4d8?style=flat-square&labelColor=061534" alt="Open Portal EN" /></a>
@@ -214,14 +214,14 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
     <tr>
       <td valign="top">
         <p><strong>1. Download:</strong> Get <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> from Release <code>v14.0</code>.</p>
-        <p><strong>2. Verify SHA-256:</strong> Confirm <code>0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</code> against <a href="./assets/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> in PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
-        <p><strong>3. Microsoft Security Verified:</strong> Officially scanned as <strong><code>No malware detected</code></strong> by <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11)</a> and <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> and <code>Client 1.467.133.0</code>).</p>
+        <p><strong>2. Verify SHA-256:</strong> Confirm <code>f6d8b5322637cad11761502e86643b875560996b70fe76c32ea5946e4e894857</code> against <a href="./assets/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> in PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
+        <p><strong>3. Microsoft Security Verified:</strong> Officially scanned as <strong><code>No malware detected</code></strong> by <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11, ID <code>2d25917a-34a4-4cc6-a46d-7e5dc767d562</code>)</a> and <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> and <code>Client 1.467.147.0</code>).</p>
         <p><strong>4. Clean User-Profile Install:</strong> No administrator privileges required, clean removal from Windows Settings. If the blue SmartScreen prompt (<em>Windows protected your PC</em>) appears on first launch while download history builds, select <strong>More info</strong> and then <strong>Run anyway</strong>. It appears only once during installation.</p>
       </td>
       <td valign="top">
         <p><strong>1. Λήψη:</strong> Κατεβάστε το <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> από το Release <code>v14.0</code>.</p>
-        <p><strong>2. Επαλήθευση SHA-256:</strong> Επιβεβαιώστε το <code>0d8db7f45c06e3efbe7682df1bec4c702ffd165b790fa91b37fe7fe7abf12a68</code> μέσω του <a href="./assets/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> στο PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
-        <p><strong>3. Επαλήθευση Microsoft:</strong> Επίσημα επαληθευμένο ως <strong><code>No malware detected</code></strong> από το <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11)</a> και το <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> και <code>Client 1.467.133.0</code>).</p>
+        <p><strong>2. Επαλήθευση SHA-256:</strong> Επιβεβαιώστε το <code>f6d8b5322637cad11761502e86643b875560996b70fe76c32ea5946e4e894857</code> μέσω του <a href="./assets/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> στο PowerShell (<code>Get-FileHash .\OpenPortalAI_14.0.0.0_x64_Setup.exe -Algorithm SHA256</code>).</p>
+        <p><strong>3. Επαλήθευση Microsoft:</strong> Επίσημα επαληθευμένο ως <strong><code>No malware detected</code></strong> από το <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11, ID <code>2d25917a-34a4-4cc6-a46d-7e5dc767d562</code>)</a> και το <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> και <code>Client 1.467.147.0</code>).</p>
         <p><strong>4. Καθαρή Εγκατάσταση:</strong> Εγκαθίσταται στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με καθαρή απεγκατάσταση από τις Ρυθμίσεις Windows. Αν στην πρώτη εκτέλεση εμφανιστεί το μπλε πλαίσιο SmartScreen (<em>Windows protected your PC</em>) μέχρι να συγκεντρωθεί ιστορικό λήψεων, επιλέξτε <strong>Περισσότερες πληροφορίες</strong> (<em>More info</em>) και έπειτα <strong>Εκτέλεση ούτως ή άλλως</strong> (<em>Run anyway</em>). Εμφανίζεται μόνο μία φορά.</p>
       </td>
     </tr>
@@ -230,7 +230,7 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 
 * **Official Open Portal (`EL & EN`), Επίσημη Διαδικτυακή Πύλη:** https://artificial-intelligence-uop.pages.dev/ and https://artificial-intelligence-uop.pages.dev/?lang=el
 * **Windows 10 & 11 Desktop Installer (`v14.0`), Οδηγός Εγκατάστασης Windows:** https://github.com/pefanis27/Artificial-Intelligence/releases/latest
-* **Microsoft Defender Antivirus & SmartScreen Reports (WDSI, `No malware detected`):** [Defender Antivirus Report (Win 11)](./assets/ms-report-defender-av.png) and [Defender SmartScreen Report](./assets/ms-report-smartscreen.png)
+* **Microsoft Defender Antivirus & SmartScreen Reports (WDSI, `No malware detected`):** [Defender Antivirus Report (Win 11, `2d25917a-34a4-4cc6-a46d-7e5dc767d562`)](./assets/ms-report-defender-av.png), [Official WDSI Record](https://www.microsoft.com/en-us/wdsi/submission/2d25917a-34a4-4cc6-a46d-7e5dc767d562), and [Defender SmartScreen Report](./assets/ms-report-smartscreen.png)
 * **Zenodo Archive & Scientific Preprint (CERN):** https://doi.org/10.5281/zenodo.25328616 and https://doi.org/10.5281/zenodo.25224330
 * **IEEE Code Ocean Capsule (v2), MERLOT & Hugging Face:** https://doi.org/10.24433/CO.5177558.v2, https://www.merlot.org/merlot/viewMaterial.htm?id=824241702, https://huggingface.co/spaces/pefanis27/Open-Portal-AI
 * **Creator ORCID, University Profile, Privacy Policy & License:** https://orcid.org/0009-0001-9983-0156, https://www.ece.uop.gr/en/staff/evangelos-pefanis/, [PRIVACY_POLICY.md](./PRIVACY_POLICY.md), [LICENSE](./LICENSE)
