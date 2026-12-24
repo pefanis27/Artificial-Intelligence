@@ -22,7 +22,6 @@
   <meta name="theme-color" content="#02050d" />
   <link rel="icon" type="image/png" href="./assets/uop-app-crest-icon.png" />
   <link rel="preload" as="image" href="./assets/navbar-cosmic-symphony.webp" />
-  <link rel="preload" as="image" href="./assets/hero-music-bg.webp" />
   <link rel="preload" as="image" href="./assets/uop-app-crest-icon.png" />
   <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/eb-garamond-600i-greek.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/eb-garamond-600i-latin.woff2" crossorigin />
@@ -110,6 +109,7 @@
       z-index: 0;
       pointer-events: none;
       overflow: hidden;
+      contain: strict;
       background: radial-gradient(ellipse at 50% 18%, #071936 0%, #030916 58%, #01030a 100%);
     }
 
@@ -119,10 +119,8 @@
       width: 104%;
       height: 104%;
       background: url("./assets/hero-music-bg.webp") center 40% / cover no-repeat;
-      opacity: 0.44;
+      opacity: 0.48;
       transform: scale(1.015);
-      transition: opacity 0.45s ease;
-      will-change: transform, opacity;
     }
 
     @media (min-width: 1921px), (min-width: 1200px) and (-webkit-min-device-pixel-ratio: 1.5), (min-width: 1200px) and (min-resolution: 1.5dppx) {
@@ -2824,16 +2822,17 @@
         });
       }
 
-      /* Real-Time Audio-Reactive Music and Cosmic Backdrop */
-      const TRACKS = [
-        "./assets/symphonic-mov-1.mp3",
-        "./assets/symphonic-mov-2.mp3",
-        "./assets/symphonic-mov-3.mp3",
-        "./assets/symphonic-mov-4.mp3",
-        "./assets/symphonic-mov-5.mp3",
-        "./assets/symphonic-mov-6.mp3"
+      /* Studio-Grade 6-Movement Seamless Music Engine (Zero Compression, Bar-Aligned Pre-Arming) */
+      const SYMPHONY_MOVEMENTS = [
+        { id: 0, coreDur: 37.8947, file: "./assets/symphonic-mov-1.mp3" },
+        { id: 1, coreDur: 44.2105, file: "./assets/symphonic-mov-2.mp3" },
+        { id: 2, coreDur: 37.8947, file: "./assets/symphonic-mov-3.mp3" },
+        { id: 3, coreDur: 44.2105, file: "./assets/symphonic-mov-4.mp3" },
+        { id: 4, coreDur: 50.5263, file: "./assets/symphonic-mov-5.mp3" },
+        { id: 5, coreDur: 37.8947, file: "./assets/symphonic-mov-6.mp3" }
       ];
-      const XFADE_SEC = 3.2;
+      const TRACKS = SYMPHONY_MOVEMENTS.map(function (m) { return m.file; });
+      const IS_MOBILE_AUDIO = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || "") || window.innerWidth <= 768;
 
       const MOVEMENT_HARMONIES = [
         { edges: [[86, 236, 255], [255, 222, 126], [198, 174, 255], [104, 244, 206]], flow: 1.00 },
@@ -2856,31 +2855,48 @@
         ringPhase: 0.0
       };
 
-      function makeDeck(src, preloadMode) {
-        const el = new Audio();
-        el.preload = preloadMode || "metadata";
+      function makeDeck(id, src, preloadMode) {
+        const el = document.createElement("audio");
+        el.id = id;
+        el.hidden = true;
+        el.playsInline = true;
+        el.setAttribute("playsinline", "");
+        el.preload = preloadMode || "none";
         el.crossOrigin = "anonymous";
-        el.src = src;
+        if (src) el.src = src;
         el.volume = 1.0;
+        document.body.appendChild(el);
         return el;
       }
 
-      const decks = [makeDeck(TRACKS[0], "metadata"), makeDeck(TRACKS[1], "none")];
+      const decks = [
+        makeDeck("uopBgDeck0", TRACKS[0], "auto"),
+        makeDeck("uopBgDeck1", "", "none")
+      ];
+      const deckLoadedMov = [0, -1];
+      const deckMix = [1.0, 0.0];
+      const prefetchedMovs = new Set([0]);
       let activeIdx = 0;
       let trackIdx = 0;
       let movIdx = 0;
       let xfading = false;
       let xfadeTimer = null;
+      let xfadeInterval = null;
+      let autoAdvanceTimer = null;
+      let autoAdvanceTargetTs = 0;
+      let autoAdvanceInFlight = false;
+      let advanceWaitTimer = null;
+      let advanceSeq = 0;
 
       let audioCtx = null;
       let deckGains = [null, null];
       let gainNode = null;
-      let compressor = null;
       let analyser = null;
       let freqBins = null;
       let audioAnalyser = null;
       let audioBins = null;
       let sourceBound = false;
+      let currentMasterGain = 0.92;
       let userPaused = false;
       let pausedForVideo = false;
       let unlockDone = false;
@@ -2893,7 +2909,6 @@
       const playIcon = document.getElementById("icoPlay");
       const pauseIcon = document.getElementById("icoPause");
       const eqBars = Array.from(document.querySelectorAll("#audioEq i"));
-      const bgImgEl = document.querySelector(".cosmic-bg-img");
       const showcaseVideo = document.getElementById("showcaseVideo");
 
       function getActiveDeck() {
@@ -2902,69 +2917,170 @@
 
       function getTargetGain() {
         const raw = audioVol ? Math.max(0, Math.min(1, Number(audioVol.value) / 100)) : 1.0;
-        return raw * 0.88;
+        return raw * 0.92;
       }
 
-      function applyGainSmooth(val) {
-        if (gainNode && audioCtx) {
-          const now = audioCtx.currentTime;
-          gainNode.gain.cancelScheduledValues(now);
-          gainNode.gain.setValueAtTime(gainNode.gain.value, now);
-          gainNode.gain.linearRampToValueAtTime(val, now + 0.045);
-          decks[0].volume = 1.0;
-          decks[1].volume = 1.0;
-        } else {
-          decks[activeIdx].volume = val;
+      function setParamSmooth(param, currentVal, targetVal, rampSec) {
+        if (!audioCtx || !param) return;
+        const now = audioCtx.currentTime;
+        const safeCur = Number.isFinite(param.value) ? Math.max(0, Math.min(1, param.value)) : currentVal;
+        try {
+          if (typeof param.cancelAndHoldAtTime === "function") {
+            param.cancelAndHoldAtTime(now);
+          } else {
+            param.cancelScheduledValues(now);
+            param.setValueAtTime(safeCur, now);
+          }
+          if (rampSec && rampSec > 0.008) {
+            param.linearRampToValueAtTime(targetVal, now + rampSec);
+          } else {
+            param.setValueAtTime(targetVal, now);
+          }
+        } catch (_e) {
+          param.value = targetVal;
         }
       }
 
-      function ensureAnalyser() {
-        if (sourceBound) {
-          if (audioCtx && audioCtx.state === "suspended") {
-            audioCtx.resume().catch(function () {});
-          }
+      function setDeckMix(idx, val, rampSec) {
+        const clamped = Math.max(0, Math.min(1, Number(val) || 0));
+        const prev = deckMix[idx];
+        deckMix[idx] = clamped;
+        if (sourceBound && audioCtx && deckGains[idx]) {
+          setParamSmooth(deckGains[idx].gain, prev, clamped, rampSec || 0);
+          if (decks[idx].volume !== 1.0) decks[idx].volume = 1.0;
           return;
         }
-        try {
-          const Ctx = window.AudioContext || window.webkitAudioContext;
-          if (!Ctx) return;
-          try {
-            audioCtx = new Ctx({ latencyHint: "playback" });
-          } catch (_err) {
-            audioCtx = new Ctx();
-          }
-          gainNode = audioCtx.createGain();
-          gainNode.gain.value = getTargetGain();
+        decks[idx].volume = Math.max(0, Math.min(1, currentMasterGain * clamped));
+      }
 
-          compressor = audioCtx.createDynamicsCompressor();
-          compressor.threshold.value = -10;
-          compressor.knee.value = 14;
-          compressor.ratio.value = 3.5;
-          compressor.attack.value = 0.008;
-          compressor.release.value = 0.18;
+      function applyGainSmooth(val, rampSec) {
+        const target = Math.max(0, Math.min(1, Number(val) || 0));
+        const prev = currentMasterGain;
+        currentMasterGain = target;
+        if (sourceBound && audioCtx && gainNode) {
+          setParamSmooth(gainNode.gain, prev, target, rampSec === undefined ? 0.04 : rampSec);
+          decks[0].volume = 1.0;
+          decks[1].volume = 1.0;
+          return;
+        }
+        decks[0].volume = Math.max(0, Math.min(1, target * deckMix[0]));
+        decks[1].volume = Math.max(0, Math.min(1, target * deckMix[1]));
+      }
+
+      function bindGraphIfRunning() {
+        if (sourceBound || IS_MOBILE_AUDIO || !audioCtx || audioCtx.state !== "running") return false;
+        try {
+          gainNode = audioCtx.createGain();
+          gainNode.gain.setValueAtTime(currentMasterGain, audioCtx.currentTime);
 
           analyser = audioCtx.createAnalyser();
-          analyser.fftSize = 128;
-          analyser.smoothingTimeConstant = 0.82;
+          analyser.fftSize = 256;
+          analyser.smoothingTimeConstant = 0.80;
 
           for (let i = 0; i < 2; i += 1) {
             const dg = audioCtx.createGain();
-            dg.gain.value = i === activeIdx ? 1.0 : 0.0;
+            dg.gain.setValueAtTime(deckMix[i], audioCtx.currentTime);
             const src = audioCtx.createMediaElementSource(decks[i]);
             src.connect(dg);
             dg.connect(gainNode);
             deckGains[i] = dg;
           }
-          gainNode.connect(compressor);
-          compressor.connect(analyser);
+          /* Pure uncolored studio chain: zero compressor pumping, zero clipping */
+          gainNode.connect(analyser);
           analyser.connect(audioCtx.destination);
           freqBins = new Uint8Array(analyser.frequencyBinCount);
           audioAnalyser = analyser;
           audioBins = freqBins;
+          decks[0].volume = 1.0;
+          decks[1].volume = 1.0;
           sourceBound = true;
+          return true;
         } catch (_e) {
           sourceBound = false;
+          return false;
         }
+      }
+
+      function prepareAudioEngineOnGesture() {
+        if (IS_MOBILE_AUDIO) return Promise.resolve(false);
+        if (sourceBound) {
+          if (audioCtx && audioCtx.state === "suspended") {
+            return audioCtx.resume().then(function () { return true; }).catch(function () { return false; });
+          }
+          return Promise.resolve(true);
+        }
+        try {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (!Ctx) return Promise.resolve(false);
+          if (!audioCtx || audioCtx.state === "closed") {
+            try {
+              audioCtx = new Ctx({ latencyHint: "playback" });
+            } catch (_err) {
+              audioCtx = new Ctx();
+            }
+          }
+          if (audioCtx.state === "running") {
+            return Promise.resolve(bindGraphIfRunning());
+          }
+          return audioCtx.resume().then(function () {
+            return bindGraphIfRunning();
+          }).catch(function () {
+            return false;
+          });
+        } catch (_e) {
+          return Promise.resolve(false);
+        }
+      }
+
+      function prefetchMovement(idx) {
+        const mIdx = (idx % SYMPHONY_MOVEMENTS.length + SYMPHONY_MOVEMENTS.length) % SYMPHONY_MOVEMENTS.length;
+        if (prefetchedMovs.has(mIdx)) return;
+        prefetchedMovs.add(mIdx);
+        try {
+          fetch(SYMPHONY_MOVEMENTS[mIdx].file, { priority: "low" }).catch(function () {});
+        } catch (_e) {}
+      }
+
+      function armDeckWithMovement(deckIdx, movIndex) {
+        const mIdx = (movIndex % SYMPHONY_MOVEMENTS.length + SYMPHONY_MOVEMENTS.length) % SYMPHONY_MOVEMENTS.length;
+        const deck = decks[deckIdx];
+        const url = SYMPHONY_MOVEMENTS[mIdx].file;
+        if (deckLoadedMov[deckIdx] === mIdx && deck.src) return deck;
+        try {
+          deck.pause();
+          deck.preload = "auto";
+          deck.src = url;
+          deck.load();
+          deckLoadedMov[deckIdx] = mIdx;
+        } catch (_e) {}
+        return deck;
+      }
+
+      function prearmNextMovementIfReady() {
+        const cur = getActiveDeck();
+        if (!cur || cur.paused || userPaused || pausedForVideo || xfading || autoAdvanceInFlight) return;
+        const mov = SYMPHONY_MOVEMENTS[trackIdx] || SYMPHONY_MOVEMENTS[0];
+        if ((cur.currentTime || 0) >= mov.coreDur - 10.5) {
+          const nextMov = (trackIdx + 1) % SYMPHONY_MOVEMENTS.length;
+          const standbyIdx = 1 - activeIdx;
+          prefetchMovement(nextMov);
+          if (decks[standbyIdx].paused && deckLoadedMov[standbyIdx] !== nextMov) {
+            armDeckWithMovement(standbyIdx, nextMov);
+          }
+        }
+      }
+
+      function cancelAutoAdvance() {
+        if (autoAdvanceTimer) { clearTimeout(autoAdvanceTimer); autoAdvanceTimer = null; }
+        if (advanceWaitTimer) { clearTimeout(advanceWaitTimer); advanceWaitTimer = null; }
+        autoAdvanceTargetTs = 0;
+        autoAdvanceInFlight = false;
+      }
+
+      function stopCrossfadeTimers() {
+        if (xfadeTimer) { clearTimeout(xfadeTimer); xfadeTimer = null; }
+        if (xfadeInterval) { clearInterval(xfadeInterval); xfadeInterval = null; }
+        xfading = false;
       }
 
       function teardownUnlockListeners() {
@@ -2982,105 +3098,203 @@
         if (audioBtn) audioBtn.setAttribute("aria-pressed", isPlaying ? "true" : "false");
       }
 
-      function triggerNextTrackCrossfade() {
-        if (xfading || userPaused || pausedForVideo) return;
-        const curIdx = activeIdx;
-        const nxtIdx = 1 - curIdx;
-        const curDeck = decks[curIdx];
-        const nxtDeck = decks[nxtIdx];
+      function runSeamlessCrossfade(fromIdx, toIdx, inMs, outMs) {
+        stopCrossfadeTimers();
         xfading = true;
+        const fromDeck = decks[fromIdx];
+        const inSec = Math.max(0.03, inMs / 1000);
+        const outSec = Math.max(0.15, outMs / 1000);
 
-        const nextTrackIdx = (trackIdx + 1) % TRACKS.length;
-        if (!nxtDeck.src || nxtDeck.getAttribute("data-tidx") !== String(nextTrackIdx)) {
-          nxtDeck.src = TRACKS[nextTrackIdx];
-          nxtDeck.setAttribute("data-tidx", String(nextTrackIdx));
-        }
-        nxtDeck.currentTime = 0;
-
-        if (sourceBound && audioCtx && deckGains[curIdx] && deckGains[nxtIdx]) {
+        if (sourceBound && audioCtx && deckGains[fromIdx] && deckGains[toIdx]) {
           const now = audioCtx.currentTime;
-          deckGains[nxtIdx].gain.cancelScheduledValues(now);
-          deckGains[nxtIdx].gain.setValueAtTime(0.0, now);
-          deckGains[curIdx].gain.cancelScheduledValues(now);
-          deckGains[curIdx].gain.setValueAtTime(deckGains[curIdx].gain.value, now);
-
-          const p = nxtDeck.play();
-          const beginRamp = function () {
-            const t0 = audioCtx.currentTime;
-            deckGains[nxtIdx].gain.setValueAtTime(0.0, t0);
-            deckGains[nxtIdx].gain.linearRampToValueAtTime(1.0, t0 + XFADE_SEC);
-            deckGains[curIdx].gain.setValueAtTime(deckGains[curIdx].gain.value, t0);
-            deckGains[curIdx].gain.linearRampToValueAtTime(0.0, t0 + XFADE_SEC);
-            activeIdx = nxtIdx;
-            trackIdx = nextTrackIdx;
-            movIdx = trackIdx % MOVEMENT_HARMONIES.length;
-            if (xfadeTimer) clearTimeout(xfadeTimer);
-            xfadeTimer = setTimeout(function () {
-              curDeck.pause();
-              curDeck.currentTime = 0;
-              xfading = false;
-            }, (XFADE_SEC + 0.25) * 1000);
-          };
-          if (p && typeof p.then === "function") {
-            p.then(beginRamp).catch(function () { xfading = false; });
-          } else {
-            beginRamp();
-          }
-        } else {
-          const targetVol = getTargetGain();
-          nxtDeck.volume = 0.0;
-          const p = nxtDeck.play();
-          const runFallback = function () {
-            const startMs = performance.now();
-            const durMs = XFADE_SEC * 1000;
-            const step = function () {
-              if (userPaused || pausedForVideo) { xfading = false; return; }
-              const frac = Math.min(1, (performance.now() - startMs) / durMs);
-              nxtDeck.volume = targetVol * frac;
-              curDeck.volume = targetVol * (1 - frac);
-              if (frac < 1) {
-                requestAnimationFrame(step);
+          const applyCurve = function (dIdx, startVal, endVal, durSec, isFadeIn) {
+            const param = deckGains[dIdx].gain;
+            const curV = Number.isFinite(param.value) ? Math.max(0, Math.min(1, param.value)) : startVal;
+            deckMix[dIdx] = endVal;
+            try {
+              if (typeof param.cancelAndHoldAtTime === "function") {
+                param.cancelAndHoldAtTime(now);
               } else {
-                curDeck.pause();
-                curDeck.currentTime = 0;
-                activeIdx = nxtIdx;
-                trackIdx = nextTrackIdx;
-                movIdx = trackIdx % MOVEMENT_HARMONIES.length;
-                xfading = false;
+                param.cancelScheduledValues(now);
+                param.setValueAtTime(curV, now);
               }
-            };
-            requestAnimationFrame(step);
+              if (typeof param.setValueCurveAtTime === "function" && durSec >= 0.12) {
+                const curve = new Float32Array(32);
+                for (let k = 0; k < 32; k += 1) {
+                  const u = k / 31;
+                  const eased = isFadeIn ? Math.sin(u * Math.PI * 0.5) : Math.cos(u * Math.PI * 0.5);
+                  curve[k] = Math.max(0, Math.min(1, isFadeIn ? (curV + (endVal - curV) * eased) : (curV * eased)));
+                }
+                param.setValueCurveAtTime(curve, now, durSec);
+              } else {
+                param.linearRampToValueAtTime(endVal, now + durSec);
+              }
+            } catch (_e) {
+              setDeckMix(dIdx, endVal, durSec);
+            }
+          };
+          applyCurve(toIdx, deckMix[toIdx], 1.0, inSec, true);
+          applyCurve(fromIdx, deckMix[fromIdx], 0.0, outSec, false);
+          xfadeTimer = setTimeout(function () {
+            xfadeTimer = null;
+            xfading = false;
+            if (fromIdx !== activeIdx) {
+              try { fromDeck.pause(); fromDeck.currentTime = 0; } catch (_e) {}
+              setDeckMix(fromIdx, 0.0, 0);
+            }
+          }, Math.max(inMs, outMs) + 90);
+          return;
+        }
+
+        const startMs = performance.now();
+        const totalMs = Math.max(inMs, outMs);
+        xfadeInterval = setInterval(function () {
+          if (userPaused || pausedForVideo) { stopCrossfadeTimers(); return; }
+          const elapsed = performance.now() - startMs;
+          const pIn = Math.min(1, elapsed / Math.max(30, inMs));
+          const pOut = Math.min(1, elapsed / Math.max(60, outMs));
+          setDeckMix(toIdx, Math.sin(pIn * Math.PI * 0.5), 0);
+          setDeckMix(fromIdx, Math.cos(pOut * Math.PI * 0.5), 0);
+          if (elapsed >= totalMs) {
+            stopCrossfadeTimers();
+            if (fromIdx !== activeIdx) {
+              try { fromDeck.pause(); fromDeck.currentTime = 0; } catch (_e) {}
+              setDeckMix(fromIdx, 0.0, 0);
+            }
+            setDeckMix(toIdx, 1.0, 0);
+          }
+        }, 35);
+      }
+
+      function scheduleAutoAdvance() {
+        if (autoAdvanceTimer) { clearTimeout(autoAdvanceTimer); autoAdvanceTimer = null; }
+        autoAdvanceTargetTs = 0;
+        const cur = getActiveDeck();
+        if (!cur || cur.paused || userPaused || pausedForVideo || autoAdvanceInFlight) return;
+        const mov = SYMPHONY_MOVEMENTS[trackIdx] || SYMPHONY_MOVEMENTS[0];
+        const remaining = mov.coreDur - (cur.currentTime || 0);
+        if (remaining <= 0.045) {
+          advanceToNextMovement(false);
+          return;
+        }
+        const delayMs = Math.max(16, Math.round((remaining - 0.022) * 1000));
+        autoAdvanceTargetTs = performance.now() + delayMs;
+        autoAdvanceTimer = setTimeout(function () {
+          autoAdvanceTimer = null;
+          autoAdvanceTargetTs = 0;
+          advanceToNextMovement(false);
+        }, delayMs);
+      }
+
+      function advanceToNextMovement(fromEnded) {
+        if (userPaused || pausedForVideo || autoAdvanceInFlight) return;
+        const curIdx = activeIdx;
+        const curDeck = decks[curIdx];
+        const mov = SYMPHONY_MOVEMENTS[trackIdx] || SYMPHONY_MOVEMENTS[0];
+        if (!fromEnded && (curDeck.paused || (curDeck.currentTime || 0) < mov.coreDur - 0.18)) {
+          scheduleAutoAdvance();
+          return;
+        }
+        autoAdvanceInFlight = true;
+        if (autoAdvanceTimer) { clearTimeout(autoAdvanceTimer); autoAdvanceTimer = null; }
+        const nextMov = (trackIdx + 1) % SYMPHONY_MOVEMENTS.length;
+        const nxtIdx = 1 - curIdx;
+        const nxtDeck = armDeckWithMovement(nxtIdx, nextMov);
+        const mySeq = ++advanceSeq;
+
+        const launch = function () {
+          if (mySeq !== advanceSeq || userPaused || pausedForVideo) {
+            autoAdvanceInFlight = false;
+            return;
+          }
+          try { nxtDeck.currentTime = 0; } catch (_e) {}
+          nxtDeck.muted = false;
+          setDeckMix(nxtIdx, 0.001, 0);
+          const p = nxtDeck.play();
+          const onStarted = function () {
+            if (mySeq !== advanceSeq) {
+              try { nxtDeck.pause(); } catch (_e) {}
+              autoAdvanceInFlight = false;
+              return;
+            }
+            activeIdx = nxtIdx;
+            trackIdx = nextMov;
+            movIdx = trackIdx % MOVEMENT_HARMONIES.length;
+            autoAdvanceInFlight = false;
+            runSeamlessCrossfade(curIdx, nxtIdx, fromEnded ? 320 : 75, fromEnded ? 180 : 2300);
+            scheduleAutoAdvance();
+            prefetchMovement((nextMov + 1) % SYMPHONY_MOVEMENTS.length);
+            syncAudioUi(true);
+          };
+          const onFailed = function () {
+            autoAdvanceInFlight = false;
+            if (mySeq === advanceSeq && !userPaused && !pausedForVideo) {
+              setDeckMix(curIdx, 1.0, 0);
+              curDeck.src = SYMPHONY_MOVEMENTS[nextMov].file;
+              deckLoadedMov[curIdx] = nextMov;
+              trackIdx = nextMov;
+              movIdx = trackIdx % MOVEMENT_HARMONIES.length;
+              curDeck.currentTime = 0;
+              curDeck.play().then(function () {
+                scheduleAutoAdvance();
+                syncAudioUi(true);
+              }).catch(function () {});
+            }
           };
           if (p && typeof p.then === "function") {
-            p.then(runFallback).catch(function () { xfading = false; });
+            p.then(onStarted).catch(onFailed);
           } else {
-            runFallback();
+            onStarted();
           }
+        };
+
+        if (nxtDeck.readyState >= 2) {
+          launch();
+        } else {
+          let fired = false;
+          const onceReady = function () {
+            if (fired) return;
+            fired = true;
+            if (advanceWaitTimer) { clearTimeout(advanceWaitTimer); advanceWaitTimer = null; }
+            nxtDeck.removeEventListener("canplay", onceReady);
+            launch();
+          };
+          nxtDeck.addEventListener("canplay", onceReady, { once: true });
+          advanceWaitTimer = setTimeout(onceReady, 2200);
         }
       }
 
-      function monitorLoopBoundary() {
-        if (document.hidden || userPaused || pausedForVideo || xfading) return;
-        const cur = getActiveDeck();
-        if (cur.paused || !cur.duration || !isFinite(cur.duration) || cur.duration < 10) return;
-        const remaining = cur.duration - cur.currentTime;
-        if (remaining <= XFADE_SEC + 0.2) {
-          triggerNextTrackCrossfade();
-        }
-      }
-      setInterval(monitorLoopBoundary, 350);
-
-      for (let di = 0; di < 2; di += 1) {
-        decks[di].addEventListener("ended", function () {
-          if (!userPaused && !pausedForVideo && !xfading && decks[activeIdx].paused) {
-            trackIdx = (trackIdx + 1) % TRACKS.length;
-            movIdx = trackIdx % MOVEMENT_HARMONIES.length;
-            decks[activeIdx].src = TRACKS[trackIdx];
-            decks[activeIdx].currentTime = 0;
-            decks[activeIdx].play().catch(function () {});
+      decks.forEach(function (deck, dIdx) {
+        deck.addEventListener("timeupdate", function () {
+          if (dIdx !== activeIdx || deck.paused) return;
+          prearmNextMovementIfReady();
+          const mov = SYMPHONY_MOVEMENTS[trackIdx] || SYMPHONY_MOVEMENTS[0];
+          const t = deck.currentTime || 0;
+          if (!autoAdvanceInFlight && t >= mov.coreDur - 0.055) {
+            advanceToNextMovement(false);
+          } else if (!autoAdvanceInFlight && !userPaused && !pausedForVideo) {
+            const expectedTs = performance.now() + (mov.coreDur - t) * 1000;
+            if (!autoAdvanceTimer || Math.abs(expectedTs - autoAdvanceTargetTs) > 250) {
+              scheduleAutoAdvance();
+            }
           }
         });
-      }
+        deck.addEventListener("ended", function () {
+          if (dIdx !== activeIdx) {
+            setDeckMix(dIdx, 0.0, 0);
+            return;
+          }
+          if (!userPaused && !pausedForVideo && !autoAdvanceInFlight) {
+            advanceToNextMovement(true);
+          }
+        });
+      });
+
+      document.addEventListener("visibilitychange", function () {
+        if (!document.hidden && !getActiveDeck().paused && !userPaused && !pausedForVideo) {
+          scheduleAutoAdvance();
+        }
+      });
 
       function startMusic(fromUserGesture) {
         if ((userPaused || pausedForVideo) && !fromUserGesture) return;
@@ -3089,55 +3303,51 @@
         if (!cur.paused && unlockDone) return;
         playPending = true;
         cur.preload = "auto";
-        if (fromUserGesture) {
-          ensureAnalyser();
-          if (audioCtx && audioCtx.state === "suspended") {
-            audioCtx.resume().catch(function () {});
-          }
-        }
-        if (sourceBound && audioCtx && deckGains[activeIdx]) {
-          const now = audioCtx.currentTime;
-          deckGains[activeIdx].gain.cancelScheduledValues(now);
-          deckGains[activeIdx].gain.setValueAtTime(1.0, now);
-          if (deckGains[1 - activeIdx]) {
-            deckGains[1 - activeIdx].gain.cancelScheduledValues(now);
-            deckGains[1 - activeIdx].gain.setValueAtTime(0.0, now);
-          }
-        }
-        applyGainSmooth(getTargetGain());
-        const p = cur.play();
-        if (p && typeof p.then === "function") {
-          p.then(function () {
+
+        const doPlay = function () {
+          setDeckMix(activeIdx, 1.0, 0);
+          setDeckMix(1 - activeIdx, 0.0, 0);
+          applyGainSmooth(getTargetGain(), 0.04);
+          const p = cur.play();
+          if (p && typeof p.then === "function") {
+            p.then(function () {
+              playPending = false;
+              unlockDone = true;
+              userPaused = false;
+              teardownUnlockListeners();
+              prefetchMovement((trackIdx + 1) % SYMPHONY_MOVEMENTS.length);
+              scheduleAutoAdvance();
+              syncAudioUi(true);
+            }).catch(function () {
+              playPending = false;
+              syncAudioUi(false);
+            });
+          } else {
             playPending = false;
             unlockDone = true;
-            userPaused = false;
-            if (!sourceBound) {
-              ensureAnalyser();
-              if (audioCtx && audioCtx.state === "suspended") {
-                audioCtx.resume().catch(function () {});
-              }
-              applyGainSmooth(getTargetGain());
-            }
-            decks[1 - activeIdx].preload = "auto";
-            teardownUnlockListeners();
+            scheduleAutoAdvance();
             syncAudioUi(true);
-          }).catch(function () {
-            playPending = false;
-            syncAudioUi(false);
-          });
+          }
+        };
+
+        if (fromUserGesture && !sourceBound && !IS_MOBILE_AUDIO) {
+          prepareAudioEngineOnGesture().then(doPlay);
         } else {
-          playPending = false;
+          if (fromUserGesture && audioCtx && audioCtx.state === "suspended") {
+            audioCtx.resume().catch(function () {});
+          }
+          doPlay();
         }
       }
 
       function pauseAllDecks() {
-        if (xfadeTimer) {
-          clearTimeout(xfadeTimer);
-          xfadeTimer = null;
-        }
-        xfading = false;
+        cancelAutoAdvance();
+        stopCrossfadeTimers();
+        advanceSeq += 1;
         decks[0].pause();
         decks[1].pause();
+        setDeckMix(1 - activeIdx, 0.0, 0);
+        setDeckMix(activeIdx, 1.0, 0);
         syncAudioUi(false);
       }
 
@@ -3164,21 +3374,21 @@
       if (audioVol) {
         audioVol.addEventListener("input", function () {
           const val = getTargetGain();
-          applyGainSmooth(val);
+          applyGainSmooth(val, 0.03);
           if (val > 0 && getActiveDeck().paused && !userPaused && !pausedForVideo) {
             startMusic(true);
           }
         }, { passive: true });
       }
 
-      /* Auto-start cleanly once on first visitor interaction */
+      /* Auto-start cleanly once on first visitor interaction (never hot-patch AudioContext on wheel) */
       function autoUnlockAudio(ev) {
         if (unlockDone || userPaused || pausedForVideo || playPending) return;
         if (ev && ev.target && ev.target.closest && ev.target.closest("#showcaseVideo, #sbToggle")) {
           teardownUnlockListeners();
           return;
         }
-        startMusic(false);
+        startMusic(true);
       }
       function wheelUnlockAudio() {
         if (unlockDone || userPaused || pausedForVideo || playPending) return;
@@ -3308,8 +3518,18 @@
       const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       const reducedMotion = reduceMotion;
 
-      /* Shared Music Pulse and Pointer Tracking for Rio-Antirrio Bridge Horizon */
+      /* Shared Music Pulse, Scroll Yielding, Modal Guard and Pointer Tracking */
       window.__UOP_COSMOS_READY = true;
+      let scrollYieldUntil = 0;
+      window.addEventListener("scroll", function () {
+        scrollYieldUntil = performance.now() + 90;
+      }, { passive: true });
+      window.__uopIsScrollYielding = function () {
+        return performance.now() < scrollYieldUntil;
+      };
+      window.__isAnyModalOpen = function () {
+        return Boolean((lb && lb.classList.contains("open")) || (msModal && msModal.classList.contains("open")));
+      };
       const MUSIC_PULSE = PULSE;
       const POINTER_POS = { x: -9999, y: -9999, active: false };
       window.addEventListener("pointermove", function (ev) {
@@ -3367,12 +3587,12 @@
         if (!canvas || !ctx) return;
         cw = window.innerWidth;
         ch = window.innerHeight;
-        dpr = Math.min(window.devicePixelRatio || 1, cw >= 2560 ? 1.25 : (cw >= 1024 ? 2 : 1.5));
+        dpr = Math.min(window.devicePixelRatio || 1, cw <= 768 ? 1 : 1.25);
         canvas.width = Math.round(cw * dpr);
         canvas.height = Math.round(ch * dpr);
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-        const nodeCount = cw < 700 ? 22 : 34;
+        const nodeCount = cw < 700 ? 20 : 30;
         nodes = [];
         for (let i = 0; i < nodeCount; i += 1) {
           nodes.push({
@@ -3386,7 +3606,7 @@
           });
         }
 
-        const starCount = cw < 700 ? 48 : 88;
+        const starCount = cw < 700 ? 44 : 76;
         stars = [];
         for (let i = 0; i < starCount; i += 1) {
           stars.push({
@@ -3402,6 +3622,7 @@
       }
 
       let lastT = 0;
+      let lastCosmosPaintMs = 0;
       function updatePulse(nowSec) {
         if (lastT && Math.abs(nowSec - lastT) < 0.002) return;
         const dtSec = lastT ? Math.min(0.05, Math.max(0.004, nowSec - lastT)) : 0.0167;
@@ -3410,29 +3631,24 @@
         const curDeck = getActiveDeck();
         const isPlaying = !curDeck.paused && !curDeck.muted && getTargetGain() > 0.001;
         PULSE.playing = isPlaying;
-        if (isPlaying && curDeck.duration && isFinite(curDeck.duration)) {
-          if (!xfading && (curDeck.duration - curDeck.currentTime) <= XFADE_SEC + 0.15) {
-            triggerNextTrackCrossfade();
-          }
-        }
 
         let tBass = 0.09 + 0.045 * Math.sin(nowSec * 0.85);
         let tMid = 0.09 + 0.045 * Math.sin(nowSec * 1.12 + 1.2);
         let tHigh = 0.08 + 0.05 * Math.sin(nowSec * 1.45 + 2.1);
         let usedFFT = false;
 
-        if (isPlaying && analyser && freqBins) {
+        if (isPlaying && analyser && freqBins && audioCtx && audioCtx.state === "running") {
           analyser.getByteFrequencyData(freqBins);
           let bSum = 0;
           let mSum = 0;
           let hSum = 0;
-          for (let i = 1; i <= 5; i += 1) bSum += freqBins[i];
-          for (let i = 6; i <= 18; i += 1) mSum += freqBins[i];
-          for (let i = 19; i <= 44; i += 1) hSum += freqBins[i];
-          const bN = bSum / (5 * 255);
-          const mN = mSum / (13 * 255);
-          const hN = hSum / (26 * 255);
-          if (bN + mN + hN > 0.02) {
+          for (let i = 1; i <= 7; i += 1) bSum += freqBins[i];
+          for (let i = 8; i <= 28; i += 1) mSum += freqBins[i];
+          for (let i = 29; i <= 72; i += 1) hSum += freqBins[i];
+          const bN = bSum / (7 * 255);
+          const mN = mSum / (21 * 255);
+          const hN = hSum / (44 * 255);
+          if (bN + mN + hN > 0.018) {
             usedFFT = true;
             tBass = Math.min(1, bN * 1.65);
             tMid = Math.min(1, mN * 1.85);
@@ -3463,18 +3679,13 @@
         PULSE.phase = (PULSE.phase + (0.014 + PULSE.energy * 0.044) * dtFrames) % (Math.PI * 2000);
         PULSE.ringPhase = (PULSE.ringPhase + (0.009 + PULSE.energy * 0.032) * dtFrames) % (Math.PI * 2000);
 
-        if (frameTick % 2 === 0) {
-          if (eqBars.length === 5) {
-            const vals = isPlaying
-              ? [PULSE.bass, (PULSE.bass + PULSE.mid) * 0.58, PULSE.mid, (PULSE.mid + PULSE.high) * 0.62, PULSE.high]
-              : [0.18, 0.24, 0.20, 0.26, 0.18];
-            for (let i = 0; i < 5; i += 1) {
-              const sy = (0.20 + Math.min(1, vals[i]) * 0.80).toFixed(3);
-              eqBars[i].style.transform = "scaleY(" + sy + ")";
-            }
-          }
-          if (bgImgEl && !reducedMotion) {
-            bgImgEl.style.opacity = (0.38 + PULSE.energy * 0.24).toFixed(3);
+        if (frameTick % 2 === 0 && eqBars.length === 5) {
+          const vals = isPlaying
+            ? [PULSE.bass, (PULSE.bass + PULSE.mid) * 0.58, PULSE.mid, (PULSE.mid + PULSE.high) * 0.62, PULSE.high]
+            : [0.18, 0.24, 0.20, 0.26, 0.18];
+          for (let i = 0; i < 5; i += 1) {
+            const sy = (0.20 + Math.min(1, vals[i]) * 0.80).toFixed(3);
+            eqBars[i].style.transform = "scaleY(" + sy + ")";
           }
         }
       }
@@ -3539,6 +3750,30 @@
       function renderFrame(ts) {
         cosmosRafId = 0;
         if (!ctx || document.hidden) return;
+        const scheduleNext = function () {
+          if (!document.hidden && (!reducedMotion || PULSE.playing)) {
+            cosmosRafId = requestAnimationFrame(renderFrame);
+          }
+        };
+        /* Yield GPU when dialog is open, showcase video is playing, or fast scrolling */
+        if (window.__isAnyModalOpen && window.__isAnyModalOpen()) {
+          setTimeout(scheduleNext, 260);
+          return;
+        }
+        if (showcaseVideo && !showcaseVideo.paused && !showcaseVideo.ended) {
+          setTimeout(scheduleNext, 260);
+          return;
+        }
+        if (window.__uopIsScrollYielding && window.__uopIsScrollYielding()) {
+          setTimeout(scheduleNext, 55);
+          return;
+        }
+        const minInterval = cw <= 768 ? 48 : 26;
+        if (lastCosmosPaintMs && ts - lastCosmosPaintMs < minInterval) {
+          scheduleNext();
+          return;
+        }
+        lastCosmosPaintMs = ts;
         frameTick += 1;
         const nowSec = ts * 0.001;
         updatePulse(nowSec);
@@ -3650,18 +3885,9 @@
               const d = Math.sqrt(d2);
               const prox = 1 - d / maxDist;
               const col = harm.edges[(i + j) % harm.edges.length];
-              const op = Math.min(0.86, prox * (0.28 + eGlow * 0.38 + beatBoost * 0.16));
-              const cA = typeof a.col === "string" ? a.col : (col[0] + "," + col[1] + "," + col[2]);
-              const cB = typeof b.col === "string" ? b.col : (col[0] + "," + col[1] + "," + col[2]);
-              const midR = Math.min(255, Math.round(col[0] * 0.72 + 72));
-              const midG = Math.min(255, Math.round(col[1] * 0.74 + 66));
-              const midB = Math.min(255, Math.round(col[2] * 0.76 + 58));
-              const eg = ctx.createLinearGradient(a.x, a.y, b.x, b.y);
-              eg.addColorStop(0.0, "rgba(" + cA + "," + (op * 0.96).toFixed(3) + ")");
-              eg.addColorStop(0.5, "rgba(" + midR + "," + midG + "," + midB + "," + Math.min(0.92, op * 1.12).toFixed(3) + ")");
-              eg.addColorStop(1.0, "rgba(" + cB + "," + (op * 0.96).toFixed(3) + ")");
-              ctx.strokeStyle = eg;
-              ctx.lineWidth = 1.22 + prox * (1.18 + eGlow * 1.25);
+              const op = Math.min(0.84, prox * (0.28 + eGlow * 0.36 + beatBoost * 0.14));
+              ctx.strokeStyle = "rgba(" + col[0] + "," + col[1] + "," + col[2] + "," + op.toFixed(3) + ")";
+              ctx.lineWidth = 1.2 + prox * (1.1 + eGlow * 1.15);
               const bend = (0.24 + eGlow * 0.10) * Math.sin(PULSE.ringPhase * 0.36 + (i + j) * 0.65);
               const mx = (a.x + b.x) * 0.5 - dy * bend;
               const my = (a.y + b.y) * 0.5 + dx * bend;
