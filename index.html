@@ -3794,6 +3794,36 @@
         showcaseVideo.addEventListener("volumechange", syncVideoAudioDucking);
       }
 
+      /* Launch native PC Microsoft Store app directly on Windows 10 & 11 (fallback to web listing) */
+      const msStoreHeroCta = document.getElementById("msStoreHeroCta");
+      if (msStoreHeroCta) {
+        msStoreHeroCta.addEventListener("click", function (ev) {
+          if (ev.button !== 0 || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
+          const isWin = /Windows/i.test(navigator.userAgent || "") || (navigator.userAgentData && navigator.userAgentData.platform === "Windows");
+          if (!isWin) return;
+          ev.preventDefault();
+          let appLaunched = false;
+          const cleanup = function () {
+            appLaunched = true;
+            window.removeEventListener("blur", cleanup);
+            document.removeEventListener("visibilitychange", onVis);
+          };
+          const onVis = function () {
+            if (document.hidden) cleanup();
+          };
+          window.addEventListener("blur", cleanup, { once: true });
+          document.addEventListener("visibilitychange", onVis);
+          window.location.href = "ms-windows-store://pdp/?ProductId=9N9HP8H36KK4";
+          setTimeout(function () {
+            window.removeEventListener("blur", cleanup);
+            document.removeEventListener("visibilitychange", onVis);
+            if (!appLaunched && !document.hidden) {
+              window.open("https://apps.microsoft.com/detail/9N9HP8H36KK4", "_blank", "noopener,noreferrer");
+            }
+          }, 1600);
+        });
+      }
+
       /* Image viewer dialog */
       const lb = document.getElementById("shotLightbox");
       const lbImg = document.getElementById("lbImg");
