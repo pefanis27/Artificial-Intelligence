@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum (v14.0)</title>
-  <meta name="description" content="Open bilingual (EL &amp; EN) university ecosystem for Artificial Intelligence, Deep Learning, LLMs, Computer Vision MLOps, Radio Astronomy &amp; Quantum Computing. Free Windows 10 &amp; 11 Desktop Edition (v14.0), Microsoft Security Intelligence Verified." />
+  <meta name="description" content="Open bilingual (EL &amp; EN) university ecosystem for Artificial Intelligence, Deep Learning, LLMs, Computer Vision MLOps, Radio Astronomy &amp; Quantum Computing. Official Microsoft Store Windows 10 &amp; 11 Edition (9N9HP8H36KK4, v14.0), Microsoft Security Intelligence Verified." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://pefanis27.github.io/Artificial-Intelligence/" />
-  <meta property="og:title" content="Open Portal: Artificial Intelligence (v14.0), Windows 11 &amp; 10 Desktop, Microsoft Defender Verified" />
-  <meta property="og:description" content="Free bilingual (EL &amp; EN) Windows 11 &amp; 10 Desktop Edition, officially verified by Microsoft Security Intelligence (Microsoft Defender Antivirus &amp; SmartScreen)." />
+  <meta property="og:title" content="Open Portal: Artificial Intelligence (v14.0), Official Microsoft Store Windows 11 &amp; 10 Edition" />
+  <meta property="og:description" content="Free bilingual (EL &amp; EN) Windows 11 &amp; 10 Edition, officially published on Microsoft Store (9N9HP8H36KK4) and verified by Microsoft Security Intelligence." />
   <meta property="og:image" content="https://pefanis27.github.io/Artificial-Intelligence/assets/og-linkedin-microsoft-v14.jpg" />
   <meta property="og:image:secure_url" content="https://pefanis27.github.io/Artificial-Intelligence/assets/og-linkedin-microsoft-v14.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
@@ -606,8 +606,8 @@
     .ms-left {
       display: flex;
       align-items: center;
-      gap: 18px;
-      flex: 1 1 560px;
+      gap: 16px;
+      flex: 1 1 500px;
       min-width: 0;
     }
 
@@ -665,7 +665,7 @@
     }
 
     .ms-head-row h1 {
-      font-size: clamp(20px, 2.3vw, 27px);
+      font-size: clamp(19px, 1.9vw, 23.5px);
       font-weight: 800;
       color: #ffffff;
       letter-spacing: -0.015em;
@@ -720,11 +720,11 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 5px 11px;
+      padding: 5px 10px;
       border-radius: 9px;
       background: rgba(5, 17, 42, 0.86);
       font-family: var(--sans);
-      font-size: 11.8px;
+      font-size: 11.2px;
       font-weight: 600;
       cursor: pointer;
       transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
@@ -734,6 +734,99 @@
     .wdsi-chip.cy { border: 1px solid rgba(0, 229, 255, 0.56); color: #bff6ff; }
     .wdsi-chip.gd { border: 1px solid rgba(255, 204, 82, 0.52); color: #ffe59e; }
     .wdsi-chip:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0, 229, 255, 0.24); color: #ffffff; }
+
+    .ms-right {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 7px;
+      flex-shrink: 0;
+    }
+
+    .cta-ms-store {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      gap: 13px;
+      padding: 12px 20px 12px 14px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, rgba(11, 44, 92, 0.96), rgba(5, 20, 48, 0.98));
+      border: 2px solid transparent;
+      background-clip: padding-box;
+      box-shadow:
+        0 0 0 2px rgba(255, 214, 102, 0.84),
+        0 10px 30px rgba(0, 229, 255, 0.28),
+        0 0 28px rgba(255, 214, 102, 0.26);
+      color: #ffffff;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cta-ms-store:hover,
+    .cta-ms-store:focus-visible {
+      transform: translateY(-2px);
+      box-shadow:
+        0 0 0 2px #54f0b8,
+        0 14px 36px rgba(0, 229, 255, 0.44),
+        0 0 36px rgba(255, 214, 102, 0.42);
+      color: #ffffff;
+      outline: none;
+    }
+
+    .cta-ms-store::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+      transform: translateX(-160%) skewX(-22deg);
+      animation: sheenSweep 3.4s ease-in-out infinite;
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    .ms-store-ico {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(255, 214, 102, 0.14);
+      border: 1.5px solid rgba(255, 214, 102, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 0 16px rgba(255, 214, 102, 0.36);
+    }
+
+    .ms-store-kicker {
+      font-size: 9.8px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #8fffd9;
+    }
+
+    .ms-store-main {
+      font-size: 15.5px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: #ffffff;
+    }
+
+    .ms-store-sub {
+      font-size: 11.2px;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .ms-store-note {
+      text-align: center;
+      font-size: 11.2px;
+      font-weight: 600;
+      color: #a8f8df;
+    }
 
     /* 2. Windows Setup Download Panel */
     .dl-panel {
@@ -1888,12 +1981,16 @@
       .pdf-card { grid-template-columns: 1fr; }
       .pdf-cover-link { max-width: 280px; margin: 0 auto; }
       .gallery-grid, .pillars-grid, .two-col, .ref-grid, .wfr-steps { grid-template-columns: 1fr; }
-      .dl-actions { width: 100%; }
-      .cta-download { justify-content: center; }
+      .dl-actions, .ms-right { width: 100%; }
+      .cta-download, .cta-ms-store { justify-content: center; }
+    }
+
+    @media (max-width: 520px) {
+      .ms-left { flex-direction: column; align-items: flex-start; gap: 12px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .dl-arrow-svg, .cta-download::after, .pulse-dot, .eq-bars i {
+      .dl-arrow-svg, .cta-download::after, .cta-ms-store::after, .pulse-dot, .eq-bars i {
         animation: none !important;
       }
     }
@@ -1990,18 +2087,37 @@
           </div>
 
           <div class="ms-copy">
-            <span class="ms-kicker" data-i18n="ms_kicker">ΕΠΙΣΗΜΗ ΕΠΑΛΗΘΕΥΣΗ MICROSOFT SECURITY INTELLIGENCE (WINDOWS 10 &amp; 11)</span>
+            <span class="ms-kicker" data-i18n="ms_kicker">ΕΠΙΣΗΜΗ ΕΚΔΟΣΗ MICROSOFT STORE &amp; ΕΠΑΛΗΘΕΥΣΗ MICROSOFT (WINDOWS 10 &amp; 11)</span>
             <div class="ms-head-row">
-              <h1>Microsoft Defender Verified</h1>
+              <h1>Microsoft Store &amp; Defender Verified</h1>
               <span class="verified-pill"><span class="pulse-dot" aria-hidden="true"></span><span>NO MALWARE DETECTED</span></span>
             </div>
-            <p class="ms-sub" data-i18n="ms_sub">Επαληθευμένο από το Microsoft Defender Antivirus (Windows 11) και το Microsoft Defender SmartScreen, ελεύθερη δίγλωσση έκδοση (EL &amp; EN).</p>
+            <p class="ms-sub" data-i18n="ms_sub">Επίσημα διαθέσιμο στο Microsoft Store (Store ID 9N9HP8H36KK4, χωρίς ειδοποίηση SmartScreen, με αυτόματες ενημερώσεις) και επαληθευμένο από το Microsoft Defender Antivirus (Windows 11) και SmartScreen, ελεύθερη δίγλωσση έκδοση (EL &amp; EN).</p>
             <div class="ms-links-row">
               <button type="button" class="wdsi-chip em" id="btnReportAv" data-report-tab="av" data-i18n="wdsi_av">Αναφορά Defender Antivirus (Windows 11)</button>
               <button type="button" class="wdsi-chip cy" id="btnReportSs" data-report-tab="ss" data-i18n="wdsi_ss">Αναφορά Defender SmartScreen</button>
-              <span class="wdsi-chip gd" style="cursor:default" data-i18n="wdsi_ver">Έκδοση 14.0, Windows 10 &amp; 11</span>
+              <a class="wdsi-chip gd" href="https://apps.microsoft.com/detail/9N9HP8H36KK4" target="_blank" rel="noopener noreferrer" data-i18n="wdsi_ver">Microsoft Store ID: 9N9HP8H36KK4</a>
             </div>
           </div>
+        </div>
+
+        <div class="ms-right">
+          <a class="cta-ms-store" id="msStoreHeroCta" href="https://apps.microsoft.com/detail/9N9HP8H36KK4" target="_blank" rel="noopener noreferrer" aria-label="Get Open Portal: Artificial Intelligence from Microsoft Store (9N9HP8H36KK4)">
+            <span class="ms-store-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <rect x="1.5" y="1.5" width="9.8" height="9.8" rx="1.5" fill="#F25022" />
+                <rect x="12.7" y="1.5" width="9.8" height="9.8" rx="1.5" fill="#7FBA00" />
+                <rect x="1.5" y="12.7" width="9.8" height="9.8" rx="1.5" fill="#00A4EF" />
+                <rect x="12.7" y="12.7" width="9.8" height="9.8" rx="1.5" fill="#FFB900" />
+              </svg>
+            </span>
+            <span class="cta-text">
+              <span class="ms-store-kicker">MICROSOFT STORE</span>
+              <span class="ms-store-main" data-i18n="ms_cta_main">ΛΗΨΗ ΑΠΟ STORE</span>
+              <span class="ms-store-sub" data-i18n="ms_cta_sub">Windows 10 &amp; 11, Αυτόματες Ενημερώσεις</span>
+            </span>
+          </a>
+          <span class="ms-store-note" data-i18n="ms_cta_note">Επίσημη υπογραφή Microsoft, χωρίς SmartScreen</span>
         </div>
       </div>
     </section>
@@ -2076,7 +2192,7 @@
             </div>
           </div>
         </div>
-        <div class="wfr-foot" data-i18n="wfr_foot">Η ειδοποίηση εμφανίζεται μόνο μία φορά κατά την εγκατάσταση. Στη συνέχεια το Open Portal: Artificial Intelligence ανοίγει κανονικά χωρίς καμία προειδοποίηση.</div>
+        <div class="wfr-foot" data-i18n="wfr_foot">Η ειδοποίηση αφορά μόνο τον απευθείας εγκαταστάτη GitHub και εμφανίζεται μία φορά. Για εγκατάσταση χωρίς καμία ειδοποίηση SmartScreen και με αυτόματες ενημερώσεις, επιλέξτε την επίσημη έκδοση στο Microsoft Store (9N9HP8H36KK4) επάνω.</div>
       </div>
     </section>
 
@@ -2333,6 +2449,10 @@
       </article>
 
       <div class="ref-grid">
+        <a class="ref-pill" href="https://apps.microsoft.com/detail/9N9HP8H36KK4" target="_blank" rel="noopener noreferrer">
+          <span class="ref-k">Microsoft Store (Windows 10 &amp; 11)</span>
+          <span class="ref-v">apps.microsoft.com/detail/9N9HP8H36KK4</span>
+        </a>
         <a class="ref-pill" href="https://artificial-intelligence-uop.pages.dev/" target="_blank" rel="noopener noreferrer">
           <span class="ref-k">Web Portal (EL &amp; EN)</span>
           <span class="ref-v">artificial-intelligence-uop.pages.dev</span>
@@ -2397,6 +2517,8 @@
         <p class="ft-line2" data-i18n="ft_line2">Τμήμα Ηλεκτρολόγων Μηχανικών και Μηχανικών Υπολογιστών, Πανεπιστήμιο Πελοποννήσου, Πάτρα</p>
 
         <p class="footer-links-row">
+          <a href="https://apps.microsoft.com/detail/9N9HP8H36KK4" target="_blank" rel="noopener noreferrer">Microsoft Store (9N9HP8H36KK4)</a>
+          <span class="ft-sep" aria-hidden="true">,</span>
           <a href="https://artificial-intelligence-uop.pages.dev/" target="_blank" rel="noopener noreferrer">artificial-intelligence-uop.pages.dev</a>
           <span class="ft-sep" aria-hidden="true">,</span>
           <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="ft_dl_link">Λήψη Windows Setup (v14.0)</a>
@@ -2465,11 +2587,14 @@
           nav_pillars: "Ενότητες",
           nav_access: "Οδηγίες & Πηγές",
           music_label: "Μουσική",
-          ms_kicker: "ΕΠΙΣΗΜΗ ΕΠΑΛΗΘΕΥΣΗ MICROSOFT SECURITY INTELLIGENCE (WINDOWS 10 & 11)",
-          ms_sub: "Επαληθευμένο από το Microsoft Defender Antivirus (Windows 11) και το Microsoft Defender SmartScreen, ελεύθερη δίγλωσση έκδοση (EL & EN).",
+          ms_kicker: "ΕΠΙΣΗΜΗ ΕΚΔΟΣΗ MICROSOFT STORE & ΕΠΑΛΗΘΕΥΣΗ MICROSOFT (WINDOWS 10 & 11)",
+          ms_sub: "Επίσημα διαθέσιμο στο Microsoft Store (Store ID 9N9HP8H36KK4, χωρίς ειδοποίηση SmartScreen, με αυτόματες ενημερώσεις) και επαληθευμένο από το Microsoft Defender Antivirus (Windows 11) και SmartScreen, ελεύθερη δίγλωσση έκδοση (EL & EN).",
           wdsi_av: "Αναφορά Defender Antivirus (Windows 11)",
           wdsi_ss: "Αναφορά Defender SmartScreen",
-          wdsi_ver: "Έκδοση 14.0, Windows 10 & 11",
+          wdsi_ver: "Microsoft Store ID: 9N9HP8H36KK4",
+          ms_cta_main: "ΛΗΨΗ ΑΠΟ STORE",
+          ms_cta_sub: "Windows 10 & 11, Αυτόματες Ενημερώσεις",
+          ms_cta_note: "Επίσημη υπογραφή Microsoft, χωρίς SmartScreen",
           dl_kicker: "ΑΠΕΥΘΕΙΑΣ ΟΔΗΓΟΣ ΕΓΚΑΤΑΣΤΑΣΗΣ WINDOWS 10 & 11 (ΕΚΔΟΣΗ 14.0)",
           dl_sub: "Ελεύθερη δίγλωσση έκδοση (EL & EN) για Windows 10 & 11, εγκατάσταση στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή και πρωτότυπη μουσική.",
           btn_dl_sha: "Λήψη αρχείου SHA-256",
@@ -2480,7 +2605,7 @@
           wfr_s1_d: "Επιλέξτε τον σύνδεσμο στο μπλε παράθυρο του Microsoft Defender SmartScreen.",
           wfr_s2_t: "«Εκτέλεση ούτως ή άλλως» (Run anyway)",
           wfr_s2_d: "Ο οδηγός εγκατάστασης ανοίγει κανονικά και ολοκληρώνεται καθαρά στον φάκελο χρήστη.",
-          wfr_foot: "Η ειδοποίηση εμφανίζεται μόνο μία φορά κατά την εγκατάσταση. Στη συνέχεια το Open Portal: Artificial Intelligence ανοίγει κανονικά χωρίς καμία προειδοποίηση.",
+          wfr_foot: "Η ειδοποίηση αφορά μόνο τον απευθείας εγκαταστάτη GitHub και εμφανίζεται μία φορά. Για εγκατάσταση χωρίς καμία ειδοποίηση SmartScreen και με αυτόματες ενημερώσεις, επιλέξτε την επίσημη έκδοση στο Microsoft Store (9N9HP8H36KK4) επάνω.",
           cta_main: "ΛΗΨΗ SETUP",
           cta_sub: "Windows 10 & 11, Ελεύθερη Έκδοση",
           btn_release: "Σελίδα Έκδοσης v14.0",
@@ -2557,11 +2682,14 @@
           nav_pillars: "Architecture",
           nav_access: "Guide & Links",
           music_label: "Music",
-          ms_kicker: "OFFICIAL MICROSOFT SECURITY INTELLIGENCE VERIFICATION (WINDOWS 10 & 11)",
-          ms_sub: "Verified clean by Microsoft Defender Antivirus (Windows 11) and Microsoft Defender SmartScreen, free bilingual desktop edition (EL & EN).",
+          ms_kicker: "OFFICIAL MICROSOFT STORE EDITION & MICROSOFT VERIFICATION (WINDOWS 10 & 11)",
+          ms_sub: "Officially published on Microsoft Store (Store ID 9N9HP8H36KK4, no SmartScreen prompt, automatic updates) and verified clean by Microsoft Defender Antivirus (Windows 11) and SmartScreen, free bilingual desktop edition (EL & EN).",
           wdsi_av: "Defender Antivirus Report (Windows 11)",
           wdsi_ss: "Defender SmartScreen Report",
-          wdsi_ver: "Version 14.0, Windows 10 & 11",
+          wdsi_ver: "Microsoft Store ID: 9N9HP8H36KK4",
+          ms_cta_main: "GET FROM STORE",
+          ms_cta_sub: "Windows 10 & 11, Automatic Updates",
+          ms_cta_note: "Microsoft-signed install, no SmartScreen",
           dl_kicker: "DIRECT WINDOWS 10 & 11 DESKTOP INSTALLER (VERSION 14.0)",
           dl_sub: "Free bilingual desktop edition (EL & EN) for Windows 10 & 11, clean user-folder installation without administrator privileges and original music.",
           btn_dl_sha: "Download SHA-256 File",
@@ -2572,7 +2700,7 @@
           wfr_s1_d: "Select the More info link inside the blue Microsoft Defender SmartScreen window.",
           wfr_s2_t: "Run anyway",
           wfr_s2_d: "The installation wizard launches normally and installs cleanly inside your user folder.",
-          wfr_foot: "The prompt appears only once during installation. Afterwards, Open Portal: Artificial Intelligence launches normally without warnings.",
+          wfr_foot: "The prompt applies only to the direct GitHub installer and appears once. For Microsoft-signed installation with zero SmartScreen prompt and automatic updates, choose the official Microsoft Store edition (9N9HP8H36KK4) above.",
           cta_main: "DOWNLOAD SETUP",
           cta_sub: "Windows 10 & 11, Free Edition",
           btn_release: "Release v14.0 Page",

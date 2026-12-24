@@ -1,4 +1,8 @@
 <div align="center">
+  <a href="https://apps.microsoft.com/detail/9N9HP8H36KK4">
+    <img src="./assets/microsoft-store-cta.svg" alt="Official Microsoft Store Edition (Windows 10 and 11), Επίσημη Έκδοση Microsoft Store: Open Portal: Artificial Intelligence, Store ID 9N9HP8H36KK4" width="100%" />
+  </a>
+  <br />
   <a href="./assets/ms-report-defender-av.png">
     <img src="./assets/microsoft-verification-panel.png" alt="Microsoft Security Intelligence Verified (EL & EN): No Malware Detected, Επαληθευμένο από τη Microsoft" width="100%" />
   </a>
@@ -7,6 +11,7 @@
     <img src="./assets/download-windows-setup-cta.svg" alt="Direct Windows 10 and 11 Installer (v14.0), Οδηγός Εγκατάστασης Windows: OpenPortalAI_14.0.0.0_x64_Setup.exe, SHA-256: f6d8b5322637cad11761502e86643b875560996b70fe76c32ea5946e4e894857" width="100%" />
   </a>
   <p>
+    <a href="https://apps.microsoft.com/detail/9N9HP8H36KK4"><img src="https://img.shields.io/badge/Microsoft_Store-9N9HP8H36KK4_(Official)-10b981?style=flat-square&labelColor=061534&logo=windows&logoColor=ffd666" alt="Official Microsoft Store Edition" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_(EN)-Launch_Now-00b4d8?style=flat-square&labelColor=061534" alt="Open Portal EN" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Open_Portal_(EL)-Ελληνικά-10b981?style=flat-square&labelColor=061534" alt="Open Portal EL" /></a>
     <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/download/v14.0/OpenPortalAI_14.0.0.0_x64_Setup.exe"><img src="https://img.shields.io/badge/Windows_Setup-Λήψη_.exe_(v14.0)-0078d4?style=flat-square&labelColor=061534&logo=windows&logoColor=38d9ff" alt="Direct Windows Setup Download" /></a>
@@ -228,6 +233,7 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
   </tbody>
 </table>
 
+* **Official Microsoft Store Edition (Windows 10 & 11, Store ID `9N9HP8H36KK4`), Επίσημη Έκδοση Microsoft Store:** https://apps.microsoft.com/detail/9N9HP8H36KK4
 * **Official Open Portal (`EL & EN`), Επίσημη Διαδικτυακή Πύλη:** https://artificial-intelligence-uop.pages.dev/ and https://artificial-intelligence-uop.pages.dev/?lang=el
 * **Windows 10 & 11 Desktop Installer (`v14.0`), Οδηγός Εγκατάστασης Windows:** https://github.com/pefanis27/Artificial-Intelligence/releases/latest
 * **Microsoft Defender Antivirus & SmartScreen Reports (WDSI, `No malware detected`):** [Defender Antivirus Report (Win 11, `2d25917a-34a4-4cc6-a46d-7e5dc767d562`)](./assets/ms-report-defender-av.png), [Official WDSI Record](https://www.microsoft.com/en-us/wdsi/submission/2d25917a-34a4-4cc6-a46d-7e5dc767d562), and [Defender SmartScreen Report](./assets/ms-report-smartscreen.png)
