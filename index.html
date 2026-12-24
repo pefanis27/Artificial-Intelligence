@@ -736,9 +736,19 @@
     .ms-right {
       display: flex;
       flex-direction: column;
-      align-items: stretch;
-      gap: 7px;
+      align-items: center;
+      gap: 8px;
       flex-shrink: 0;
+    }
+
+    @keyframes msOrbitSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes msStarPulse {
+      0%, 100% { opacity: 0.72; transform: scale(0.96); }
+      50% { opacity: 1; transform: scale(1.04); }
     }
 
     .cta-ms-store {
@@ -746,27 +756,33 @@
       overflow: hidden;
       display: inline-flex;
       align-items: center;
-      gap: 13px;
-      padding: 12px 20px 12px 14px;
-      border-radius: 15px;
-      background: linear-gradient(135deg, rgba(11, 44, 92, 0.96), rgba(5, 20, 48, 0.98));
+      gap: 15px;
+      padding: 11px 20px 11px 13px;
+      border-radius: 18px;
       border: 2px solid transparent;
-      background-clip: padding-box;
+      background:
+        radial-gradient(circle at 14% 50%, rgba(0, 229, 255, 0.24), transparent 52%),
+        radial-gradient(circle at 84% 50%, rgba(255, 209, 102, 0.16), transparent 50%),
+        linear-gradient(135deg, #040d22 0%, #071b3d 52%, #040b1e 100%) padding-box,
+        linear-gradient(135deg, #00e5ff 0%, #54f0b8 28%, #ffd166 60%, #c89cff 82%, #22e6ff 100%) border-box;
       box-shadow:
-        0 0 0 2px rgba(255, 214, 102, 0.84),
-        0 10px 30px rgba(0, 229, 255, 0.28),
-        0 0 28px rgba(255, 214, 102, 0.26);
+        0 12px 34px rgba(0, 0, 0, 0.62),
+        0 0 26px rgba(0, 229, 255, 0.28),
+        0 0 24px rgba(255, 209, 102, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.16);
       color: #ffffff;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
     }
 
     .cta-ms-store:hover,
     .cta-ms-store:focus-visible {
       transform: translateY(-2px);
       box-shadow:
-        0 0 0 2px #54f0b8,
-        0 14px 36px rgba(0, 229, 255, 0.44),
-        0 0 36px rgba(255, 214, 102, 0.42);
+        0 16px 40px rgba(0, 0, 0, 0.68),
+        0 0 36px rgba(0, 229, 255, 0.44),
+        0 0 30px rgba(84, 240, 184, 0.30),
+        0 0 28px rgba(255, 209, 102, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.26);
       color: #ffffff;
       outline: none;
     }
@@ -776,54 +792,138 @@
       position: absolute;
       top: 0;
       left: 0;
-      width: 45%;
+      width: 42%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
-      transform: translateX(-160%) skewX(-22deg);
-      animation: sheenSweep 3.4s ease-in-out infinite;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.18), transparent);
+      transform: translateX(-180%) skewX(-22deg);
+      animation: sheenSweep 4.2s ease-in-out infinite;
       pointer-events: none;
       will-change: transform;
     }
 
-    .ms-store-ico {
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      background: rgba(255, 214, 102, 0.14);
-      border: 1.5px solid rgba(255, 214, 102, 0.85);
+    .ms-app-jewel {
+      position: relative;
+      width: 62px;
+      height: 62px;
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      box-shadow: 0 0 16px rgba(255, 214, 102, 0.36);
+    }
+
+    .ms-app-orbit {
+      position: absolute;
+      inset: -4px;
+      width: 70px;
+      height: 70px;
+      animation: msOrbitSpin 24s linear infinite;
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    .ms-app-icon-img {
+      position: relative;
+      z-index: 1;
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      box-shadow:
+        0 0 18px rgba(0, 229, 255, 0.42),
+        0 0 10px rgba(255, 209, 102, 0.24);
+      animation: msStarPulse 4.6s ease-in-out infinite;
+    }
+
+    .ms-badge-divider {
+      width: 1px;
+      height: 48px;
+      flex-shrink: 0;
+      background: linear-gradient(180deg, rgba(0, 229, 255, 0), rgba(84, 240, 184, 0.62) 32%, rgba(255, 209, 102, 0.72) 68%, rgba(200, 156, 255, 0));
+    }
+
+    .ms-badge-body {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .ms-badge-official {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .ms-store-bag {
+      width: 30px;
+      height: 32px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 2px 8px rgba(0, 164, 239, 0.36));
+    }
+
+    .ms-badge-lines {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.12;
+      gap: 2px;
     }
 
     .ms-store-kicker {
-      font-size: 9.8px;
-      font-weight: 800;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: #8fffd9;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.015em;
+      color: #d6ecff;
+      white-space: nowrap;
     }
 
     .ms-store-main {
-      font-size: 15.5px;
+      font-size: 20px;
       font-weight: 800;
-      letter-spacing: 0.02em;
+      letter-spacing: -0.01em;
       color: #ffffff;
+      white-space: nowrap;
+      text-shadow: 0 2px 12px rgba(0, 229, 255, 0.28);
     }
 
-    .ms-store-sub {
-      font-size: 11.2px;
+    .ms-badge-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .ms-badge-appname {
+      font-size: 10.6px;
       font-weight: 700;
-      color: var(--gold);
+      letter-spacing: 0.03em;
+      color: #9ff3ff;
+    }
+
+    .ms-badge-id {
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(255, 209, 102, 0.14);
+      border: 1px solid rgba(255, 209, 102, 0.52);
+      color: #ffe7a8;
     }
 
     .ms-store-note {
       text-align: center;
+      max-width: 332px;
       font-size: 11.2px;
       font-weight: 600;
       color: #a8f8df;
+      transition: color 0.18s ease;
+    }
+
+    .ms-store-note:hover,
+    .ms-store-note:focus-visible {
+      color: #ffffff;
+      text-decoration: underline;
+      outline: none;
     }
 
     /* 2. Windows Setup Download Panel */
@@ -1988,7 +2088,7 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .dl-arrow-svg, .cta-download::after, .cta-ms-store::after, .pulse-dot, .eq-bars i {
+      .dl-arrow-svg, .cta-download::after, .cta-ms-store::after, .ms-app-orbit, .ms-app-icon-img, .pulse-dot, .eq-bars i {
         animation: none !important;
       }
     }
@@ -2100,22 +2200,50 @@
         </div>
 
         <div class="ms-right">
-          <a class="cta-ms-store" id="msStoreHeroCta" href="https://apps.microsoft.com/detail/9N9HP8H36KK4" target="_blank" rel="noopener noreferrer" aria-label="Get Open Portal: Artificial Intelligence from Microsoft Store (9N9HP8H36KK4)">
-            <span class="ms-store-ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22">
-                <rect x="1.5" y="1.5" width="9.8" height="9.8" rx="1.5" fill="#F25022" />
-                <rect x="12.7" y="1.5" width="9.8" height="9.8" rx="1.5" fill="#7FBA00" />
-                <rect x="1.5" y="12.7" width="9.8" height="9.8" rx="1.5" fill="#00A4EF" />
-                <rect x="12.7" y="12.7" width="9.8" height="9.8" rx="1.5" fill="#FFB900" />
+          <a class="cta-ms-store" id="msStoreHeroCta" href="https://get.microsoft.com/installer/download/9n9hp8h36kk4?referrer=appbadge" target="_blank" rel="noopener noreferrer" aria-label="Download Open Portal: Artificial Intelligence from the Microsoft Store (9N9HP8H36KK4)">
+            <span class="ms-app-jewel" aria-hidden="true">
+              <svg class="ms-app-orbit" viewBox="0 0 70 70" fill="none">
+                <defs>
+                  <linearGradient id="msOrbitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.85" />
+                    <stop offset="35%" stop-color="#54f0b8" stop-opacity="0.72" />
+                    <stop offset="68%" stop-color="#ffd166" stop-opacity="0.88" />
+                    <stop offset="100%" stop-color="#c89cff" stop-opacity="0.78" />
+                  </linearGradient>
+                </defs>
+                <circle cx="35" cy="35" r="32.5" stroke="url(#msOrbitGrad)" stroke-width="1.2" stroke-dasharray="6 4 2 4" opacity="0.78" />
+                <circle cx="35" cy="2.5" r="2.2" fill="#22e6ff" />
+                <circle cx="63.1" cy="18.7" r="2.1" fill="#ffc857" />
+                <circle cx="63.1" cy="51.3" r="2.1" fill="#2ee6ff" />
+                <circle cx="35" cy="67.5" r="2.2" fill="#ffb84d" />
+                <circle cx="6.9" cy="51.3" r="2.1" fill="#c89cff" />
+                <circle cx="6.9" cy="18.7" r="2.1" fill="#54f0b8" />
               </svg>
+              <img class="ms-app-icon-img" src="./assets/uop-app-crest-icon.png" alt="" width="56" height="56" />
             </span>
-            <span class="cta-text">
-              <span class="ms-store-kicker">MICROSOFT STORE</span>
-              <span class="ms-store-main" data-i18n="ms_cta_main">ΛΗΨΗ ΑΠΟ STORE</span>
-              <span class="ms-store-sub" data-i18n="ms_cta_sub">Windows 10 &amp; 11, Αυτόματες Ενημερώσεις</span>
+            <span class="ms-badge-divider" aria-hidden="true"></span>
+            <span class="ms-badge-body">
+              <span class="ms-badge-official">
+                <svg class="ms-store-bag" viewBox="0 0 32 34" fill="none" aria-hidden="true">
+                  <path d="M10.5 9.5V7.2C10.5 4.3 12.9 2 16 2C19.1 2 21.5 4.3 21.5 7.2V9.5" stroke="#4cc2ff" stroke-width="2.4" stroke-linecap="round" />
+                  <rect x="2.2" y="9" width="27.6" height="22.8" rx="4.2" fill="#f5f9ff" />
+                  <rect x="8.8" y="13.4" width="6.5" height="6.5" rx="0.8" fill="#F25022" />
+                  <rect x="16.7" y="13.4" width="6.5" height="6.5" rx="0.8" fill="#7FBA00" />
+                  <rect x="8.8" y="21.3" width="6.5" height="6.5" rx="0.8" fill="#00A4EF" />
+                  <rect x="16.7" y="21.3" width="6.5" height="6.5" rx="0.8" fill="#FFB900" />
+                </svg>
+                <span class="ms-badge-lines">
+                  <span class="ms-store-kicker" data-i18n="ms_cta_kicker">Λήψη από το</span>
+                  <span class="ms-store-main">Microsoft Store</span>
+                </span>
+              </span>
+              <span class="ms-badge-meta">
+                <span class="ms-badge-appname">Open Portal: AI</span>
+                <span class="ms-badge-id">9N9HP8H36KK4</span>
+              </span>
             </span>
           </a>
-          <span class="ms-store-note" data-i18n="ms_cta_note">Επίσημη υπογραφή Microsoft, χωρίς SmartScreen</span>
+          <a class="ms-store-note" href="https://apps.microsoft.com/detail/9N9HP8H36KK4" target="_blank" rel="noopener noreferrer" data-i18n="ms_cta_note">Προβολή στο Microsoft Store, αυτόματες ενημερώσεις</a>
         </div>
       </div>
     </section>
@@ -2590,9 +2718,8 @@
           wdsi_av: "Αναφορά Defender Antivirus (Windows 11)",
           wdsi_ss: "Αναφορά Defender SmartScreen",
           wdsi_ver: "Microsoft Store ID: 9N9HP8H36KK4",
-          ms_cta_main: "ΛΗΨΗ ΑΠΟ STORE",
-          ms_cta_sub: "Windows 10 & 11, Αυτόματες Ενημερώσεις",
-          ms_cta_note: "Επίσημη υπογραφή Microsoft, χωρίς SmartScreen",
+          ms_cta_kicker: "Λήψη από το",
+          ms_cta_note: "Προβολή στο Microsoft Store, αυτόματες ενημερώσεις",
           dl_kicker: "ΑΠΕΥΘΕΙΑΣ ΟΔΗΓΟΣ ΕΓΚΑΤΑΣΤΑΣΗΣ WINDOWS 10 & 11 (ΕΚΔΟΣΗ 14.0)",
           dl_sub: "Ελεύθερη δίγλωσση έκδοση (EL & EN) για Windows 10 & 11, εγκατάσταση στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή και πρωτότυπη μουσική.",
           btn_dl_sha: "Λήψη αρχείου SHA-256",
@@ -2685,9 +2812,8 @@
           wdsi_av: "Defender Antivirus Report (Windows 11)",
           wdsi_ss: "Defender SmartScreen Report",
           wdsi_ver: "Microsoft Store ID: 9N9HP8H36KK4",
-          ms_cta_main: "GET FROM STORE",
-          ms_cta_sub: "Windows 10 & 11, Automatic Updates",
-          ms_cta_note: "Microsoft-signed install, no SmartScreen",
+          ms_cta_kicker: "Download from the",
+          ms_cta_note: "View on Microsoft Store, automatic updates",
           dl_kicker: "DIRECT WINDOWS 10 & 11 DESKTOP INSTALLER (VERSION 14.0)",
           dl_sub: "Free bilingual desktop edition (EL & EN) for Windows 10 & 11, clean user-folder installation without administrator privileges and original music.",
           btn_dl_sha: "Download SHA-256 File",
