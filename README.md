@@ -1,58 +1,21 @@
 <div align="center">
   <a href="https://apps.microsoft.com/detail/9N9HP8H36KK4">
-    <img src="./assets/microsoft-store-cta.svg" alt="Official Microsoft Store Edition (Windows 10 and 11), Επίσημη Έκδοση Microsoft Store: Open Portal: Artificial Intelligence, Store ID 9N9HP8H36KK4" width="100%" />
-  </a>
-  <br />
-  <a href="./assets/ms-report-defender-av.png">
-    <img src="./assets/microsoft-verification-panel.png" alt="Microsoft Security Intelligence Verified (EL & EN): No Malware Detected, Επαληθευμένο από τη Microsoft" width="100%" />
-  </a>
-  <br />
-  <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/tag/v14.0">
-    <img src="./assets/download-windows-setup-cta.svg" alt="Direct Windows 10 and 11 Installer (v14.0), Οδηγός Εγκατάστασης Windows: OpenPortalAI_14.0.0.0_x64_Setup.exe, SHA-256: f6d8b5322637cad11761502e86643b875560996b70fe76c32ea5946e4e894857" width="100%" />
+    <img src="./assets/microsoft-store-cta.svg" alt="Official Microsoft Store Edition (Windows 10 and 11), Επίσημη Έκδοση Microsoft Store: Artificial Intelligence (AI), Deep Learning, LLMs and Quantum Computing, Store ID 9N9HP8H36KK4" width="100%" />
   </a>
   <p>
     <a href="https://apps.microsoft.com/detail/9N9HP8H36KK4"><img src="https://img.shields.io/badge/Microsoft_Store-9N9HP8H36KK4_(Official)-10b981?style=flat-square&labelColor=061534&logo=windows&logoColor=ffd666" alt="Official Microsoft Store Edition" /></a>
-    <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_(EN)-Launch_Now-00b4d8?style=flat-square&labelColor=061534" alt="Open Portal EN" /></a>
-    <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Open_Portal_(EL)-Ελληνικά-10b981?style=flat-square&labelColor=061534" alt="Open Portal EL" /></a>
-    <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/download/v14.0/OpenPortalAI_14.0.0.0_x64_Setup.exe"><img src="https://img.shields.io/badge/Windows_Setup-Λήψη_.exe_(v14.0)-0078d4?style=flat-square&labelColor=061534&logo=windows&logoColor=38d9ff" alt="Direct Windows Setup Download" /></a>
-    <a href="./assets/SHA256SUMS.txt"><img src="https://img.shields.io/badge/Verify-SHA256_File-10b981?style=flat-square&labelColor=061534" alt="Download SHA-256 Verification File" /></a>
+    <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Web_Edition_(EN)-Launch_Now-00b4d8?style=flat-square&labelColor=061534" alt="Web Edition EN" /></a>
+    <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Web_Edition_(EL)-Ελληνικά-10b981?style=flat-square&labelColor=061534" alt="Web Edition EL" /></a>
     <a href="./assets/Presentation_Portal_AI_EL.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-Παρουσίαση_(EL)-f59e0b?style=flat-square&labelColor=061534" alt="Greek Illustrated Presentation PDF" /></a>
     <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-Presentation_(EN)-8b5cf6?style=flat-square&labelColor=061534" alt="English Illustrated Presentation PDF" /></a>
     <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Space-f59e0b?style=flat-square&labelColor=061534" alt="Hugging Face Space" /></a>
   </p>
 </div>
 
-<table>
-  <thead>
-    <tr>
-      <th width="50%" align="left">Οδηγός Πρώτης Εκτέλεσης στα Windows 11 &amp; 10 (EL)</th>
-      <th width="50%" align="left">First-Launch Guide on Windows 11 &amp; 10 (EN)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-        Επειδή η έκδοση <code>14.0</code> είναι νέα και διατίθεται ελεύθερα από το GitHub, τα Windows εμφανίζουν στην πρώτη εκτέλεση το μπλε πλαίσιο <strong>Windows Defender SmartScreen</strong> (<em>Windows protected your PC</em>) μέχρι να συγκεντρωθεί ιστορικό λήψεων:
-        <br /><strong>1.</strong> Επιλέξτε <strong>«Περισσότερες πληροφορίες»</strong> (<em>More info</em>).
-        <br /><strong>2.</strong> Επιλέξτε <strong>«Εκτέλεση ούτως ή άλλως»</strong> (<em>Run anyway</em>).
-        <br /><sub>Εμφανίζεται μόνο μία φορά κατά την εγκατάσταση. Επίσημα επαληθευμένο ως <code>No malware detected</code> (<a href="./assets/ms-report-smartscreen.png">Αναφορά SmartScreen</a>, <a href="./assets/ms-report-defender-av.png">Αναφορά Defender Antivirus</a>).</sub>
-      </td>
-      <td valign="top">
-        Because Version <code>14.0</code> is newly released and freely distributed via GitHub, Windows displays the blue <strong>Windows Defender SmartScreen</strong> prompt (<em>Windows protected your PC</em>) on first launch until download history builds:
-        <br /><strong>1.</strong> Select <strong>More info</strong>.
-        <br /><strong>2.</strong> Select <strong>Run anyway</strong>.
-        <br /><sub>Appears only once during installation. Officially verified clean as <code>No malware detected</code> (<a href="./assets/ms-report-smartscreen.png">SmartScreen Report</a>, <a href="./assets/ms-report-defender-av.png">Defender Antivirus Report</a>).</sub>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
 https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 
 <div align="center">
   <p>
-    <a href="./assets/ms-report-defender-av.png"><img src="https://img.shields.io/badge/Microsoft_WDSI-Defender_Antivirus_(Clean)-10b981?style=flat-square&labelColor=061534" alt="Microsoft Defender Antivirus Verification Report" /></a>
-    <a href="./assets/ms-report-smartscreen.png"><img src="https://img.shields.io/badge/Microsoft_WDSI-SmartScreen_(Clean)-0ea5e9?style=flat-square&labelColor=061534" alt="Microsoft Defender SmartScreen Verification Report" /></a>
     <a href="https://doi.org/10.5281/zenodo.25328616"><img src="https://img.shields.io/badge/Zenodo_Archive-10.5281%2Fzenodo.25328616-0284c7?style=flat-square&labelColor=061534" alt="Zenodo Archive DOI" /></a>
     <a href="https://doi.org/10.5281/zenodo.25224330"><img src="https://img.shields.io/badge/Scientific_Preprint-10.5281%2Fzenodo.25224330-6366f1?style=flat-square&labelColor=061534" alt="Zenodo Preprint DOI" /></a>
     <a href="https://doi.org/10.24433/CO.5177558.v2"><img src="https://img.shields.io/badge/Code_Ocean_v2-10.24433%2FCO.5177558.v2-1d4ed8?style=flat-square&labelColor=061534" alt="IEEE Code Ocean Capsule v2" /></a>
@@ -81,8 +44,8 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
     </td>
     <td width="50%" align="left" valign="middle">
       <h3>Από την Πάτρα στον Παγκόσμιο Αστερισμό της AI Γνώσης (EL &amp; EN)</h3>
-      <p><strong>Ελληνικά (EL):</strong> Διαβάστε την πλήρη εικονογραφημένη ελληνική και αγγλική παρουσίαση του <strong>Open Portal: Artificial Intelligence (Έκδοση 14.0)</strong> απευθείας στο GitHub. Παρουσιάζει το εκπαιδευτικό ντοκιμαντέρ 4K @ 60fps, τον Αστερισμό Γνώσης, τις ενεργές μαθηματικές οπτικοποιήσεις, τους προσομοιωτές, το Models Manager Computer Vision MLOps, τα εργαστήρια Python 3.12+, τη Ραδιοαστρονομία 1.42 GHz, την Κβαντική Υπολογιστική και το Αστρόφως 1980.</p>
-      <p><strong>English (EN):</strong> Read the illustrated Greek and English overview presentations of <strong>Open Portal: Artificial Intelligence (Version 14.0)</strong> directly on GitHub or download them for academic review.</p>
+      <p><strong>Ελληνικά (EL):</strong> Διαβάστε την πλήρη εικονογραφημένη ελληνική και αγγλική παρουσίαση του <strong>Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum Computing (Έκδοση 16.0)</strong> απευθείας στο GitHub. Παρουσιάζει το εκπαιδευτικό ντοκιμαντέρ 4K @ 60fps, τον Αστερισμό Γνώσης, τις ενεργές μαθηματικές οπτικοποιήσεις, τους προσομοιωτές, το Models Manager Computer Vision MLOps, τα εργαστήρια Python 3.12+, τη Ραδιοαστρονομία 1.42 GHz, την Κβαντική Υπολογιστική και το Αστρόφως 1980.</p>
+      <p><strong>English (EN):</strong> Read the illustrated Greek and English overview presentations of <strong>Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum Computing (Version 16.0)</strong> directly on GitHub or download them for academic review.</p>
       <p>
         <a href="./assets/Presentation_Portal_AI_EL.pdf"><img src="https://img.shields.io/badge/Ελληνική_Παρουσίαση_(EL)-Ανάγνωση_PDF-f59e0b?style=for-the-badge&labelColor=061534" alt="Read Greek Presentation PDF" /></a>
         <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/English_Presentation_(EN)-Read_PDF-00b4d8?style=for-the-badge&labelColor=061534" alt="Read English Presentation PDF" /></a>
@@ -149,7 +112,7 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 </p>
 
 <p align="center">
-  <img src="./assets/scientific-pillars-panel.png" alt="Bilingual Scientific Architecture of Open Portal: Artificial Intelligence (Version 14.0)" width="100%" />
+  <img src="./assets/scientific-pillars-panel.png" alt="Bilingual Scientific Architecture of Artificial Intelligence (AI), Deep Learning, LLMs and Quantum Computing (Version 16.0)" width="100%" />
 </p>
 
 <p align="center">
@@ -159,18 +122,18 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://www.youtube.com/watch?v=eQKDgg7daPw">
-        <img src="./assets/ai-documentary-cover.jpg" alt="Full 4K60 Educational Documentary" width="100%" />
+      <a href="https://www.youtube.com/watch?v=aMPMPASiQ_4">
+        <img src="./assets/ai-documentary-cover.jpg" alt="Full 4K60 Educational Documentary (Version 16)" width="100%" />
       </a>
-      <br /><strong><a href="https://www.youtube.com/watch?v=eQKDgg7daPw">Full 4K @ 60fps Educational Documentary, Ντοκιμαντέρ 4K @ 60fps</a></strong>
+      <br /><strong><a href="https://www.youtube.com/watch?v=aMPMPASiQ_4">Full 4K @ 60fps Educational Documentary, Ντοκιμαντέρ 4K @ 60fps (V16)</a></strong>
       <br /><sub>Multilingual subtitles (EL, EN, DE, ES, FR, IT, TR, RU, HI, ZH), indexed chapters</sub>
       <br /><sub>Πολυγλωσσικοί υπότιτλοι και ευρετηριασμένα επιστημονικά κεφάλαια</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://www.youtube.com/watch?v=KknlPFrJkDM">
-        <img src="./assets/ai-presentation-video-cover.jpg" alt="Full 4K @ 60fps Presentation" width="100%" />
+      <a href="https://www.youtube.com/watch?v=9aKPD0lhfQc">
+        <img src="./assets/ai-presentation-video-cover.jpg" alt="Full 4K @ 60fps Presentation (Version 16)" width="100%" />
       </a>
-      <br /><strong><a href="https://www.youtube.com/watch?v=KknlPFrJkDM">Full 4K @ 60fps Presentation, Πλήρης Παρουσίαση 4K</a></strong>
+      <br /><strong><a href="https://www.youtube.com/watch?v=9aKPD0lhfQc">Full 4K @ 60fps Presentation, Πλήρης Παρουσίαση 4K (V16)</a></strong>
       <br /><sub>Complete presentation of modules, simulators, Python labs &amp; Models Manager</sub>
       <br /><sub>Πλήρης παρουσίαση ενοτήτων, προσομοιωτών, εργαστηρίων Python και Models Manager</sub>
     </td>
@@ -205,46 +168,42 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 </table>
 
 <p align="center">
-  <img src="./assets/sec-access-citation.svg" alt="Installation, Microsoft Security Reports and Official Identifiers (EL & EN)" width="100%" />
+  <img src="./assets/sec-access-citation.svg" alt="Microsoft Store Installation and Official Identifiers (EL & EN)" width="100%" />
 </p>
 
 <table>
   <thead>
     <tr>
-      <th width="50%" align="left">Windows 10 &amp; 11 Installation &amp; Security (English)</th>
-      <th width="50%" align="left">Εγκατάσταση στα Windows 10 &amp; 11 και Ασφάλεια (Ελληνικά)</th>
+      <th width="50%" align="left">Official Microsoft Store Installation (English)</th>
+      <th width="50%" align="left">Επίσημη Εγκατάσταση από το Microsoft Store (Ελληνικά)</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td valign="top">
-        <p><strong>1. Download:</strong> Get <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> from Release <code>v14.0</code>.</p>
-        <p><strong>2. Verify SHA-256:</strong> Confirm <code>f6d8b5322637cad11761502e86643b875560996b70fe76c32ea5946e4e894857</code> against <a href="./assets/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>.</p>
-        <p><strong>3. Microsoft Security Verified:</strong> Officially scanned as <strong><code>No malware detected</code></strong> by <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11, ID <code>2d25917a-34a4-4cc6-a46d-7e5dc767d562</code>)</a> and <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> and <code>Client 1.467.147.0</code>).</p>
-        <p><strong>4. Clean User-Profile Install:</strong> No administrator privileges required, clean removal from Windows Settings. If the blue SmartScreen prompt (<em>Windows protected your PC</em>) appears on first launch while download history builds, select <strong>More info</strong> and then <strong>Run anyway</strong>. It appears only once during installation.</p>
+        <p><strong>1. Open Microsoft Store:</strong> Visit <a href="https://apps.microsoft.com/detail/9N9HP8H36KK4"><strong>Microsoft Store (ID: 9N9HP8H36KK4)</strong></a> on Windows 10 or Windows 11, or run <code>winget install 9N9HP8H36KK4</code>.</p>
+        <p><strong>2. Microsoft-Signed &amp; Automatic Updates:</strong> Select <strong>Get</strong> for immediate Microsoft-signed installation with automatic updates and clean removal anytime from Windows Settings.</p>
+        <p><strong>3. Launch &amp; Explore:</strong> Open <strong>Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum Computing</strong> from the Start menu in English or Greek, with zero account registration and zero personal data collection.</p>
       </td>
       <td valign="top">
-        <p><strong>1. Λήψη:</strong> Κατεβάστε το <a href="https://github.com/pefanis27/Artificial-Intelligence/releases/latest"><strong>OpenPortalAI_14.0.0.0_x64_Setup.exe</strong></a> από το Release <code>v14.0</code>.</p>
-        <p><strong>2. Επαλήθευση SHA-256:</strong> Επιβεβαιώστε το <code>f6d8b5322637cad11761502e86643b875560996b70fe76c32ea5946e4e894857</code> μέσω του <a href="./assets/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>.</p>
-        <p><strong>3. Επαλήθευση Microsoft:</strong> Επίσημα επαληθευμένο ως <strong><code>No malware detected</code></strong> από το <a href="./assets/ms-report-defender-av.png">Microsoft Defender Antivirus (Win 11, ID <code>2d25917a-34a4-4cc6-a46d-7e5dc767d562</code>)</a> και το <a href="./assets/ms-report-smartscreen.png">Microsoft Defender SmartScreen</a> (<code>Cloud</code> και <code>Client 1.467.147.0</code>).</p>
-        <p><strong>4. Καθαρή Εγκατάσταση:</strong> Εγκαθίσταται στον φάκελο χρήστη χωρίς δικαιώματα διαχειριστή, με καθαρή απεγκατάσταση από τις Ρυθμίσεις Windows. Αν στην πρώτη εκτέλεση εμφανιστεί το μπλε πλαίσιο SmartScreen (<em>Windows protected your PC</em>) μέχρι να συγκεντρωθεί ιστορικό λήψεων, επιλέξτε <strong>Περισσότερες πληροφορίες</strong> (<em>More info</em>) και έπειτα <strong>Εκτέλεση ούτως ή άλλως</strong> (<em>Run anyway</em>). Εμφανίζεται μόνο μία φορά.</p>
+        <p><strong>1. Άνοιγμα Microsoft Store:</strong> Επισκεφθείτε τη σελίδα <a href="https://apps.microsoft.com/detail/9N9HP8H36KK4"><strong>Microsoft Store (ID: 9N9HP8H36KK4)</strong></a> σε Windows 10 ή Windows 11, ή εκτελέστε <code>winget install 9N9HP8H36KK4</code>.</p>
+        <p><strong>2. Υπογεγραμμένη από τη Microsoft &amp; Αυτόματες Ενημερώσεις:</strong> Επιλέξτε <strong>Λήψη</strong> για άμεση εγκατάσταση υπογεγραμμένη από τη Microsoft, με αυτόματες ενημερώσεις και καθαρή απεγκατάσταση από τις Ρυθμίσεις των Windows.</p>
+        <p><strong>3. Εκκίνηση &amp; Μελέτη:</strong> Ανοίξτε το <strong>Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum Computing</strong> από το μενού Έναρξη στα Ελληνικά ή Αγγλικά, χωρίς εγγραφή λογαριασμού και με μηδενική συλλογή προσωπικών δεδομένων.</p>
       </td>
     </tr>
   </tbody>
 </table>
 
 * **Official Microsoft Store Edition (Windows 10 & 11, Store ID `9N9HP8H36KK4`), Επίσημη Έκδοση Microsoft Store:** https://apps.microsoft.com/detail/9N9HP8H36KK4
-* **Official Open Portal (`EL & EN`), Επίσημη Διαδικτυακή Πύλη:** https://artificial-intelligence-uop.pages.dev/ and https://artificial-intelligence-uop.pages.dev/?lang=el
-* **Windows 10 & 11 Desktop Installer (`v14.0`), Οδηγός Εγκατάστασης Windows:** https://github.com/pefanis27/Artificial-Intelligence/releases/latest
-* **Microsoft Defender Antivirus & SmartScreen Reports (WDSI, `No malware detected`):** [Defender Antivirus Report (Win 11, `2d25917a-34a4-4cc6-a46d-7e5dc767d562`)](./assets/ms-report-defender-av.png), [Official WDSI Record](https://www.microsoft.com/en-us/wdsi/submission/2d25917a-34a4-4cc6-a46d-7e5dc767d562), and [Defender SmartScreen Report](./assets/ms-report-smartscreen.png)
+* **Official Web Edition (`EL & EN`), Επίσημη Διαδικτυακή Έκδοση:** https://artificial-intelligence-uop.pages.dev/ and https://artificial-intelligence-uop.pages.dev/?lang=el
 * **Zenodo Archive & Scientific Preprint (CERN):** https://doi.org/10.5281/zenodo.25328616 and https://doi.org/10.5281/zenodo.25224330
 * **IEEE Code Ocean Capsule (v2), MERLOT & Hugging Face:** https://doi.org/10.24433/CO.5177558.v2, https://www.merlot.org/merlot/viewMaterial.htm?id=824241702, https://huggingface.co/spaces/pefanis27/Open-Portal-AI
 * **Creator ORCID, University Profile, Privacy Policy & License:** https://orcid.org/0009-0001-9983-0156, https://www.ece.uop.gr/en/staff/evangelos-pefanis/, [PRIVACY_POLICY.md](./PRIVACY_POLICY.md), [LICENSE](./LICENSE)
 
 ```bibtex
-@misc{pefanis2026_open_portal_ai,
+@misc{pefanis2026_ai_dl_llms_quantum,
   author       = {Pefanis, Evangelos V.},
-  title        = {Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum (Version 14.0)},
+  title        = {Artificial Intelligence (AI), Deep Learning, LLMs & Quantum Computing (Version 16.0)},
   year         = {2026},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25328616},

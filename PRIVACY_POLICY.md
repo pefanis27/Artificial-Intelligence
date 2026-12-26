@@ -1,6 +1,6 @@
 # Privacy Policy / Πολιτική Απορρήτου
 
-**Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum**
+**Artificial Intelligence (AI), Deep Learning, LLMs & Quantum Computing**
 Last updated: December 2026
 Publisher: Evangelos V. Pefanis (Patras, Greece)
 Contact: pefanis@go.uop.gr
@@ -8,7 +8,7 @@ Official Website: https://artificial-intelligence-uop.pages.dev/
 
 ## English
 
-Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum respects user privacy completely:
+Artificial Intelligence (AI), Deep Learning, LLMs & Quantum Computing respects user privacy completely:
 
 1. **Zero Personal Data Collection:** No personal information (name, email address, location, device identifiers, or usage profiles) is collected, stored on external servers, sold, or shared with third parties.
 2. **No Account Required:** All educational modules, simulators, visualizations, monographs, presentations, and laboratories are freely accessible without sign-in or registration.
@@ -20,7 +20,7 @@ For any privacy inquiry, please contact pefanis@go.uop.gr.
 
 ## Ελληνικά
 
-Το Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum σέβεται απολύτως το απόρρητο κάθε χρήστη:
+Το Artificial Intelligence (AI), Deep Learning, LLMs & Quantum Computing σέβεται απολύτως το απόρρητο κάθε χρήστη:
 
 1. **Μηδενική Συλλογή Προσωπικών Δεδομένων:** Δεν συλλέγονται, δεν αποθηκεύονται σε εξωτερικούς διακομιστές, δεν πωλούνται και δεν κοινοποιούνται σε τρίτους προσωπικά δεδομένα (ονοματεπώνυμο, email, τοποθεσία, αναγνωριστικά συσκευής ή προφίλ χρήσης).
 2. **Χωρίς Δημιουργία Λογαριασμού:** Όλες οι εκπαιδευτικές ενότητες, οι προσομοιωτές, οι οπτικοποιήσεις, οι μονογραφίες, οι παρουσιάσεις και τα εργαστήρια είναι ελεύθερα προσβάσιμα χωρίς εγγραφή ή σύνδεση.
