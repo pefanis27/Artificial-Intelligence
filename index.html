@@ -418,6 +418,10 @@
       top: var(--nav-h);
       left: 0;
       right: 0;
+      max-height: calc(100dvh - var(--nav-h));
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
       z-index: 58;
       background: rgba(3, 10, 24, 0.96);
       border-bottom: 1px solid rgba(92, 230, 255, 0.34);
@@ -433,6 +437,9 @@
     }
 
     .mobile-drawer a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
       padding: 10px 14px;
       border-radius: 10px;
       font-size: 15px;
@@ -449,12 +456,14 @@
       justify-content: center;
       gap: 10px;
       margin: 2px auto 0;
+      max-width: 100%;
     }
 
     .ece-crest-pill {
       display: inline-flex;
       align-items: center;
       gap: 12px;
+      max-width: 100%;
       padding: 8px 12px;
       border-radius: 20px;
       background: linear-gradient(135deg, rgba(6, 20, 52, 0.78), rgba(10, 28, 68, 0.68));
@@ -482,7 +491,7 @@
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.34);
     }
 
-    @media (max-width: 1340px) {
+    @media (max-width: 1460px) {
       .nav-inner { padding: 0 14px; gap: 10px; }
       .nav-logo { width: 42px; height: 42px; }
       .nav-brand { gap: 10px; }
@@ -511,31 +520,56 @@
     }
 
     @media (max-width: 1080px) {
-      html[lang="el"] .nav-links { display: none; }
-      html[lang="el"] .nav-mobile-btn { display: inline-flex; }
-    }
-
-    @media (max-width: 1020px) {
       .nav-links { display: none; }
       .nav-mobile-btn { display: inline-flex; }
     }
 
     @media (max-width: 680px) {
-      :root { --nav-h: 68px; }
+      :root { --nav-h: 66px; }
       .nav-inner { padding: 0 12px; gap: 8px; }
-      .nav-brand-name { font-size: 13.5px; }
-      .nav-brand-ver { font-size: 10px; }
-      .nav-logo { width: 36px; height: 36px; }
+      .nav-brand { flex: 1 1 auto; min-width: 0; gap: 8px; overflow: hidden; }
+      .nav-brand-text { min-width: 0; overflow: hidden; }
+      .nav-brand-name { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+      .nav-brand-ver { font-size: 10.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+      .nav-logo { width: 36px; height: 36px; flex-shrink: 0; }
+      .nav-controls { gap: 6px; flex-shrink: 0; }
       .audio-label { display: none; }
       .audio-vol { display: none; }
       .audio-ctl { padding: 4px 8px 4px 5px; }
-      .lang-pill { padding: 5px 10px; font-size: 11.5px; }
-      .top-app-crest { width: 62px; height: 62px; border-radius: 13px; }
-      .top-dept-crest { height: 62px; width: 198px; border-radius: 10px; }
+      .lang-pill { padding: 6px 9px; font-size: 12px; }
+      .top-app-crest { width: 60px; height: 60px; border-radius: 13px; }
+      .top-dept-crest { height: 60px; width: auto; max-width: calc(100vw - 122px); border-radius: 10px; }
     }
 
-    @media (max-width: 440px) {
+    @media (max-width: 480px) {
+      .nav-inner { padding: 0 10px; gap: 6px; }
+      .nav-brand-name { font-size: 12px; }
+      .nav-brand-ver { font-size: 10px; }
+      .nav-controls { gap: 5px; }
+      .lang-pill { padding: 5px 8px; font-size: 11.5px; }
+      .ece-crest-pill { gap: 9px; padding: 7px 10px; border-radius: 17px; }
+      .top-app-crest { width: 52px; height: 52px; border-radius: 12px; }
+      .top-dept-crest { height: 52px; max-width: calc(100vw - 108px); border-radius: 9px; }
+    }
+
+    @media (max-width: 410px) {
       .nav-brand-text { display: none; }
+    }
+
+    @media (max-height: 520px) {
+      :root { --nav-h: 60px; }
+      .nav-logo { width: 36px; height: 36px; }
+      .mobile-drawer.open {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        padding: 10px 14px 14px;
+      }
+      .mobile-drawer a {
+        min-height: 40px;
+        padding: 8px 12px;
+        font-size: 14px;
+      }
     }
 
     section[id], footer[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
@@ -741,6 +775,8 @@
       align-items: center;
       gap: 8px;
       flex-shrink: 0;
+      max-width: 100%;
+      min-width: 0;
     }
 
     @keyframes msOrbitSpin {
@@ -763,6 +799,8 @@
       overflow: hidden;
       display: inline-flex;
       align-items: center;
+      max-width: 100%;
+      box-sizing: border-box;
       gap: 11px;
       padding: 11px 17px 11px 13px;
       border-radius: 21px;
@@ -1735,6 +1773,7 @@
       border-radius: 12px;
       background: rgba(5, 16, 40, 0.82);
       border: 1px solid rgba(90, 218, 255, 0.34);
+      min-width: 0;
       transition: transform 0.18s ease, border-color 0.18s ease;
     }
 
@@ -1744,7 +1783,7 @@
     }
 
     .ref-k {
-      font-size: 10.5px;
+      font-size: 11px;
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -1755,6 +1794,7 @@
       font-size: 13px;
       font-weight: 600;
       color: #eef7ff;
+      overflow-wrap: anywhere;
     }
 
     /* 8. Rio-Antirrio Bridge Horizon Footer */
@@ -1866,6 +1906,7 @@
       display: inline-flex;
       align-items: center;
       gap: 12px;
+      max-width: 100%;
       padding: 8px 12px;
       border-radius: 20px;
       background: linear-gradient(135deg, rgba(6, 20, 52, 0.78), rgba(10, 28, 68, 0.68));
@@ -1986,13 +2027,24 @@
     }
 
     @media (max-width: 900px) {
-      .uop-bridge-footer { min-height: 552px; padding: 48px 14px 16px; }
+      .uop-bridge-footer { min-height: 490px; padding: 40px 16px 18px; }
       .footer-bg { background-position: center 94%; }
-      .footer-stack { gap: 210px; }
+      .footer-stack { gap: 150px; }
       .footer-crest-wrap::before, .footer-crest-wrap::after { display: none; }
       .footer-app-icon { width: 62px; height: 62px; border-radius: 13px; }
-      .footer-dept-crest { height: 62px; width: 198px; border-radius: 10px; }
+      .footer-dept-crest { height: 62px; width: auto; max-width: calc(100vw - 124px); border-radius: 10px; }
       .author-link, html[lang="el"] .author-link { font-size: 1.38rem; }
+    }
+
+    @media (max-width: 680px) {
+      .uop-bridge-footer { min-height: 410px; padding: 34px 14px 18px; }
+      .footer-stack { gap: 94px; }
+      .footer-emblem-box { gap: 9px; padding: 7px 10px; border-radius: 17px; }
+      .footer-app-icon { width: 52px; height: 52px; border-radius: 12px; }
+      .footer-dept-crest { height: 52px; max-width: calc(100vw - 108px); border-radius: 9px; }
+      .author-link, html[lang="el"] .author-link { font-size: 1.26rem; white-space: normal; }
+      .footer-links-row { gap: 4px 2px; line-height: 1.65; font-size: 13.5px; }
+      .ft-copy-line { font-size: 12.6px; padding: 7px 14px; border-radius: 16px; line-height: 1.42; max-width: 100%; }
     }
 
     /* Image Viewer Dialog */
@@ -2003,7 +2055,7 @@
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 20px;
+      padding: calc(var(--nav-h) + 12px) 14px 16px;
       background: transparent;
       backdrop-filter: none;
       -webkit-backdrop-filter: none;
@@ -2015,6 +2067,7 @@
     .lightbox-panel {
       pointer-events: auto;
       width: min(1140px, 100%);
+      max-height: calc(100dvh - var(--nav-h) - 28px);
       border-radius: 18px;
       background: rgba(4, 12, 30, 0.96);
       border: 1.6px solid rgba(0, 229, 255, 0.62);
@@ -2036,6 +2089,7 @@
       font-size: 15px;
       font-weight: 700;
       color: #ffffff;
+      min-width: 0;
     }
 
     .lightbox-close {
@@ -2045,9 +2099,11 @@
       font-family: var(--sans);
       font-size: 13px;
       font-weight: 700;
-      padding: 6px 14px;
+      min-height: 38px;
+      padding: 7px 14px;
       border-radius: 9px;
       cursor: pointer;
+      flex-shrink: 0;
     }
 
     .lightbox-close:hover { background: rgba(255, 204, 82, 0.28); }
@@ -2055,7 +2111,7 @@
     .lightbox-img {
       width: 100%;
       height: auto;
-      max-height: 78vh;
+      max-height: calc(100dvh - var(--nav-h) - 108px);
       object-fit: contain;
       border-radius: 12px;
     }
@@ -2158,23 +2214,99 @@
       .report-meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
-    /* Responsive Breakpoints */
+    /* Responsive Breakpoints (Tablets 641-1040px stay balanced 2-column; Smartphones <=640px stack cleanly) */
     @media (max-width: 1040px) {
-            .pillars-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .pillars-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .ref-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .pdf-card { grid-template-columns: minmax(195px, 248px) 1fr; gap: 20px; padding: 18px; }
     }
 
-    @media (max-width: 780px) {
-                        .page-wrap { padding: 14px 14px 40px; gap: 18px; }
-      .pdf-card { grid-template-columns: 1fr; }
-      .pdf-cover-link { max-width: 280px; margin: 0 auto; }
-      .gallery-grid, .pillars-grid, .two-col, .ref-grid, .wfr-steps { grid-template-columns: 1fr; }
+    @media (max-width: 900px) {
+      .ms-hero-inner { padding: 18px 18px 16px; gap: 16px; }
+      .ms-left { flex: 1 1 100%; }
       .dl-actions, .ms-right { width: 100%; }
       .cta-download, .cta-ms-store { justify-content: center; }
     }
 
-    @media (max-width: 520px) {
+    @media (max-width: 680px) {
+      .page-wrap { padding: 12px 12px 36px; gap: 16px; }
+      .pdf-card { grid-template-columns: 1fr; padding: 16px; gap: 16px; }
+      .pdf-cover-link { max-width: 260px; margin: 0 auto; }
+      .theater-card { padding: 12px; }
+      .install-card { padding: 16px; }
+      .pillar-card { padding: 15px; }
+      .store-chip { font-size: 12px; padding: 6px 10px; }
+      .ms-kicker, .sec-kicker { font-size: 11.5px; letter-spacing: 0.1em; }
+      .sec-pill, .pillar-tag { font-size: 11.5px; }
+      .ms-store-note { font-size: 12px; max-width: 100%; }
+      .steps-list li { overflow-wrap: anywhere; }
+    }
+
+    @media (max-width: 640px) {
+      .gallery-grid, .pillars-grid, .two-col, .ref-grid, .wfr-steps { grid-template-columns: 1fr; }
+      .sec-head {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 13px 14px;
+      }
+      .sec-head-left {
+        width: 100%;
+        align-items: flex-start;
+      }
+      .sec-head-left > div {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .sec-title {
+        font-size: clamp(16px, 4.6vw, 18.5px);
+        line-height: 1.28;
+      }
+      .sec-pill {
+        align-self: flex-start;
+        margin-left: 48px;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .ms-hero-inner { padding: 15px 13px 14px; gap: 14px; }
       .ms-left { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .ms-medal { width: 58px; height: 58px; border-radius: 15px; }
+      .ms-medal > svg { width: 32px; height: 32px; }
+      .cta-ms-store {
+        width: 100%;
+        max-width: 100%;
+        padding: 10px 12px;
+        gap: 9px;
+        border-radius: 17px;
+      }
+      .ms-app-jewel { width: 50px; height: 50px; }
+      .ms-app-orbit-outer { inset: -4px; width: 58px; height: 58px; }
+      .ms-app-orbit-inner { inset: 0; width: 50px; height: 50px; }
+      .ms-app-icon-img { width: 40px; height: 40px; border-radius: 10px; }
+      .ms-badge-divider { height: 42px; width: 8px; }
+      .ms-badge-body { flex: 1 1 auto; min-width: 0; gap: 4px; }
+      .ms-badge-official { gap: 8px; min-width: 0; }
+      .ms-store-bag-wrap { width: 28px; height: 28px; border-radius: 8px; }
+      .ms-store-bag { width: 18px; height: 20px; }
+      .ms-store-kicker { font-size: 11px; white-space: normal; }
+      .ms-store-main { font-size: clamp(15.5px, 4.7vw, 19px); white-space: nowrap; }
+      .ms-badge-meta { flex-wrap: wrap; row-gap: 4px; column-gap: 6px; }
+      .ms-badge-appname { font-size: clamp(12.5px, 3.6vw, 14.5px); white-space: normal; }
+      .ms-badge-id { font-size: 10.5px; padding: 2px 7px; }
+      .btn-row .prim-btn { width: 100%; justify-content: center; min-height: 44px; text-align: center; }
+    }
+
+    @media (max-width: 380px) {
+      .ms-hero-inner { padding: 14px 11px 13px; }
+      .cta-ms-store { padding: 9px 10px; gap: 8px; }
+      .ms-app-jewel { width: 44px; height: 44px; }
+      .ms-app-orbit-outer { inset: -3px; width: 50px; height: 50px; }
+      .ms-app-orbit-inner { inset: 0; width: 44px; height: 44px; }
+      .ms-app-icon-img { width: 35px; height: 35px; border-radius: 9px; }
+      .ms-badge-divider { display: none; }
+      .ms-store-main { font-size: 15.5px; }
+      .sec-pill { margin-left: 0; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -2277,7 +2409,7 @@
           <div class="ms-copy">
             <span class="ms-kicker" data-i18n="ms_kicker">ΕΠΙΣΗΜΗ ΕΚΔΟΣΗ MICROSOFT STORE (WINDOWS 10 &amp; 11, ΕΚΔΟΣΗ 16.0)</span>
             <div class="ms-head-row">
-              <h1>Official Microsoft Store Edition</h1>
+              <h1 data-i18n="ms_title">Επίσημη Έκδοση Microsoft Store</h1>
               <span class="verified-pill"><span class="pulse-dot" aria-hidden="true"></span><span>MICROSOFT-SIGNED</span></span>
             </div>
             <p class="ms-sub" data-i18n="ms_sub">Επίσημα διαθέσιμο ελεύθερα στο Microsoft Store (Store ID 9N9HP8H36KK4) για Windows 10 και Windows 11, με ψηφιακή υπογραφή Microsoft, αυτόματες ενημερώσεις, πολυνηματικά εργαστήρια υπολογισμού, δίγλωσσες μονογραφίες 300 DPI (EL &amp; EN) και πρωτότυπη μουσική.</p>
@@ -2855,6 +2987,7 @@
           nav_access: "Οδηγίες & Πηγές",
           music_label: "Μουσική",
           ms_kicker: "ΕΠΙΣΗΜΗ ΕΚΔΟΣΗ MICROSOFT STORE (WINDOWS 10 & 11, ΕΚΔΟΣΗ 16.0)",
+          ms_title: "Επίσημη Έκδοση Microsoft Store",
           ms_sub: "Επίσημα διαθέσιμο ελεύθερα στο Microsoft Store (Store ID 9N9HP8H36KK4) για Windows 10 και Windows 11, με ψηφιακή υπογραφή Microsoft, αυτόματες ενημερώσεις, πολυνηματικά εργαστήρια υπολογισμού, δίγλωσσες μονογραφίες 300 DPI (EL & EN) και πρωτότυπη μουσική.",
           store_ver: "Microsoft Store ID: 9N9HP8H36KK4",
           ms_cta_kicker: "Λήψη από το",
@@ -2928,6 +3061,7 @@
           nav_access: "Guide & Links",
           music_label: "Music",
           ms_kicker: "OFFICIAL MICROSOFT STORE EDITION (WINDOWS 10 & 11, VERSION 16.0)",
+          ms_title: "Official Microsoft Store Edition",
           ms_sub: "Officially available freely on the Microsoft Store (Store ID 9N9HP8H36KK4) for Windows 10 and Windows 11, Microsoft-signed with automatic updates, multi-threaded compute laboratories, 300 DPI bilingual monographs (EL & EN), and original music.",
           store_ver: "Microsoft Store ID: 9N9HP8H36KK4",
           ms_cta_kicker: "Download from the",
