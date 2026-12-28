@@ -1,9 +1,10 @@
 <div align="center">
-  <a href="https://apps.microsoft.com/detail/9N9HP8H36KK4">
+  <a href="https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=en-US&gl=US">
     <img src="./assets/microsoft-store-cta.svg" alt="Official Microsoft Store Edition (Windows 10 and 11), Επίσημη Έκδοση Microsoft Store: Artificial Intelligence (AI), Deep Learning, LLMs and Quantum Computing, Store ID 9N9HP8H36KK4" width="100%" />
   </a>
   <p>
-    <a href="https://apps.microsoft.com/detail/9N9HP8H36KK4"><img src="https://img.shields.io/badge/Microsoft_Store-9N9HP8H36KK4_(Official)-10b981?style=flat-square&labelColor=061534&logo=windows&logoColor=ffd666" alt="Official Microsoft Store Edition" /></a>
+    <a href="https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=en-US&gl=US"><img src="https://img.shields.io/badge/Microsoft_Store_(EN)-9N9HP8H36KK4-10b981?style=flat-square&labelColor=061534&logo=windows&logoColor=ffd666" alt="Official Microsoft Store Edition (English)" /></a>
+    <a href="https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=el-GR&gl=GR"><img src="https://img.shields.io/badge/Microsoft_Store_(EL)-Ελληνικά-059669?style=flat-square&labelColor=061534&logo=windows&logoColor=ffd666" alt="Official Microsoft Store Edition (Greek)" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Web_Edition_(EN)-Launch_Now-00b4d8?style=flat-square&labelColor=061534" alt="Web Edition EN" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Web_Edition_(EL)-Ελληνικά-10b981?style=flat-square&labelColor=061534" alt="Web Edition EL" /></a>
     <a href="./assets/Presentation_Portal_AI_EL.pdf"><img src="https://img.shields.io/badge/Illustrated_PDF-Παρουσίαση_(EL)-f59e0b?style=flat-square&labelColor=061534" alt="Greek Illustrated Presentation PDF" /></a>
@@ -181,12 +182,12 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
   <tbody>
     <tr>
       <td valign="top">
-        <p><strong>1. Open Microsoft Store:</strong> Visit <a href="https://apps.microsoft.com/detail/9N9HP8H36KK4"><strong>Microsoft Store (ID: 9N9HP8H36KK4)</strong></a> on Windows 10 or Windows 11, or run <code>winget install 9N9HP8H36KK4</code>.</p>
+        <p><strong>1. Open Microsoft Store:</strong> Visit <a href="https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=en-US&gl=US"><strong>Microsoft Store (ID: 9N9HP8H36KK4)</strong></a> on Windows 10 or Windows 11, or run <code>winget install 9N9HP8H36KK4</code>.</p>
         <p><strong>2. Microsoft-Signed &amp; Automatic Updates:</strong> Select <strong>Get</strong> for immediate Microsoft-signed installation with automatic updates and clean removal anytime from Windows Settings.</p>
         <p><strong>3. Launch &amp; Explore:</strong> Open <strong>Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum Computing</strong> from the Start menu in English or Greek, with zero account registration and zero personal data collection.</p>
       </td>
       <td valign="top">
-        <p><strong>1. Άνοιγμα Microsoft Store:</strong> Επισκεφθείτε τη σελίδα <a href="https://apps.microsoft.com/detail/9N9HP8H36KK4"><strong>Microsoft Store (ID: 9N9HP8H36KK4)</strong></a> σε Windows 10 ή Windows 11, ή εκτελέστε <code>winget install 9N9HP8H36KK4</code>.</p>
+        <p><strong>1. Άνοιγμα Microsoft Store:</strong> Επισκεφθείτε τη σελίδα <a href="https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=en-US&gl=US"><strong>Microsoft Store (ID: 9N9HP8H36KK4)</strong></a> σε Windows 10 ή Windows 11, ή εκτελέστε <code>winget install 9N9HP8H36KK4</code>.</p>
         <p><strong>2. Υπογεγραμμένη από τη Microsoft &amp; Αυτόματες Ενημερώσεις:</strong> Επιλέξτε <strong>Λήψη</strong> για άμεση εγκατάσταση υπογεγραμμένη από τη Microsoft, με αυτόματες ενημερώσεις και καθαρή απεγκατάσταση από τις Ρυθμίσεις των Windows.</p>
         <p><strong>3. Εκκίνηση &amp; Μελέτη:</strong> Ανοίξτε το <strong>Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum Computing</strong> από το μενού Έναρξη στα Ελληνικά ή Αγγλικά, χωρίς εγγραφή λογαριασμού και με μηδενική συλλογή προσωπικών δεδομένων.</p>
       </td>
@@ -194,7 +195,7 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
   </tbody>
 </table>
 
-* **Official Microsoft Store Edition (Windows 10 & 11, Store ID `9N9HP8H36KK4`), Επίσημη Έκδοση Microsoft Store:** https://apps.microsoft.com/detail/9N9HP8H36KK4
+* **Official Microsoft Store Edition (Windows 10 & 11, Store ID `9N9HP8H36KK4`), Επίσημη Έκδοση Microsoft Store:** https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=en-US&gl=US
 * **Official Web Edition (`EL & EN`), Επίσημη Διαδικτυακή Έκδοση:** https://artificial-intelligence-uop.pages.dev/ and https://artificial-intelligence-uop.pages.dev/?lang=el
 * **Zenodo Archive & Scientific Preprint (CERN):** https://doi.org/10.5281/zenodo.25328616 and https://doi.org/10.5281/zenodo.25224330
 * **IEEE Code Ocean Capsule (v2), MERLOT & Hugging Face:** https://doi.org/10.24433/CO.5177558.v2, https://www.merlot.org/merlot/viewMaterial.htm?id=824241702, https://huggingface.co/spaces/pefanis27/Open-Portal-AI
