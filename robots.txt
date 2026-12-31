@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pefanis27.github.io/Artificial-Intelligence/sitemap.xml

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://pefanis27.github.io/Artificial-Intelligence/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pefanis27.github.io/Artificial-Intelligence/assets/og-linkedin-microsoft-v17.jpg</image:loc>
+      <image:title>Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum Computing (Version 17), Official Microsoft Store Edition</image:title>
+      <image:caption>Free bilingual Windows 10 and 11 desktop workstation on the Microsoft Store (Store ID 9N9HP8H36KK4) by Evangelos V. Pefanis</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pefanis27.github.io/Artificial-Intelligence/assets/gallery-timeline-el.jpg</image:loc>
+      <image:title>Interactive Timeline of Artificial Intelligence (1943 to 2026)</image:title>
+      <image:caption>Interactive Timeline of Artificial Intelligence and Primary Sources (Version 17)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pefanis27.github.io/Artificial-Intelligence/assets/gallery-compute-lab-el.jpg</image:loc>
+      <image:title>Multi-Threaded Compute Lab &amp; GPU Roofline (Version 17)</image:title>
+      <image:caption>Real-time hardware discovery, GPU Roofline benchmarking, and calibrated Large Language Model capacity</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pefanis27.github.io/Artificial-Intelligence/assets/scientific-pillars-panel.png</image:loc>
+      <image:title>Scientific and Educational Architecture (Version 17, EL &amp; EN)</image:title>
+      <image:caption>Bilingual overview of Artificial Intelligence, Deep Learning, LLMs, Computer Vision MLOps, Radio Astronomy, and Quantum Computing</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://pefanis27.github.io/Artificial-Intelligence/assets/ai-documentary-cover.jpg</video:thumbnail_loc>
+      <video:title>Full 4K @ 60fps Educational Documentary: Artificial Intelligence, Deep Learning, LLMs &amp; Quantum Computing</video:title>
+      <video:description>Feature-length multilingual 4K @ 60fps educational documentary by Evangelos V. Pefanis covering Artificial Intelligence, Machine Learning, Deep Learning, Large Language Models, Models Manager Computer Vision MLOps, Python 3.12+ laboratories, 1.42 GHz Radio Astronomy, and Quantum Computing, with indexed scientific chapters and multilingual subtitles.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/aMPMPASiQ_4</video:player_loc>
+      <video:duration>8160</video:duration>
+      <video:publication_date>2026-12-27T12:00:00+02:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+      <video:uploader info="https://www.youtube.com/@Creating.Software.Projects">Evangelos V. Pefanis</video:uploader>
+      <video:category>Education</video:category>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://pefanis27.github.io/Artificial-Intelligence/assets/ai-presentation-video-cover.jpg</video:thumbnail_loc>
+      <video:title>Full 4K @ 60fps Presentation: Artificial Intelligence, Deep Learning, LLMs &amp; Quantum Computing</video:title>
+      <video:description>Complete 4K @ 60fps presentation by Evangelos V. Pefanis spanning scientific modules, 3D simulators, Multi-Threaded Compute Lab, executable Python 3.12+ and PyTorch laboratories, Models Manager Computer Vision MLOps, bilingual 300 DPI monographs, and Starlight 1980.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/pTfVMdO3kFs</video:player_loc>
+      <video:duration>1204</video:duration>
+      <video:publication_date>2026-12-27T12:00:00+02:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+      <video:uploader info="https://www.youtube.com/@Creating.Software.Projects">Evangelos V. Pefanis</video:uploader>
+      <video:category>Education</video:category>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pefanis27.github.io/Artificial-Intelligence/assets/Presentation_Portal_AI_EL.pdf</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pefanis27.github.io/Artificial-Intelligence/assets/Presentation_Portal_AI_EN.pdf</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
