@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=en-US&gl=US">
-    <img src="./assets/microsoft-store-cta.svg" alt="Official Microsoft Store Edition (Windows 10 and 11), Επίσημη Έκδοση Microsoft Store: Artificial Intelligence (AI), Deep Learning, LLMs and Quantum Computing, Store ID 9N9HP8H36KK4" width="100%" />
+    <img src="./assets/microsoft-store-cta.svg" alt="Official Microsoft Store Edition (Windows 10 and 11), Επίσημη Έκδοση Microsoft Store: Artificial Intelligence (AI), Deep Learning, LLMs and Quantum Computing, Version 17, Store ID 9N9HP8H36KK4" width="100%" />
   </a>
   <p>
     <a href="https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=en-US&gl=US"><img src="https://img.shields.io/badge/Microsoft_Store_(EN)-9N9HP8H36KK4-10b981?style=flat-square&labelColor=061534&logo=windows&logoColor=ffd666" alt="Official Microsoft Store Edition (English)" /></a>
@@ -17,6 +17,8 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 
 <div align="center">
   <p>
+    <a href="https://www.youtube.com/watch?v=aMPMPASiQ_4"><img src="https://img.shields.io/badge/YouTube_4K60-Documentary-dc2626?style=flat-square&labelColor=061534&logo=youtube&logoColor=ffffff" alt="4K @ 60fps Educational Documentary on YouTube" /></a>
+    <a href="https://www.youtube.com/watch?v=pTfVMdO3kFs"><img src="https://img.shields.io/badge/YouTube_4K60-Full_Presentation-b91c1c?style=flat-square&labelColor=061534&logo=youtube&logoColor=ffffff" alt="Full 4K @ 60fps Presentation on YouTube" /></a>
     <a href="https://doi.org/10.5281/zenodo.25328616"><img src="https://img.shields.io/badge/Zenodo_Archive-10.5281%2Fzenodo.25328616-0284c7?style=flat-square&labelColor=061534" alt="Zenodo Archive DOI" /></a>
     <a href="https://doi.org/10.5281/zenodo.25224330"><img src="https://img.shields.io/badge/Scientific_Preprint-10.5281%2Fzenodo.25224330-6366f1?style=flat-square&labelColor=061534" alt="Zenodo Preprint DOI" /></a>
     <a href="https://doi.org/10.24433/CO.5177558.v2"><img src="https://img.shields.io/badge/Code_Ocean_v2-10.24433%2FCO.5177558.v2-1d4ed8?style=flat-square&labelColor=061534" alt="IEEE Code Ocean Capsule v2" /></a>
@@ -45,8 +47,8 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
     </td>
     <td width="50%" align="left" valign="middle">
       <h3>Από την Πάτρα στον Παγκόσμιο Αστερισμό της AI Γνώσης (EL &amp; EN)</h3>
-      <p><strong>Ελληνικά (EL):</strong> Διαβάστε την πλήρη εικονογραφημένη ελληνική και αγγλική παρουσίαση του <strong>Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum Computing (Έκδοση 16.0)</strong> απευθείας στο GitHub. Παρουσιάζει το εκπαιδευτικό ντοκιμαντέρ 4K @ 60fps, τον Αστερισμό Γνώσης, τις ενεργές μαθηματικές οπτικοποιήσεις, τους προσομοιωτές, το Models Manager Computer Vision MLOps, τα εργαστήρια Python 3.12+, τη Ραδιοαστρονομία 1.42 GHz, την Κβαντική Υπολογιστική και το Αστρόφως 1980.</p>
-      <p><strong>English (EN):</strong> Read the illustrated Greek and English overview presentations of <strong>Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum Computing (Version 16.0)</strong> directly on GitHub or download them for academic review.</p>
+      <p><strong>Ελληνικά (EL):</strong> Διαβάστε την πλήρη εικονογραφημένη ελληνική και αγγλική παρουσίαση του <strong>Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum Computing (Έκδοση 17)</strong> απευθείας στο GitHub. Παρουσιάζει τη Διαδραστική Χρονογραμμή της Τεχνητής Νοημοσύνης (1943 έως 2026), το Πολυνηματικό Εργαστήριο Υπολογισμού (GPU Roofline, Grad-CAM, Φασματογραφία 1.42 GHz, Αγώνας Optimizers &amp; Quantization), το εκπαιδευτικό ντοκιμαντέρ 4K @ 60fps, τον Αστερισμό Γνώσης, τις ενεργές μαθηματικές οπτικοποιήσεις, τους 3D προσομοιωτές, το Models Manager Computer Vision MLOps, τα εργαστήρια Python 3.12+, την Κβαντική Υπολογιστική και το Αστρόφως 1980.</p>
+      <p><strong>English (EN):</strong> Read the illustrated Greek and English overview presentations of <strong>Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum Computing (Version 17)</strong> directly on GitHub or open them for academic review.</p>
       <p>
         <a href="./assets/Presentation_Portal_AI_EL.pdf"><img src="https://img.shields.io/badge/Ελληνική_Παρουσίαση_(EL)-Ανάγνωση_PDF-f59e0b?style=for-the-badge&labelColor=061534" alt="Read Greek Presentation PDF" /></a>
         <a href="./assets/Presentation_Portal_AI_EN.pdf"><img src="https://img.shields.io/badge/English_Presentation_(EN)-Read_PDF-00b4d8?style=for-the-badge&labelColor=061534" alt="Read English Presentation PDF" /></a>
@@ -66,10 +68,24 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="./assets/gallery-hero-el.jpg" alt="Greek Edition Hero with Active Music" width="100%" />
-      <br /><strong>Greek Edition Opening View (EL &amp; EN), Ελληνική Αρχική Οθόνη</strong>
-      <br /><sub>Bilingual Windows and web edition with active music and archival identifiers</sub>
-      <br /><sub>Δίγλωσσο περιβάλλον με ενεργή μουσική και ακαδημαϊκούς δείκτες</sub>
+      <img src="./assets/gallery-hero-el.jpg" alt="Greek Edition Hero (Version 17) with Active Music" width="100%" />
+      <br /><strong>Version 17 Opening View (EL &amp; EN), Ελληνική Αρχική Οθόνη Έκδοσης 17</strong>
+      <br /><sub>Bilingual Windows desktop and web workstation with active music and archival identifiers</sub>
+      <br /><sub>Δίγλωσσος σταθμός εργασίας με ενεργή μουσική και ακαδημαϊκούς δείκτες</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/gallery-timeline-el.jpg" alt="Interactive Timeline of Artificial Intelligence (1943 to 2026)" width="100%" />
+      <br /><strong>Interactive Timeline of Artificial Intelligence (1943 to 2026), Χρονογραμμή AI</strong>
+      <br /><sub>Guided Era Tour, unique historical plates, era filters, decade jumps, and verified DOIs</sub>
+      <br /><sub>Ξενάγηση Εποχών, μοναδικά ιστορικά τεκμήρια, φίλτρα εποχών και Πρωτογενείς Πηγές</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/gallery-compute-lab-el.jpg" alt="Multi-Threaded Compute Lab and GPU Roofline" width="100%" />
+      <br /><strong>Multi-Threaded Compute Lab (Version 17), Πολυνηματικό Εργαστήριο Υπολογισμού</strong>
+      <br /><sub>Hardware GPU Roofline, Grad-CAM Vision, 1.42 GHz Spectral Waterfall, Optimizer Race &amp; 4-Bit NF4</sub>
+      <br /><sub>Καμπύλη GPU Roofline, Όραση Grad-CAM, Φασματογραφία 1.42 GHz &amp; Αγώνας Optimizers</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-live-math.jpg" alt="Active Mathematical Visualizations" width="100%" />
@@ -95,9 +111,9 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-document-reader-el.jpg" alt="Illustrated Bilingual Publications Reader" width="100%" />
-      <br /><strong>Illustrated Publications (EL &amp; EN), Εικονογραφημένες Εκδόσεις</strong>
-      <br /><sub>Academic monographs, presentations, and lecture slide decks in dedicated reading view</sub>
-      <br /><sub>Δίγλωσσες ακαδημαϊκές μονογραφίες, παρουσιάσεις και πανεπιστημιακές διαφάνειες</sub>
+      <br /><strong>Illustrated 300 DPI Publications (EL &amp; EN), Εικονογραφημένες Εκδόσεις</strong>
+      <br /><sub>Searchable academic monographs, presentations, and Dual-Monitor lecture slide decks</sub>
+      <br /><sub>Δίγλωσσες ακαδημαϊκές μονογραφίες με αναζήτηση, παρουσιάσεις και πανεπιστημιακές διαφάνειες</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./assets/gallery-python-labs.jpg" alt="Interactive Python 3.12+ and PyTorch Laboratories" width="100%" />
@@ -113,7 +129,7 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
 </p>
 
 <p align="center">
-  <img src="./assets/scientific-pillars-panel.png" alt="Bilingual Scientific Architecture of Artificial Intelligence (AI), Deep Learning, LLMs and Quantum Computing (Version 16.0)" width="100%" />
+  <img src="./assets/scientific-pillars-panel.png" alt="Bilingual Scientific Architecture of Artificial Intelligence (AI), Deep Learning, LLMs and Quantum Computing (Version 17)" width="100%" />
 </p>
 
 <p align="center">
@@ -124,19 +140,19 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=aMPMPASiQ_4">
-        <img src="./assets/ai-documentary-cover.jpg" alt="Full 4K60 Educational Documentary (Version 16)" width="100%" />
+        <img src="./assets/ai-documentary-cover.jpg" alt="Full 4K @ 60fps Educational Documentary on YouTube" width="100%" />
       </a>
-      <br /><strong><a href="https://www.youtube.com/watch?v=aMPMPASiQ_4">Full 4K @ 60fps Educational Documentary, Ντοκιμαντέρ 4K @ 60fps (V16)</a></strong>
-      <br /><sub>Multilingual subtitles (EL, EN, DE, ES, FR, IT, TR, RU, HI, ZH), indexed chapters</sub>
+      <br /><strong><a href="https://www.youtube.com/watch?v=aMPMPASiQ_4">Full 4K @ 60fps Educational Documentary, Ντοκιμαντέρ 4K @ 60fps</a></strong>
+      <br /><sub>Multilingual subtitles (EL, EN, DE, ES, FR, IT, TR, RU, HI, ZH), indexed scientific chapters</sub>
       <br /><sub>Πολυγλωσσικοί υπότιτλοι και ευρετηριασμένα επιστημονικά κεφάλαια</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://www.youtube.com/watch?v=9aKPD0lhfQc">
-        <img src="./assets/ai-presentation-video-cover.jpg" alt="Full 4K @ 60fps Presentation (Version 16)" width="100%" />
+      <a href="https://www.youtube.com/watch?v=pTfVMdO3kFs">
+        <img src="./assets/ai-presentation-video-cover.jpg" alt="Full 4K @ 60fps Presentation on YouTube" width="100%" />
       </a>
-      <br /><strong><a href="https://www.youtube.com/watch?v=9aKPD0lhfQc">Full 4K @ 60fps Presentation, Πλήρης Παρουσίαση 4K (V16)</a></strong>
-      <br /><sub>Complete presentation of modules, simulators, Python labs &amp; Models Manager</sub>
-      <br /><sub>Πλήρης παρουσίαση ενοτήτων, προσομοιωτών, εργαστηρίων Python και Models Manager</sub>
+      <br /><strong><a href="https://www.youtube.com/watch?v=pTfVMdO3kFs">Full 4K @ 60fps Presentation, Πλήρης Παρουσίαση 4K</a></strong>
+      <br /><sub>Complete presentation of modules, simulators, Compute Lab, Python labs &amp; Models Manager</sub>
+      <br /><sub>Πλήρης παρουσίαση ενοτήτων, προσομοιωτών, εργαστηρίων υπολογισμού, Python και Models Manager</sub>
     </td>
   </tr>
 </table>
@@ -156,7 +172,7 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
       <td><a href="https://artificial-intelligence-uop.pages.dev/?lang=el">Ανάγνωση Μονογραφίας (EL)</a></td>
     </tr>
     <tr>
-      <td><strong>Illustrated Portal Presentation, Εικονογραφημένη Παρουσίαση</strong></td>
+      <td><strong>Illustrated Overview Presentation, Εικονογραφημένη Παρουσίαση</strong></td>
       <td><a href="./assets/Presentation_Portal_AI_EN.pdf">Read Full PDF on GitHub (EN)</a></td>
       <td><a href="./assets/Presentation_Portal_AI_EL.pdf">Ανάγνωση Παρουσίασης PDF στο GitHub (EL)</a></td>
     </tr>
@@ -187,7 +203,7 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
         <p><strong>3. Launch &amp; Explore:</strong> Open <strong>Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum Computing</strong> from the Start menu in English or Greek, with zero account registration and zero personal data collection.</p>
       </td>
       <td valign="top">
-        <p><strong>1. Άνοιγμα Microsoft Store:</strong> Επισκεφθείτε τη σελίδα <a href="https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=en-US&gl=US"><strong>Microsoft Store (ID: 9N9HP8H36KK4)</strong></a> σε Windows 10 ή Windows 11, ή εκτελέστε <code>winget install 9N9HP8H36KK4</code>.</p>
+        <p><strong>1. Άνοιγμα Microsoft Store:</strong> Επισκεφθείτε τη σελίδα <a href="https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=el-GR&gl=GR"><strong>Microsoft Store (ID: 9N9HP8H36KK4)</strong></a> σε Windows 10 ή Windows 11, ή εκτελέστε <code>winget install 9N9HP8H36KK4</code>.</p>
         <p><strong>2. Υπογεγραμμένη από τη Microsoft &amp; Αυτόματες Ενημερώσεις:</strong> Επιλέξτε <strong>Λήψη</strong> για άμεση εγκατάσταση υπογεγραμμένη από τη Microsoft, με αυτόματες ενημερώσεις και καθαρή απεγκατάσταση από τις Ρυθμίσεις των Windows.</p>
         <p><strong>3. Εκκίνηση &amp; Μελέτη:</strong> Ανοίξτε το <strong>Artificial Intelligence (AI), Deep Learning, LLMs &amp; Quantum Computing</strong> από το μενού Έναρξη στα Ελληνικά ή Αγγλικά, χωρίς εγγραφή λογαριασμού και με μηδενική συλλογή προσωπικών δεδομένων.</p>
       </td>
@@ -195,16 +211,17 @@ https://github.com/user-attachments/assets/7ddb294d-2461-4a22-8f26-aece3a15c3ed
   </tbody>
 </table>
 
-* **Official Microsoft Store Edition (Windows 10 & 11, Store ID `9N9HP8H36KK4`), Επίσημη Έκδοση Microsoft Store:** https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=en-US&gl=US
-* **Official Web Edition (`EL & EN`), Επίσημη Διαδικτυακή Έκδοση:** https://artificial-intelligence-uop.pages.dev/ and https://artificial-intelligence-uop.pages.dev/?lang=el
+* **Official Microsoft Store Edition (Windows 10 & 11, Store ID `9N9HP8H36KK4`), Επίσημη Έκδοση Microsoft Store:** https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=en-US&gl=US (English) and https://apps.microsoft.com/detail/9n9hp8h36kk4?hl=el-GR&gl=GR (Ελληνικά)
+* **Full 4K @ 60fps Educational Documentary & Full 4K @ 60fps Presentation (YouTube):** https://www.youtube.com/watch?v=aMPMPASiQ_4, https://www.youtube.com/watch?v=pTfVMdO3kFs, and https://www.youtube.com/@Creating.Software.Projects
+* **Official Web Edition (`EL & EN`) & GitHub Pages Showcase:** https://artificial-intelligence-uop.pages.dev/, https://artificial-intelligence-uop.pages.dev/?lang=el, and https://pefanis27.github.io/Artificial-Intelligence/
 * **Zenodo Archive & Scientific Preprint (CERN):** https://doi.org/10.5281/zenodo.25328616 and https://doi.org/10.5281/zenodo.25224330
-* **IEEE Code Ocean Capsule (v2), MERLOT & Hugging Face:** https://doi.org/10.24433/CO.5177558.v2, https://www.merlot.org/merlot/viewMaterial.htm?id=824241702, https://huggingface.co/spaces/pefanis27/Open-Portal-AI
-* **Creator ORCID, University Profile, Privacy Policy & License:** https://orcid.org/0009-0001-9983-0156, https://www.ece.uop.gr/en/staff/evangelos-pefanis/, [PRIVACY_POLICY.md](./PRIVACY_POLICY.md), [LICENSE](./LICENSE)
+* **IEEE Code Ocean Capsule (v2), MERLOT & Hugging Face Space:** https://doi.org/10.24433/CO.5177558.v2, https://www.merlot.org/merlot/viewMaterial.htm?id=824241702, https://huggingface.co/spaces/pefanis27/Open-Portal-AI
+* **Creator ORCID, University Profile (`EN & EL`), Privacy Policy & License:** https://orcid.org/0009-0001-9983-0156, https://www.ece.uop.gr/en/staff/evangelos-pefanis/, https://www.ece.uop.gr/staff/pefanis-evangelos/, [PRIVACY_POLICY.md](./PRIVACY_POLICY.md), [LICENSE](./LICENSE)
 
 ```bibtex
 @misc{pefanis2026_ai_dl_llms_quantum,
   author       = {Pefanis, Evangelos V.},
-  title        = {Artificial Intelligence (AI), Deep Learning, LLMs & Quantum Computing (Version 16.0)},
+  title        = {Artificial Intelligence (AI), Deep Learning, LLMs & Quantum Computing (Version 17)},
   year         = {2026},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25328616},
